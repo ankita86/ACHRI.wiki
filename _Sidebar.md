@@ -39,7 +39,7 @@ Use regex and find the following in the above text -
 
 
 **Practice exercise 2: **
-To understand widely used Wild card characters : ., ?, * [], !, -
+To understand how widely used Wildcard character works : **., ?, * [], !,** -
 Questions -
 1. Find all words that start with letter "b" and ends with letters "ll"
 2. Find all words that with letter "b" and ends with letters "ll" but have either letter "a" or "e" in between.
