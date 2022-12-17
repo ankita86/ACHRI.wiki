@@ -1,6 +1,31 @@
 Workshop I: 
 
-Practice exercise 1 - Regex 
+**Our objective is to retrieve annotations fields and to modify annotation file to keep required information.**
+
+Instructions -
+We can download gene annotation files from any resource like NCBI, Ensembl, GENCODE and so on. I will be using the following file from-
+[Gene Annotation ](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_42/gencode.v42.annotation.gtf.gz)
+
+This file has two extensions –
+Gtf (General Transfer Format): This is one of the commonly used file formats to store gene annotation information, it is a tab separated text file with gtf extension.
+
+More about the GTF file: [GTF](https://uswest.ensembl.org/info/website/upload/gff.html)
+
+Gz - This is a zipped file format; you need to unzip it to extract the contents.
+
+You can use GUI based applications to unzip gz files. For example - 
+
+1.	If you are using windows, you can use either 7zip (https://www.7-zip.org/download.html) 
+OR
+WinZip utility to unzip gz files.
+
+2.	Mac users can check this link: https://setapp.com/how-to/open-tar-gz-file
+
+3.	Open in the text editor. For example,  Notepad++, Atom.
+
+Before we start working on GTF file, we need to practice following small exercises to make yourself acquainted with the concept of regex -
+
+**Practice exercise 1 - Regex **
 
 Note: This exercise was tested on Notepad++ for the Workshop
 "In 2016, Mark Ziemann and his colleagues at the Baker IDI Heart and Diabetes Institute in Melbourne, Australia, quantified the problem. They found that one-fifth of papers in top genomics journals contained gene-name conversion errors in Excel spreadsheets published as supplementary data [2]. These data sets are frequently accessed and used by other geneticists, so errors can be perpetuated and distort further analyses."
@@ -13,6 +38,15 @@ Use regex and find the following in the above text -
 * Find year -\d{4}
 
 
-Practice exercise 2: 
+**Practice exercise 2: **
+To understand widely used Wild card characters : ., ?, * [], !, -
+Questions -
+1. Find all words that start with letter "b" and ends with letters "ll"
+2. Find all words that with letter "b" and ends with letters "ll" but have either letter "a" or "e" in between.
+3. Find all words that with letter "b" and ends with letters "ll" but a single alphabet or letter is allowed between "b" and "ll".
+4 
 
-
+ball
+bell
+bill
+bacll
