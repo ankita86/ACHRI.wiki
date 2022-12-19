@@ -54,11 +54,11 @@ bacll
 
 **Moving to the main exercise - Extracting/Retrieving and modifying fields, and subset Gene annotation file**
 
-1. Make separators visible in gene annotation file - Tab, spaces, line feed [Hint: Show all characters icon in Notepad++]
+1. Make separators visible in the gene annotation file - Tab, spaces, line feed [Hint: Show all characters icon in Notepad++]
 ![test](https://user-images.githubusercontent.com/19689717/208480403-984abe5c-ab4e-4b7b-b819-e225d8593d47.png)
 
 
-2. Remove lines that starts with symbol "#" in the annotation file. Lines starting with "#" describes data  or comment lines. [Hint: CTRL+F --> go to mark --> type symbol --> select Bookmark line option --> select Bookmark option in search bar (Main menu) --> Remove Bookmarked lines
+2. Remove lines that starts with symbol "#" in the annotation file. Lines starting with "#" describes data  or comment lines. [Hint: CTRL+F --> go to mark --> type symbol --> select Bookmark line option --> you'll see blue dots in front of lines that are bookmarked--> select Bookmark option in the search bar (Main menu) --> Remove Bookmarked lines
 Step1: ![test_2](https://user-images.githubusercontent.com/19689717/208481463-144d681b-76e8-4ad2-a941-4012bb100511.PNG)
 Step2: 
 ![bookmark](https://user-images.githubusercontent.com/19689717/208483694-93d0ac09-754a-408e-a5dd-1b62cfe0cca0.png)
