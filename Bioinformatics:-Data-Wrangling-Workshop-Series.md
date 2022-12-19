@@ -1,4 +1,4 @@
-**Welcome to the ACHRI Data Wrangling Workshop Series!**
+**About ACHRI Data Wrangling Workshop Series!**
 
 
 This workshop aims to make researchers bioinformatics-ready by introducing some examples and hands-on exercises that help them understand the basics and challenges of data retrieval and manipulation.
