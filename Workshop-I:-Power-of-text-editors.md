@@ -40,7 +40,7 @@ Use regex and find the following in the above text -
 
 
 **Practice exercise 2:**
-To understand how widely used Wildcard character works : **., ?, * [], !,**
+To understand how widely used Wildcard character works : **., ?, * [], !**
 
 Questions -
 1. Find all words that start with the letter "b" and ends with letters "ll" ( **Answer: b.*ll** )
