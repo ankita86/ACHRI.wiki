@@ -11,7 +11,7 @@ Gtf (General Transfer Format): This is one of the commonly used file formats to 
 
 More about the GTF file: [GTF](https://uswest.ensembl.org/info/website/upload/gff.html)
 
-Gz - This is a zipped file format; you need to unzip it to extract the contents.
+Gz - This is a zipped file format; you need to unzip it to extract contents.
 
 You can use GUI based applications to unzip gz files. For example - 
 
