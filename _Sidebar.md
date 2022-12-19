@@ -58,7 +58,10 @@ bacll
 ![test](https://user-images.githubusercontent.com/19689717/208480403-984abe5c-ab4e-4b7b-b819-e225d8593d47.png)
 
 
-2. Remove lines that starts with symbol "#" in the annotation file [Hint: CTRL+F --> go to mark]
-![test_2](https://user-images.githubusercontent.com/19689717/208481463-144d681b-76e8-4ad2-a941-4012bb100511.PNG)
+2. Remove lines that starts with symbol "#" in the annotation file [Hint: CTRL+F --> go to mark --> type symbol --> select Bookmark line option --> select Bookmark option in search bar (Main menu) --> Remove Bookmarked lines
+Step1: ![test_2](https://user-images.githubusercontent.com/19689717/208481463-144d681b-76e8-4ad2-a941-4012bb100511.PNG)
+Step2: 
+![bookmark](https://user-images.githubusercontent.com/19689717/208482466-08764f71-433a-477e-8065-8fe3ecf7962a.png)
+
 
 
