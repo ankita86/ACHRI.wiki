@@ -25,7 +25,7 @@ WinZip utility to unzip gz files.
 
 Before we start working on GTF file, we need to practice following small exercises to make yourself acquainted with the concept of regex -
 
-**Practice exercise 1 - Regex **
+**Practice exercise 1 - Regex**
 
 Note: This exercise was tested on Notepad++ for the Workshop
 "In 2016, Mark Ziemann and his colleagues at the Baker IDI Heart and Diabetes Institute in Melbourne, Australia, quantified the problem. They found that one-fifth of papers in top genomics journals contained gene-name conversion errors in Excel spreadsheets published as supplementary data [2]. These data sets are frequently accessed and used by other geneticists, so errors can be perpetuated and distort further analyses."
@@ -38,7 +38,7 @@ Use regex and find the following in the above text -
 * Find year -\d{4}
 
 
-**Practice exercise 2: **
+**Practice exercise 2:**
 To understand how widely used Wildcard character works : **., ?, * [], !,** -
 Questions -
 1. Find all words that start with letter "b" and ends with letters "ll"
