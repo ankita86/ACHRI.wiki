@@ -1,4 +1,4 @@
-Workshop I: 
+**Workshop I: **
 
 **Objective - Retrieving and modifying fields, and subsetting the gene annotation file**
 
