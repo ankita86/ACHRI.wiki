@@ -33,7 +33,7 @@ Note: This exercise was tested on Notepad++ for the Workshop
 Use regex and find the following in the above text -
 
 * Highlight spaces and tab 
-* Find the word “the” and replace it wit “OH”. [Hint: Using word boundary]
+* Find the word “the” and replace it wit “OH”. [Hint: Using word boundary \b]
 * Find digits - \d
 * Find year -\d{4}
 
@@ -41,9 +41,9 @@ Use regex and find the following in the above text -
 **Practice exercise 2:**
 To understand how widely used Wildcard character works : **., ?, * [], !,** -
 Questions -
-1. Find all words that start with letter "b" and ends with letters "ll"
-2. Find all words that with letter "b" and ends with letters "ll" but have either letter "a" or "e" in between.
-3. Find all words that with letter "b" and ends with letters "ll" but a single alphabet or letter is allowed between "b" and "ll".
+1. Find all words that start with the letter "b" and ends with letters "ll" [Answer: b.*ll]
+2. Find all words that with the letter "b" and ends with letters "ll" but have either letter "a" or "e" in between [Answer: b[a|e]ll]
+3. Find all words that with the letter "b" and ends with letters "ll" but a single alphabet or letter is allowed between "b" and "ll" [Answer: b.?l]
 
 
 ball
