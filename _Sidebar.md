@@ -1,6 +1,6 @@
 Workshop I: 
 
-**Our objective is to retrieve annotations fields and to modify annotation file to keep required information.**
+**Objective - Retrieving and modifying fields, and subsetting the gene annotation file**
 
 Instructions -
 We can download gene annotation files from any resource like NCBI, Ensembl, GENCODE and so on. I will be using the following file from-
@@ -52,7 +52,7 @@ bill
 bacll
 
 
-**Main exercise - Extracting/Retrieving and modifying fields, and subset Gene annotation file**
+**Moving to the main exercise - Extracting/Retrieving and modifying fields, and subset Gene annotation file**
 
 1. Make separators visible in gene annotation file - Tab, spaces, line feed [Hint: Show all characters icon in Notepad++]
 ![test](https://user-images.githubusercontent.com/19689717/208480403-984abe5c-ab4e-4b7b-b819-e225d8593d47.png)
