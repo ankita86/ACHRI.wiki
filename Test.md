@@ -1,1 +1,0 @@
-https://github.com/ankita86/ACHRI/wiki/Bioinformatics:-Data-Wrangling-Workshop-Series
