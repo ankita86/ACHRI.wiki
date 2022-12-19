@@ -8,4 +8,4 @@ Data Wrangling Workshop I - Power of Text Editors
 
 My main concern was where to begin for beginners. Even after attending bioinformatics workshops, most biologists and clinicians either lose interest or find it too complex to handle stuff by themselves. The data wrangling workshop series aims not to train you about any particular analysis but to make you feel comfortable with data irrespective of its origin and complex structure. 
 
-Should I start with command terminals? After thinking deeply, my answer was "no." Rather, I should start bioinformatics exercises on a graphical user interface to make novice users more comfortable with the concept of pattern or regular expressions, or regex.
+Should I start with command terminals? After thinking deeply, my answer was "no." Rather, I should start bioinformatics exercises on a graphical user interface (GUI) as it is easy to build base with an interactive interface for novice users. After building base for some concepts like Regular expressions or regex on the text editor, we'll gradually move  to command terminals.
