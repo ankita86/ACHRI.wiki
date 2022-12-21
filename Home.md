@@ -1,1 +1,1 @@
-Welcome to the ACHRI wiki!
+Welcome to the Bioinformatics Data Wrangling Workshop Series wiki!
