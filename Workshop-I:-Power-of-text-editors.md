@@ -2,7 +2,7 @@
 
 **Objective - (a) To retrieve and modify fields of the gene annotation file and (b) to subset the gene annotation file**
 
-In this session, we discussed various scenarios or cases when text editor is a great option in comparison to excel or spreadsheet. Importantly, excel can handle certain number of rows (1,048,576 rows by 16,384 columns) and autocorrection of gene symbol can make data error prone ([Reference](https://www.nature.com/articles/d41586-021-02211-4))
+In this session, we discussed various scenarios or cases when a text editor is a great option in comparison to an excel spreadsheet. Importantly, Excel can handle a certain number of rows (1,048,576 rows by 16,384 columns) and autocorrection of gene symbols can make data error-prone ([Reference](https://www.nature.com/articles/d41586-021-02211-4))
 
 [Latest excel documentation (as on Dec 21, 2022)](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3)
 
