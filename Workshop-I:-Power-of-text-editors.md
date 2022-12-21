@@ -6,7 +6,8 @@ In this session, we discussed various scenarios or cases when a text editor is a
 
 [Latest excel documentation (as on Dec 21, 2022)](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3)
 
-Instructions -
+**Instructions **-
+
 We can download gene annotation files from any resource like NCBI, Ensembl, GENCODE and so on. I will be using the following file from-
 [Gene Annotation ](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_42/gencode.v42.annotation.gtf.gz)
 
