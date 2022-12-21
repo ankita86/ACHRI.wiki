@@ -1,6 +1,10 @@
 **Workshop I:**
 
-**Objective - Retrieving and modifying fields, and subsetting the gene annotation file**
+**Objective - (a) To retrieve and modify fields of the gene annotation file and (b) to subset the gene annotation file**
+
+In this session, we discussed various scenarios or cases when text editor is a great option in comparison to excel or spreadsheet. Importantly, excel can handle certain number of rows (1,048,576 rows by 16,384 columns) and autocorrection of gene symbol can make data error prone ([Reference](https://www.nature.com/articles/d41586-021-02211-4))
+
+[Latest excel documentation (as on Dec 21, 2022)](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3)
 
 Instructions -
 We can download gene annotation files from any resource like NCBI, Ensembl, GENCODE and so on. I will be using the following file from-
@@ -31,6 +35,8 @@ Note: This exercise was tested on Notepad++ for the Workshop
 
 "In 2016, Mark Ziemann and his colleagues at the Baker IDI Heart and Diabetes Institute in Melbourne, Australia, quantified the problem. They found that one-fifth of papers in top genomics journals contained gene-name conversion errors in Excel spreadsheets published as supplementary data [2]. These data sets are frequently accessed and used by other geneticists, so errors can be perpetuated and distort further analyses."
 
+[Reference](https://www.nature.com/articles/d41586-021-02211-4)
+
 Use regex and find the following in the above text -
 
 * Highlight spaces and tab 
@@ -59,11 +65,15 @@ bacll
 1. Make separators visible in the gene annotation file - Tab, spaces, line feed [Hint: Show all characters icon in Notepad++]
 ![test](https://user-images.githubusercontent.com/19689717/208480403-984abe5c-ab4e-4b7b-b819-e225d8593d47.png)
 
+2. Count number of lines - A count of the total number of lines can be obtained using either the Ctrl F or Ctrl G option.
 
-2. Remove lines that starts with symbol "#" in the annotation file. Lines starting with "#" describes data  or comment lines. [Hint: CTRL+F --> go to mark --> type symbol --> select Bookmark line option --> you'll see blue dots in front of lines that are bookmarked--> select Bookmark option in the search bar (Main menu) --> Remove Bookmarked lines
+3. Remove lines that starts with symbol "#" in the annotation file. Lines starting with "#" describes data  or comment lines. [Hint: CTRL+F --> go to mark --> type symbol --> select Bookmark line option --> you'll see blue dots in front of lines that are bookmarked--> select Bookmark option in the search bar (Main menu) --> Remove Bookmarked lines
 Step1: ![test_2](https://user-images.githubusercontent.com/19689717/208481463-144d681b-76e8-4ad2-a941-4012bb100511.PNG)
 Step2: 
 ![bookmark](https://user-images.githubusercontent.com/19689717/208483694-93d0ac09-754a-408e-a5dd-1b62cfe0cca0.png)
+
+4. Subset gene annotation file: Using Ctrl G + Begin/End Select Option in the Edit menu. Go to start of the file --> ctrl G ---> Edit ---> Begin/End ---> again ctrl G, write number of lines you want to subset in the option "you want to go to", for example, 1000 ---> again go to Edit ---> Begin/End [This will highlight number of lines you want to subset]. Use copy or cut option to paste selected data in the new file.
+![Subset](https://user-images.githubusercontent.com/19689717/208844320-7206600d-00ec-43a2-9bda-265552d035c9.PNG)
 
 
 In Workshop II, we would be practicing more exercises on the gene annotation file.
