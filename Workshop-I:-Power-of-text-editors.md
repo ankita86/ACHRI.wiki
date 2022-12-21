@@ -68,9 +68,12 @@ bacll
 2. Count number of lines - A count of the total number of lines can be obtained using either the Ctrl F or Ctrl G option.
 
 3. Remove lines that starts with symbol "#" in the annotation file. Lines starting with "#" describes data  or comment lines. [Hint: CTRL+F --> go to mark --> type symbol --> select Bookmark line option --> you'll see blue dots in front of lines that are bookmarked--> select Bookmark option in the search bar (Main menu) --> Remove Bookmarked lines
-Step1: ![test_2](https://user-images.githubusercontent.com/19689717/208481463-144d681b-76e8-4ad2-a941-4012bb100511.PNG)
-Step2: 
-![bookmark](https://user-images.githubusercontent.com/19689717/208483694-93d0ac09-754a-408e-a5dd-1b62cfe0cca0.png)
+
+ 
+![test_2](https://user-images.githubusercontent.com/19689717/208481463-144d681b-76e8-4ad2-a941-4012bb100511.PNG)
+
+ 
+![bookmark](https://user-images.githubusercontent.com/19689717/208846938-1ba2febd-9766-48e0-858f-68adea856541.png)
 
 4. Subset gene annotation file: Using Ctrl G + Begin/End Select Option in the Edit menu. 
 
