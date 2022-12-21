@@ -73,7 +73,9 @@ Step2:
 ![bookmark](https://user-images.githubusercontent.com/19689717/208483694-93d0ac09-754a-408e-a5dd-1b62cfe0cca0.png)
 
 4. Subset gene annotation file: Using Ctrl G + Begin/End Select Option in the Edit menu. 
+
 For example, we want to subset first 10000 lines. Go the line from where you want to start i.e. line 1 in this case. check using ctrl G ("You're here" option will show value 1)---> Edit ---> Begin/End ---> again ctrl G, write number of lines you want to subset in the option "you want to go to", for example, 1000 ---> again go to Edit ---> Begin/End [This will highlight number of lines you want to subset]. Use copy or cut option to paste selected data in the new file.
+
 ![Subset](https://user-images.githubusercontent.com/19689717/208844320-7206600d-00ec-43a2-9bda-265552d035c9.PNG)
 
 
