@@ -6,7 +6,7 @@ In this session, we discussed various scenarios or cases when a text editor is a
 
 [Latest excel documentation (as on Dec 21, 2022)](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3)
 
-**Instructions **-
+**Instructions**:
 
 We can download gene annotation files from any resource like NCBI, Ensembl, GENCODE and so on. I will be using the following file from-
 [Gene Annotation ](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_42/gencode.v42.annotation.gtf.gz)
@@ -46,8 +46,7 @@ Use regex and find the following in the above text -
 * Find year -\d{4}
 
 
-**Practice exercise 2:**
-To understand how widely used Wildcard character works : **., ?, * [], !**
+**Practice exercise 2:** To understand how widely used Wildcard character works : **., ?, * [], !
 
 Questions -
 1. Find all words that start with the letter "b" and ends with letters "ll" ( **Answer: b.*ll** )
@@ -61,7 +60,7 @@ bill
 bacll
 
 
-**Moving to the main exercise - Extracting/Retrieving and modifying fields, and subset Gene annotation file**
+**Moving to the main exercise - extracting/retrieving and modifying fields, and to subset the gene annotation file**
 
 1. Make separators visible in the gene annotation file - Tab, spaces, line feed [Hint: Show all characters icon in Notepad++]
 ![test](https://user-images.githubusercontent.com/19689717/208480403-984abe5c-ab4e-4b7b-b819-e225d8593d47.png)
