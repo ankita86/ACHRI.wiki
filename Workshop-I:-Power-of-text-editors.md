@@ -73,7 +73,7 @@ bacll
 ![test_2](https://user-images.githubusercontent.com/19689717/208481463-144d681b-76e8-4ad2-a941-4012bb100511.PNG)
 
  
-![bookmark](https://user-images.githubusercontent.com/19689717/208846938-1ba2febd-9766-48e0-858f-68adea856541.png)
+![bookmark](https://user-images.githubusercontent.com/19689717/208847553-76f44d99-9dae-4bad-9f66-bd1d4a01dff2.png)
 
 4. Subset gene annotation file: Using Ctrl G + Begin/End Select Option in the Edit menu. 
 
