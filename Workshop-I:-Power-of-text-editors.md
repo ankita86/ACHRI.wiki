@@ -6,6 +6,12 @@ In this session, we discussed various scenarios or cases when a text editor is a
 
 [Latest excel documentation (as on Dec 21, 2022)](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3)
 
+If you are a window user, please install Notepad++:  https://notepad-plus-plus.org/downloads/. Notepad++ is not available for Mac. Mac users can install other powerful editors like Atom (https://atom.io/). There are many powerful and free text editors available. The basics of expressions/patterns remain the same, irrespective of the operating system. 
+
+Please see https://www.molecularecologist.com/2016/03/16/battle-of-the-text-editors/ for more information on text editors.
+
+
+
 **Instructions**:
 
 We can download gene annotation files from any resource like NCBI, Ensembl, GENCODE and so on. I will be using the following file from-
