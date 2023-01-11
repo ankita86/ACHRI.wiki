@@ -9,7 +9,8 @@ Objectives -
 6. Removing columns - Not a great choice though!
 
 
-1. Extract only “gene” feature – MULTIPLE WAYS TO DO SAME TASK :\b, \t
+
+**Extract only “gene” feature from the annotation file – MULTIPLE WAYS TO DO SAME TASK :\b, \t**
 
 
 Note: Memory intensive step, so your computer might hang. Try copy bookmarked lines instead of removing bookmarked lines.
