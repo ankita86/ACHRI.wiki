@@ -18,4 +18,12 @@ Note: Memory intensive step, so your computer might hang. Try copy bookmarked li
 Observe number of fields are different in each line. Even the row numbers are much lesser than complete file, still it is difficult to process using excel.
 
 2. Extract lines with protein coding genes.
-Use: Bookmark and remove unmarked lines
+(a) Use: Bookmark and remove unmarked lines
+(b) Count number of lines
+
+
+3. Remove and add "chr" prefix - One of the most common formatting thing in Bioinformatics!
+Magic symbol: ^
+
+
+4.  
