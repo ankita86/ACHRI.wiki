@@ -27,7 +27,53 @@ chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type
 
 
 Note: This could be a memory intensive step, so your computer might hang. Try cut/copy bookmarked lines instead of removing bookmarked lines. If still step is taking a lot of your time, please download the file from the link below for further processing -
+
 [Annotation file with gene feature](https://github.com/ankita86/ACHRI/blob/main/Workshop2_allgenes.txt)
 
+
+**Exercise 2: Extract lines with protein coding genes. **
+
+(a) Use: Bookmark and remove unmarked lines
+(b) Count number of lines
+
+**This will narrow down dataset to ~20K.**
+
+
+**Practice exercise to understand the difference between {}, [], () in regex, Illustrated by an example -**
+
+Paste banana_aaaa in a file
+[] --> anything in between that matches
+{} --> occurrence of alphabets and letters
+() --> represents remembered matches
+
+**Exercise 3: Compare format of lines and remove tag IDs or replace tag IDs with nothing**
+
+chr1	HAVANA	gene	65419	71585	.	+	.	gene_id "ENSG00000186092.7"; gene_type "protein_coding"; gene_name "OR4F5"; level 2; hgnc_id "HGNC:14825"; havana_gene "OTTHUMG00000001094.4";
+
+chr1	HAVANA	gene	1232237	1235041	.	+	.	gene_id "ENSG00000176022.7"; gene_type "protein_coding"; gene_name "B3GALT6"; level 2; hgnc_id "HGNC:17978"; tag "retrogene"; havana_gene "OTTHUMG00000001813.3";
+
+chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type "protein_coding"; gene_name "CLCN6"; level 2; hgnc_id "HGNC:2024"; tag "ncRNA_host"; tag "overlapping_locus"; havana_gene "OTTHUMG00000002299.8";
+
+
+
+
+
+**Exercise 4: Find genes from sex and mitochondrial chromosomes**
+
+
+Remove genes  that belong to sex and mitochondrial chromosomes
+
+
+
+**Exercise 5: Remove information not required**
+
+
+
+
+Exercise 6: Exclude strand information and other empty columns
+
+
+
+Exercise 7: Remove and add "chr" prefix - One of the most common formatting things in Bioinformatics!
 
 
