@@ -26,7 +26,7 @@ chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type
 
 
 
-Note: This could be a memory intensive step, so your computer might hang. It took 6 minutes on my computer to cut bookmarked lines (64 bit, 16 Gb RAM) Try cut/copy bookmarked lines instead of removing bookmarked lines. If still step is taking a lot of your time, please download the file from the link below for further processing -
+Note: This could be a memory intensive step, so your computer might hang. It took 6 minutes on my computer to cut bookmarked lines (64 bit, 16 Gb RAM) Try cut/copy bookmarked lines instead of removing bookmarked lines. Un-bookmarked lines are far more in number than bookmarked lines. If still step is taking a lot of your time, please download the file from the link below for further processing -
 
 [Annotation file with gene feature](https://github.com/ankita86/ACHRI/blob/main/Workshop2_allgenes.txt)
 
