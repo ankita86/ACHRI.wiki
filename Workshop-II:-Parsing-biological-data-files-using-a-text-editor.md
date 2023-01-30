@@ -1,1 +1,31 @@
 Continued from workshop I....
+
+**We aim to build or create more complex patterns or regular expression for data parsing using a text editor.**
+
+Broadly, what we will achieve in this workshop –
+1.	The gene annotation file will be processed using a text editor, and the number of lines will be reduced from 3.41 million to 20K [selecting protein coding genes only].
+2.	Exclusion of additional/auxiliary information in the file to convert a 9-column file into a 4-column file that contains information about chromosome, coordinates, and gene name. We discussed the limitations of Excel in this scenario.
+3. Understanding limitations of a text editor. 
+
+
+
+**Exercise 1: Extract only “gene” feature from the annotation file**
+
+We need to target keyword "gene" in the third column. We need to be specific here othwerwise we'll pick up non-specific matches as well.
+** – MULTIPLE WAYS TO DO SAME TASK :\b, \t**
+
+**Output: 3.4M to 62.7K lines**
+
+
+Observe number of fields are different in each line below. **Even the row numbers are much lesser than complete file, still it is difficult to process using excel.**
+chr1	HAVANA	gene	65419	71585	.	+	.	gene_id "ENSG00000186092.7"; gene_type "protein_coding"; gene_name "OR4F5"; level 2; hgnc_id "HGNC:14825"; havana_gene "OTTHUMG00000001094.4";
+
+chr1	HAVANA	gene	1232237	1235041	.	+	.	gene_id "ENSG00000176022.7"; gene_type "protein_coding"; gene_name "B3GALT6"; level 2; hgnc_id "HGNC:17978"; tag "retrogene"; havana_gene "OTTHUMG00000001813.3";
+
+chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type "protein_coding"; gene_name "CLCN6"; level 2; hgnc_id "HGNC:2024"; tag "ncRNA_host"; tag "overlapping_locus"; havana_gene "OTTHUMG00000002299.8";
+
+
+
+Note: This could be a memory intensive step, so your computer might hang. Try cut/copy bookmarked lines instead of removing bookmarked lines. If still step is taking a lot of your time, please download the file from the link below for further processing -
+
+
