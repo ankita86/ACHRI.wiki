@@ -42,8 +42,11 @@ Note: This could be a memory intensive step, so your computer might hang. Try cu
 **Practice exercise to understand the difference between {}, [], () in regex, Illustrated by an example -**
 
 Paste banana_aaaa in a file
+
 [] --> anything in between that matches
+
 {} --> occurrence of alphabets and letters
+
 () --> represents remembered matches
 
 **Exercise 3: Compare format of lines and remove tag IDs or replace tag IDs with nothing**
