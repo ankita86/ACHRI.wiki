@@ -1,4 +1,4 @@
-Continued from workshop I....
+# Continued from workshop I....
 
 **We aim to build or create more complex patterns or regular expression for data parsing using a text editor.**
 
@@ -9,7 +9,7 @@ Broadly, what we will achieve in this workshop –
 
 
 
-**Exercise 1: Extract only “gene” feature from the annotation file**
+## **Exercise 1: Extract only “gene” feature from the annotation file**
 
 We need to target keyword "gene" in the third column. We need to be specific here othwerwise we'll pick up non-specific matches as well.
 ** – MULTIPLE WAYS TO DO SAME TASK :\b, \t**
@@ -27,6 +27,7 @@ Note: This could be a memory intensive step, so your computer might hang. It too
 
 **Even the row numbers are much lesser than complete file, still it is difficult to process using excel.**
 
+
 chr1	HAVANA	gene	65419	71585	.	+	.	gene_id "ENSG00000186092.7"; gene_type "protein_coding"; gene_name "OR4F5"; level 2; hgnc_id "HGNC:14825"; havana_gene "OTTHUMG00000001094.4";
 
 chr1	HAVANA	gene	1232237	1235041	.	+	.	gene_id "ENSG00000176022.7"; gene_type "protein_coding"; gene_name "B3GALT6"; level 2; hgnc_id "HGNC:17978"; tag "retrogene"; havana_gene "OTTHUMG00000001813.3";
@@ -37,7 +38,7 @@ chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type
 
 
 
-**Exercise 2: Extract lines with protein coding genes. **
+## **Exercise 2: Extract lines with protein coding genes**
 
 (a) Use: Bookmark and remove unmarked lines
 (b) Count number of lines
@@ -47,7 +48,11 @@ chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type
 
 **Practice exercise to understand the difference between {}, [], () in regex, Illustrated by an example -**
 
-Paste banana_aaaa in a text file
+
+
+## **_Let's understand differences between different brackets used in regular expressions_**
+
+Copy and paste - **banana_aaaa** in a text file
 
 [] --> anything in between that matches
 
@@ -55,7 +60,7 @@ Paste banana_aaaa in a text file
 
 () --> represents remembered matches
 
-**Exercise 3: Compare format of lines and remove tag IDs or replace tag IDs with nothing**
+## **Exercise 3: Compare format of lines and remove tag IDs or replace tag IDs with nothing**
 
 chr1	HAVANA	gene	65419	71585	.	+	.	gene_id "ENSG00000186092.7"; gene_type "protein_coding"; gene_name "OR4F5"; level 2; hgnc_id "HGNC:14825"; havana_gene "OTTHUMG00000001094.4";
 
@@ -67,7 +72,7 @@ chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type
 
 
 
-**Exercise 4: Find genes from sex and mitochondrial chromosomes**
+## **Exercise 4: Find genes from sex and mitochondrial chromosomes**
 
 
 
@@ -75,15 +80,15 @@ Remove genes  that belong to sex and mitochondrial chromosomes
 
 
 
-**Exercise 5: Removing unrequired information**
+## **Exercise 5: Removing unrequired information or information that is redundant or not useful for you**
 
 
 
 
-**Exercise 6: Exclude strand information and other empty columns**
+## **Exercise 6: Exclude strand information and other empty columns**
 
 
 
-**Exercise 7: Remove and add "chr" prefix - One of the most common formatting things in Bioinformatics!**
+## **Exercise 7: Remove and add "chr" prefix - One of the most common formatting things in Bioinformatics!**
 
 
