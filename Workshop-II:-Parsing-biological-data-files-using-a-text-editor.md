@@ -17,6 +17,11 @@ We need to target keyword "gene" in the third column. We need to be specific her
 **Output: 3.4M to 62.7K lines**
 
 
+Note: This could be a memory intensive step, so your computer might hang. It took 6 minutes on my computer to cut bookmarked lines (64 bit, 16 Gb RAM) Try cut/copy bookmarked lines instead of removing bookmarked lines. Un-bookmarked lines are far more in number than bookmarked lines. If this step is taking a lot of your time, please download the file from the link below for further processing -
+
+**[Annotation file with gene feature](https://github.com/ankita86/ACHRI/blob/main/Workshop2_allgenes.txt)**
+
+
 Observe number of fields are different in each line below. **Even the row numbers are much lesser than complete file, still it is difficult to process using excel.**
 chr1	HAVANA	gene	65419	71585	.	+	.	gene_id "ENSG00000186092.7"; gene_type "protein_coding"; gene_name "OR4F5"; level 2; hgnc_id "HGNC:14825"; havana_gene "OTTHUMG00000001094.4";
 
@@ -26,9 +31,6 @@ chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type
 
 
 
-Note: This could be a memory intensive step, so your computer might hang. It took 6 minutes on my computer to cut bookmarked lines (64 bit, 16 Gb RAM) Try cut/copy bookmarked lines instead of removing bookmarked lines. Un-bookmarked lines are far more in number than bookmarked lines. If this step is taking a lot of your time, please download the file from the link below for further processing -
-
-[Annotation file with gene feature](https://github.com/ankita86/ACHRI/blob/main/Workshop2_allgenes.txt)
 
 
 **Exercise 2: Extract lines with protein coding genes. **
