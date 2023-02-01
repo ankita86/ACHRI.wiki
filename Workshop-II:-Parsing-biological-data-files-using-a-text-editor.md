@@ -26,7 +26,7 @@ chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type
 
 
 
-Note: This could be a memory intensive step, so your computer might hang. It took 6 minutes on my computer to cut bookmarked lines (64 bit, 16 Gb RAM) Try cut/copy bookmarked lines instead of removing bookmarked lines. Un-bookmarked lines are far more in number than bookmarked lines. If still step is taking a lot of your time, please download the file from the link below for further processing -
+Note: This could be a memory intensive step, so your computer might hang. It took 6 minutes on my computer to cut bookmarked lines (64 bit, 16 Gb RAM) Try cut/copy bookmarked lines instead of removing bookmarked lines. Un-bookmarked lines are far more in number than bookmarked lines. If this step is taking a lot of your time, please download the file from the link below for further processing -
 
 [Annotation file with gene feature](https://github.com/ankita86/ACHRI/blob/main/Workshop2_allgenes.txt)
 
@@ -41,7 +41,7 @@ Note: This could be a memory intensive step, so your computer might hang. It too
 
 **Practice exercise to understand the difference between {}, [], () in regex, Illustrated by an example -**
 
-Paste banana_aaaa in a file
+Paste banana_aaaa in a text file
 
 [] --> anything in between that matches
 
@@ -64,19 +64,20 @@ chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type
 **Exercise 4: Find genes from sex and mitochondrial chromosomes**
 
 
+
 Remove genes  that belong to sex and mitochondrial chromosomes
 
 
 
-**Exercise 5: Remove information not required**
+**Exercise 5: Removing unrequired information**
 
 
 
 
-Exercise 6: Exclude strand information and other empty columns
+**Exercise 6: Exclude strand information and other empty columns**
 
 
 
-Exercise 7: Remove and add "chr" prefix - One of the most common formatting things in Bioinformatics!
+**Exercise 7: Remove and add "chr" prefix - One of the most common formatting things in Bioinformatics!**
 
 
