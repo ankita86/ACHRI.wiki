@@ -1,8 +1,9 @@
-# Continued from workshop I....
+**Continued from workshop I....**
 
-**We aim to build or create more complex patterns or regular expression for data parsing using a text editor.**
+### **We aim to build or create more complex patterns or regular expression for data parsing using a text editor.**
 
-Broadly, what we will achieve in this workshop –
+### Objectives for the workshop -
+
 1.	The gene annotation file will be processed using a text editor, and the number of lines will be reduced from 3.41 million to 20K [selecting protein coding genes only].
 2.	Exclusion of additional/auxiliary information in the file to convert a 9-column file into a 4-column file that contains information about chromosome, coordinates, and gene name. We discussed the limitations of Excel in this scenario.
 3. Understanding limitations of a text editor. 
@@ -50,7 +51,7 @@ chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type
 
 
 
-## **_Let's understand differences between different brackets used in regular expressions_**
+## **_Let's understand the use of different brackets in regular expressions_**
 
 Copy and paste - **banana_aaaa** in a text file
 
