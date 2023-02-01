@@ -18,7 +18,7 @@ We need to target keyword "gene" in the third column. We need to be specific her
 **Output: 3.4M to 62.7K lines**
 
 
-Note: This could be a memory intensive step, so your computer might hang. It took 6 minutes on my computer to cut bookmarked lines (64 bit, 16 Gb RAM) Try cut/copy bookmarked lines instead of removing bookmarked lines. Un-bookmarked lines are far more in number than bookmarked lines. If this step is taking a lot of your time, please download the file from the link below for further processing -
+Note: This could be a memory intensive step, so your computer might hang. It took 6 minutes on my computer to cut bookmarked lines (64 bit, 16 Gb RAM) Try cut/copy bookmarked lines instead of removing bookmarked lines. Un-bookmarked lines are far more in number than bookmarked lines. If this step is taking time, please download the processed file from the link below for further downstream processing -
 
 **[Annotation file with gene feature](https://github.com/ankita86/ACHRI/blob/main/Workshop2_allgenes.txt)**
 
