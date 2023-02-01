@@ -22,7 +22,10 @@ Note: This could be a memory intensive step, so your computer might hang. It too
 **[Annotation file with gene feature](https://github.com/ankita86/ACHRI/blob/main/Workshop2_allgenes.txt)**
 
 
-Observe number of fields are different in each line below. **Even the row numbers are much lesser than complete file, still it is difficult to process using excel.**
+
+**Observe differences in three different lines of a gene annotation file. **
+**Even the row numbers are much lesser than complete file, still it is difficult to process using excel.**
+
 chr1	HAVANA	gene	65419	71585	.	+	.	gene_id "ENSG00000186092.7"; gene_type "protein_coding"; gene_name "OR4F5"; level 2; hgnc_id "HGNC:14825"; havana_gene "OTTHUMG00000001094.4";
 
 chr1	HAVANA	gene	1232237	1235041	.	+	.	gene_id "ENSG00000176022.7"; gene_type "protein_coding"; gene_name "B3GALT6"; level 2; hgnc_id "HGNC:17978"; tag "retrogene"; havana_gene "OTTHUMG00000001813.3";
