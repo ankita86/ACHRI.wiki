@@ -23,7 +23,7 @@ Note: This could be a memory intensive step, so your computer might hang. It too
 
 
 
-**Observe differences in three different lines of a gene annotation file. **
+**Observe differences in three different lines of a gene annotation file.**
 
 **Even the row numbers are much lesser than complete file, still it is difficult to process using excel.**
 
