@@ -26,8 +26,9 @@ Note: This could be a memory intensive step, so your computer might hang. It too
 
 **Observe differences in three different lines of a gene annotation file.**
 
-**Even the row numbers are much lesser than complete file, still it is difficult to process using excel.**
-
+ * Even the row numbers are much lesser than complete file, still it is difficult to process using excel.
+ * Genes names are trapped between other fields
+* Number of fields in col 9 vary (separated by ;)
 
 chr1	HAVANA	gene	65419	71585	.	+	.	gene_id "ENSG00000186092.7"; gene_type "protein_coding"; gene_name "OR4F5"; level 2; hgnc_id "HGNC:14825"; havana_gene "OTTHUMG00000001094.4";
 
