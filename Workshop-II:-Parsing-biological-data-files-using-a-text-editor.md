@@ -86,7 +86,7 @@ chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type
 
 step 5: level \d;\shgnc_id\s"HGNC:\d*";\s*havana_gene\s"OTTHUMG\d*[.]\d*";
 
-step 6: level \d;\s*havana_gene "OTTHUMG\d*[.]\d*";\
+step 6: level \d;\s*havana_gene\s"OTTHUMG\d*[.]\d*";
 
 step 7: Remove spaces at the end
 \s*$
