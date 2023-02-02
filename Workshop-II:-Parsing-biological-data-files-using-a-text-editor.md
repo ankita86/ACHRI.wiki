@@ -62,35 +62,26 @@ Copy and paste - **banana_aaaa** in a text file
 
 () --> represents remembered matches
 
-## **Exercise 3: Compare format of lines and remove tag IDs or replace tag IDs with nothing**
 
-chr1	HAVANA	gene	65419	71585	.	+	.	gene_id "ENSG00000186092.7"; gene_type "protein_coding"; gene_name "OR4F5"; level 2; hgnc_id "HGNC:14825"; havana_gene "OTTHUMG00000001094.4";
 
-chr1	HAVANA	gene	1232237	1235041	.	+	.	gene_id "ENSG00000176022.7"; gene_type "protein_coding"; gene_name "B3GALT6"; level 2; hgnc_id "HGNC:17978"; tag "retrogene"; havana_gene "OTTHUMG00000001813.3";
 
-chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type "protein_coding"; gene_name "CLCN6"; level 2; hgnc_id "HGNC:2024"; tag "ncRNA_host"; tag "overlapping_locus"; havana_gene "OTTHUMG00000002299.8";
+## **Exercise 3: Remove information not required like gene ids, gene_type and strand information etc.**
 
 
 
 
 
-## **Exercise 4: Find genes from sex and mitochondrial chromosomes**
+
+## **Excercise 4: Find genes from sex and mitochondrial chromosomes**
+
+^chr[Y|M|X]
+
+# Remove genes  that belong to sex and mitochondrial chromosomes
+^chr[Y|M|X].*
 
 
+## **Exercise 5: Remove and add "chr" prefix - One of the most common formatting thing in Bioinformatics!**
 
-Remove genes  that belong to sex and mitochondrial chromosomes
-
-
-
-## **Exercise 5: Removing unrequired information or information that is redundant or not useful for you**
-
-
-
-
-## **Exercise 6: Exclude strand information and other empty columns**
-
-
-
-## **Exercise 7: Remove and add "chr" prefix - One of the most common formatting things in Bioinformatics!**
+Magic symbol: ^
 
 
