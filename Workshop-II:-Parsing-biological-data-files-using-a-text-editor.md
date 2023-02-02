@@ -12,13 +12,13 @@
 
 ## **Exercise 1: Extract only “gene” feature from the annotation file**
 
-We need to target keyword "gene" in the third column. We need to be specific here othwerwise we'll pick up non-specific matches as well.
+We need to target keyword "gene" in the third column. We need to be specific here otherwise we'll pick up non-specific matches as well.
 ** – MULTIPLE WAYS TO DO SAME TASK :\b, \t**
 
 **Output: 3.4M to 62.7K lines**
 
 
-Note: This could be a memory intensive step, so your computer might hang. It took 6 minutes on my computer to cut bookmarked lines (64 bit, 16 Gb RAM). Try cut/copy bookmarked lines instead of removing bookmarked lines. Un-bookmarked lines are far more in number than bookmarked lines. If this step is taking time, please download the processed file from the link below for further downstream processing -
+Note: This could be a memory intensive step, so your computer might hang. It took 6 minutes on my computer to cut bookmarked lines (64 bit, 16 Gb RAM). Try cut/copy bookmarked lines (instead of removing bookmarked lines) and paste in a new file. Close the original file without saving it. Un-bookmarked lines are far more in number than bookmarked lines. If this step is taking time, please download the processed file from the link below for further downstream processing -
 
 **[Annotation file with gene feature](https://github.com/ankita86/ACHRI/blob/main/Workshop2_allgenes.txt)**
 
