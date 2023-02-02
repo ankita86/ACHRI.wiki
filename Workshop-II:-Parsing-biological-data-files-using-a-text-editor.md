@@ -84,7 +84,7 @@ chr1	HAVANA	gene	1232237	1235041	.	+	.	gene_id "ENSG00000176022.7"; gene_type "p
 
 chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type "protein_coding"; gene_name "CLCN6"; level 2; hgnc_id "HGNC:2024"; tag "ncRNA_host"; tag "overlapping_locus"; havana_gene "OTTHUMG00000002299.8";
 
-step 5: level \d;\shgnc_id "HGNC:\d*";\s*havana_gene "OTTHUMG\d*[.]\d*";
+step 5: level \d;\shgnc_id\s"HGNC:\d*";\s*havana_gene\s"OTTHUMG\d*[.]\d*";
 
 step 6: level \d;\s*havana_gene "OTTHUMG\d*[.]\d*";\
 
