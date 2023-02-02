@@ -65,7 +65,7 @@ Copy and paste - **banana_aaaa** in a text file
 
 
 
-## **Exercise 3: Remove information not required like gene ids, gene_type and strand information etc.**
+## **Exercise 3: Remove information not required or redundant for you like gene ids, gene_type and strand information etc.**
 
 
 
