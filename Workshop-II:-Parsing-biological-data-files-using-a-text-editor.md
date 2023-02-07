@@ -30,11 +30,11 @@ Note: This could be a memory intensive step, so your computer might hang. It too
  * Genes names are trapped between other fields
 * Number of fields in col 9 vary (separated by ;)
 
-chr1	HAVANA	gene	65419	71585	.	+	.	gene_id "ENSG00000186092.7"; gene_type "protein_coding"; gene_name "OR4F5"; level 2; hgnc_id "HGNC:14825"; havana_gene "OTTHUMG00000001094.4";
+chr1	HAVANA	gene	65419	71585	.	+	.	gene_id "ENSG00000186092.7"; gene_type "protein_coding"; gene_name "OR4F5"; level 2; hgnc_id "HGNC:14825"; havana_gene "OTTHUMG00000001094.4"; **[No tag present]**
 
-chr1	HAVANA	gene	1232237	1235041	.	+	.	gene_id "ENSG00000176022.7"; gene_type "protein_coding"; gene_name "B3GALT6"; level 2; hgnc_id "HGNC:17978"; tag "retrogene"; havana_gene "OTTHUMG00000001813.3";
+chr1	HAVANA	gene	1232237	1235041	.	+	.	gene_id "ENSG00000176022.7"; gene_type "protein_coding"; gene_name "B3GALT6"; level 2; hgnc_id "HGNC:17978"; **tag "retrogene";** havana_gene "OTTHUMG00000001813.3";
 
-chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type "protein_coding"; gene_name "CLCN6"; level 2; hgnc_id "HGNC:2024"; tag "ncRNA_host"; tag "overlapping_locus"; havana_gene "OTTHUMG00000002299.8";
+chr1	HAVANA	gene	11806096	11848079	.	+	.	gene_id "ENSG00000011021.23"; gene_type "protein_coding"; gene_name "CLCN6"; level 2; hgnc_id "HGNC:2024"; **tag "ncRNA_host"; tag "overlapping_locus";** havana_gene "OTTHUMG00000002299.8";
 
 
 
