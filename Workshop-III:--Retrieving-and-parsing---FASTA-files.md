@@ -1,17 +1,59 @@
-
 In this workshop, we will be focusing on –
+
 1. Retrieving and parsing FASTA files.
 2. We will work on other examples of routine data parsing exercises. For example, select/deselect identifiers containing some specific symbol.
 3. Explore web-based utilities for FASTA files.
 
+## Retrieving and parsing FASTA files.
+
+Download fasta file from GENCODE:
+
+[Protein-coding transcript translation sequences](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_43/gencode.v43.pc_translations.fa.gz)
+
+**Exercise 1: Extract headers of the FASTA file**
+
+_Patience is the key 😮‍💨_
+
+**Exercise 2: Simplify headers - keep Ensembl gene id, transcript and protein ID**
+
+**Exercise 3: Compute average transcript length, length of longest and shortest transcript**
+
+**Understanding limitations of notepad++ if we want to perform complex operations -**
+Extracting FASTA sequences by mapping IDs.
 
 
-Download fasta file of protein coding transcripts from GENCODE 
+## **BIOINFORMATICS: ROUTINE DATA WRANGLING EXERCISES : **
+
+Download this file to perform following operations - 
+
+**1. Create a comma separated identifiers from a list separated by new lines -**
+
+From -
+Sample3_104i.txt
+
+Sample4_0005.txt
+
+Sample4_0005.txt
+
+to
+
+Sample3_104i.txt,Sample4_0005.txt ,Sample4_0005.txt
+
+Solution: 
 
 
-Exercise 1: Extract headers of the FASTA file 
+**2. Find and remove identifiers containing alphabet with numeric code **
 
-Exercise 2: Simplify headers - keep Ensembl gene id, transcript and protein ID
+Sample3_**104i**.txt
 
-Exercise 3: Compute average transcript length, length of longest and shortest transcript
+Sample4_0005.txt
+
+Sample4_0005.txt
+
+
+
+**3. Remove duplicate identifiers**
+Sample4_0005.txt
+
+Sample4_0005.txt
 
