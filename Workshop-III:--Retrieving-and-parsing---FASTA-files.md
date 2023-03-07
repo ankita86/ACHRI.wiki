@@ -44,7 +44,7 @@ Sample3_104i.txt,Sample4_0005.txt ,Sample4_0005.txt
 Solution: 
 
 
-**2. Find and remove identifiers containing alphabet with numeric code **
+**2. Find and remove identifiers containing alphabet with numeric code -**
 
 Sample3_**104i**.txt
 
@@ -54,7 +54,7 @@ Sample4_0005.txt
 
 
 
-**3. Remove duplicate identifiers**
+**3. Remove duplicate identifiers-**
 Sample4_0005.txt
 
 Sample4_0005.txt
