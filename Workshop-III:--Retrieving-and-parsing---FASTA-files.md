@@ -26,6 +26,8 @@ Extracting FASTA sequences by mapping IDs.
 
 Download this file to perform following operations - 
 
+[Sample Identifiers](https://github.com/ankita86/ACHRI/blob/main/identifiers.txt)
+
 **1. Create a comma separated identifiers from a list separated by new lines -**
 
 From -
