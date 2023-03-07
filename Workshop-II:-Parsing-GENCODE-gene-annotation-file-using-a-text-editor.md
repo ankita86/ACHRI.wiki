@@ -105,4 +105,5 @@ step 7: Remove spaces at the end
 
 Magic symbol: ^
 
+![Workshop2_Figure3](https://user-images.githubusercontent.com/19689717/223509196-311f1f8c-1925-4919-8ac5-b734d3493c28.png)
 
