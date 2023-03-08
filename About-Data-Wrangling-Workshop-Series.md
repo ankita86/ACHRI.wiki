@@ -1,4 +1,4 @@
-# **About Data Wrangling Workshop Series!**
+# **Data Wrangling Workshop Series!**
 
 #bioinformatics
 
