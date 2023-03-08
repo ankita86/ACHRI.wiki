@@ -55,6 +55,9 @@ Sample4_0005.txt
 
 
 **3. Remove duplicate identifiers-**
+
+(Hint: Notepad++ --> Edit --> Line operations --> Remove duplicate lines)
+
 Sample4_0005.txt
 
 Sample4_0005.txt
