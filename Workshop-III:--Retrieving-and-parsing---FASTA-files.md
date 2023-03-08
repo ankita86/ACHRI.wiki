@@ -14,6 +14,11 @@ Download fasta file from GENCODE:
 
 _Patience is the key 😮‍💨_
 
+
+Download fasta identifiers if your notepad++ puts you on hold for long - 
+
+[Fasta identifiers](https://github.com/ankita86/ACHRI/blob/main/fasta_identifiers.txt)
+
 **Exercise 2: Simplify headers - keep Ensembl gene id, transcript and protein ID**
 
 **Exercise 3: Compute average transcript length, length of longest and shortest transcript**
@@ -26,7 +31,7 @@ Extracting FASTA sequences by mapping IDs.
 
 Download this file to perform following operations - 
 
-[Sample Identifiers](https://github.com/ankita86/ACHRI/blob/main/identifiers.txt)
+[Sample_identifiers](https://github.com/ankita86/ACHRI/blob/main/fasta_identifiers.txt)
 
 **1. Create a comma separated identifiers from a list separated by new lines -**
 
