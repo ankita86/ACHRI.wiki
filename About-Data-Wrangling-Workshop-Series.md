@@ -14,8 +14,8 @@ Even after attending bioinformatics workshops, most biologists and clinicians ei
 1. To understand the complexity of large datasets. 
 2. To handle and manage data by performing simple operations on text editors and command-line terminals.
 
-**Should I start with command terminals?** 😕 
+**Should I start with command terminals?** 
 
-_**After thinking deeply, my answer was "no.**_" Rather, I should start bioinformatics exercises on a graphical user interface (GUI), as it is easy to build a base with an interactive interface for novice users. After building a base with some concepts like regular expressions or regex, in the text editor, we'll gradually move to command terminals.
+_**After thinking deeply, my answer was "no.**_" 😕 Rather, I should start bioinformatics exercises on a graphical user interface (GUI), as it is easy to build a base with an interactive interface for novice users. After building a base with some concepts like regular expressions or regex, in the text editor, we'll gradually move to command terminals.
 
 Hope you'll enjoy this series!
