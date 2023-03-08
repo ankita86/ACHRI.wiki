@@ -4,7 +4,7 @@ In this workshop, we will be focusing on –
 2. We will work on other examples of routine data parsing exercises. For example, select/deselect identifiers containing some specific symbol.
 3. Explore web-based utilities for FASTA files.
 
-## Retrieving and parsing FASTA files.
+## **Retrieving and parsing FASTA files:**
 
 Download fasta file from GENCODE:
 
@@ -27,18 +27,22 @@ Download fasta identifiers if your notepad++ puts you on hold for long -
 Extracting FASTA sequences by mapping IDs.
 
 
-## **Web-based resources to perform different operations on FASTA file(s)-**
+## **Web-based resources to perform different operations on FASTA file(s):**
+
+Examples -
+1. Split headers
+2. Merge fasta files
+3. Extracting sequences by mapping identifiers
 
 
 
-
-## **BIOINFORMATICS: ROUTINE DATA WRANGLING EXERCISES : **
+## **Routine data wrangling exercises in Bioinformatics:**
 
 Download this file to perform following operations - 
 
 [Sample_identifiers](https://github.com/ankita86/ACHRI/blob/main/fasta_identifiers.txt)
 
-**1. Create a comma separated identifiers from a list separated by new lines -**
+**1. Create a comma separated identifiers from a list separated by new lines :**
 
 From -
 Sample3_104i.txt
