@@ -19,3 +19,5 @@ Even after attending bioinformatics workshops, most biologists 👩‍🔬 👨�
 _**After thinking deeply, my answer was: "no.**_" 😕 Rather, I should start bioinformatics exercises on a graphical user interface (GUI), as it is easy to build a base with an interactive interface for novice users. After building a base with some concepts like regular expressions or regex, in the text editor, we'll gradually move to command terminals.
 
 Hope you'll enjoy this series!
+
+**For any queries, please email: ankita@ucalgary.ca**
