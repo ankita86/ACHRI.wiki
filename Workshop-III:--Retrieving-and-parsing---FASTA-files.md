@@ -31,14 +31,14 @@ Paste these two lines in Notepad++ -
 
 ``Jill has $200 in his college bagpack``
 
-* Solution: Find regular expression - has\s([$]\d*).* and replace by \1
+* Solution: Find regular expression - `has\s([$]\d*).*` and replace by \1
 
 
 
 **Exercise 2: Simplify headers - for example, keep only Ensembl protein ID and gene name**
 
 (a). Extracting only protein IDs -
-* Solution: Find [|]ENST.* and replace by nothing.
+* Solution: Find `[|]ENST.*` and replace by nothing.
 
 (b). Extracting only transcript IDs -
 * Solution: 
