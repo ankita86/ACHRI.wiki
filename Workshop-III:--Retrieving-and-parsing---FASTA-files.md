@@ -21,7 +21,7 @@ Note: Download list of FASTA identifiers if your notepad++ is taking too long - 
 
 
 ### **Learning capture groups and backreferences functionality of Notepad++ by an example and implementing it for exercise 2 and 3**
-This is a great utility when you want to capture a pattern buried inside the text and want to get rid of non-required information. Using this functionality, constructing patterns become easier and shorter. Idea is to subset the pattern or capture group in parenthesis i.e. () and then use backreference to retrieve it.
+This is a great utility when you want to capture a pattern buried inside the text and want to get rid of non-required information. Using this functionality, constructing patterns become easier and shorter. Idea is to subset the pattern or capture group in parenthesis i.e. () - whatever inside the parenthesis is what you want to keep and then use backreference to retrieve it.
 
 
 More information: https://npp-user-manual.org/docs/searching/ [Section: Capture Groups and Backreferences]
