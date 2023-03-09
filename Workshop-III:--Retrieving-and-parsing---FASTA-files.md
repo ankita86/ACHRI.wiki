@@ -27,7 +27,7 @@ Download fasta identifiers if your notepad++ puts you on hold for long -
 Extracting FASTA sequences by mapping IDs.
 
 
-## **Web-based resources to perform different operations on FASTA file(s):**
+## **Web-based resources to perform different operations on small FASTA file(s):**
 
 Examples -
 1. Split headers
