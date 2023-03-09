@@ -21,7 +21,11 @@ Note: Download list of FASTA identifiers if your notepad++ is taking too long - 
 
 
 ### **Learning capture groups and backreferences functionality of Notepad++ by an example and implementing it for exercise 2 and 3**
-_Backreferences match the same text as previously matched by a capturing group_
+This is a great utility when you want to capture a pattern buried inside text and removing other non-required information. Pattern construct is shorter in this case. Idea is to subset the pattern or capture group in parenthesis i.e. () and then use backreference to retrieve it.
+
+
+More information: https://npp-user-manual.org/docs/searching/ [Section: Capture Groups and Backreferences]
+
 
 Example - Extract only student's name and amount, exclude any other information:
 
