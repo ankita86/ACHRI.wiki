@@ -77,4 +77,4 @@ Sample4_0005.txt
 Sample4_0005.txt
 
 
-**4. Comparing and find differences two files- **
+**4. Comparing two files using Notepad++ plugin feature- **
