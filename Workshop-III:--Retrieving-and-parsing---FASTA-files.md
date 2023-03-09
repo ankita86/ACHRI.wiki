@@ -1,8 +1,8 @@
 In this workshop, we will be focusing on –
 
 1. Retrieving and parsing FASTA files.
-2. We will work on other examples of routine data parsing exercises. For example, select/deselect identifiers containing some specific symbol.
-3. Explore web-based utilities for FASTA files.
+2. We will work on other examples of routine data parsing exercises. For example, select/deselect identifiers containing some specific symbol, duplicate lines, comparing files.
+3. Explore web-based utilities for *small* FASTA files.
 
 ## **Retrieving and parsing FASTA files:**
 
@@ -10,33 +10,37 @@ Download fasta file from GENCODE:
 
 [Protein-coding transcript translation sequences](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_43/gencode.v43.pc_translations.fa.gz)
 
-**Exercise 1: Extract headers of the FASTA file**
+**Exercise 1: Extract headers/identifiers of the FASTA file**
+
+* Hint: Use bookmark feature 
 
 _Patience is the key 😮‍💨_
 
 
-Download fasta identifiers if your notepad++ puts you on hold for long - 
-
-[Fasta identifiers](https://github.com/ankita86/ACHRI/blob/main/fasta_identifiers.txt)
+Note: Download list of FASTA identifiers if your notepad++ is taking too long -  [Fasta identifiers](https://github.com/ankita86/ACHRI/blob/main/fasta_identifiers.txt)
 
 
 ### **Learning capture groups and backreferences functionality of Notepad++ by an example and implementing it for exercise 2 and 3**
 _Backreferences match the same text as previously matched by a capturing group_
 
-Example - Extract only student's name and money and want to exclude other information.
+Example - Extract only student's name and amount, exclude any other information:
 
-paste these two lines in Notepad++
+Paste these two lines in Notepad++ -
 
-Jack has $100 in her school bag
+``Jack has $100 in her school bag``
 
-Jill has $200 in his school bag
+``Jill has $200 in his school bag``
 
 * Solution: Find regular expression - has\s([$]\d*).* and replace by \1
 
 
+
 **Exercise 2: Simplify headers - for example, keep only Ensembl protein ID and gene name**
 
+
+
 **Exercise 3: Compute average transcript length, length of longest and shortest transcript**
+
 
 **Understanding limitations of notepad++ if we want to perform complex operations -**
 Extracting FASTA sequences by mapping IDs.
