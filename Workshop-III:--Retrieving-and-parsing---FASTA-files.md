@@ -38,19 +38,28 @@ Paste these two lines in Notepad++ -
 **Exercise 2: Simplify headers - for example, keep only Ensembl protein ID and gene name**
 
 (a). Extracting only protein IDs -
-* Solution: 
+* Solution: Find [|]ENST\d*[.]\d[|].* and replace by nothing.
 
 (b). Extracting only transcript IDs -
 * Solution: 
+>ENSP.*[|](ENST\d*[.]\d*).* 
+replace by \1
 
 
 **Exercise 3: Retrieving protein ID length and then calculating length of longest and shortest transcript**
 
 (a). Extracting protein IDs and length -
-* Solution:
+* Solution: 
+
+[|]ENST.*([|]\d*)
+replace by \1
 
 (b). Extracting protein IDs, gene name and length
 * Solution:
+
+[|]ENST.*([|].*[|]\d*)
+replace by
+\1
 
 
 **Understanding limitations of notepad++ if we want to perform complex operations -**
@@ -58,6 +67,8 @@ Extracting FASTA sequences by mapping IDs.
 
 
 ## **Web-based resources to perform different operations on small FASTA file(s):**
+
+[FaBox](https://users-birc.au.dk/~palle/php/fabox/index.php)
 
 Examples -
 1. Split headers
