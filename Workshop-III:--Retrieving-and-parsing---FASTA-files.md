@@ -20,10 +20,20 @@ Download fasta identifiers if your notepad++ puts you on hold for long -
 [Fasta identifiers](https://github.com/ankita86/ACHRI/blob/main/fasta_identifiers.txt)
 
 
-### **Learning capture groups and backreferences functionality of Notepad++ by doing exercise 2 and 3**
+### **Learning capture groups and backreferences functionality of Notepad++ by an example and implementing it for exercise 2 and 3**
+_Backreferences match the same text as previously matched by a capturing group_
+
+Example - Extract only student's name and money and want to exclude other information.
+
+paste these two lines in Notepad++
+
+Jack has $100 in her school bag
+Jill has $200 in his school bag
+
+Find regular expression - has\s([$]\d*).* and replace by \1
 
 
-**Exercise 2: Simplify headers - keep Ensembl gene id, transcript and protein ID**
+**Exercise 2: Simplify headers - for example, keep only Ensembl protein ID and gene name**
 
 **Exercise 3: Compute average transcript length, length of longest and shortest transcript**
 
