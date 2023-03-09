@@ -28,9 +28,10 @@ Example - Extract only student's name and money and want to exclude other inform
 paste these two lines in Notepad++
 
 Jack has $100 in her school bag
+
 Jill has $200 in his school bag
 
-Find regular expression - has\s([$]\d*).* and replace by \1
+* Solution: Find regular expression - has\s([$]\d*).* and replace by \1
 
 
 **Exercise 2: Simplify headers - for example, keep only Ensembl protein ID and gene name**
@@ -69,7 +70,7 @@ to
 
 Sample3_104i.txt,Sample4_0005.txt ,Sample4_0005.txt
 
-Solution: 
+* Solution: 
 
 
 **2. Find and remove identifiers containing alphabet with numeric code -**
@@ -80,11 +81,11 @@ Sample4_0005.txt
 
 Sample4_0005.txt
 
-
+* Solution:
 
 **3. Remove duplicate identifiers-**
 
-(Hint: Notepad++ --> Edit --> Line operations --> Remove duplicate lines)
+(* Hint: Notepad++ --> Edit --> Line operations --> Remove duplicate lines)
 
 Sample4_0005.txt
 
