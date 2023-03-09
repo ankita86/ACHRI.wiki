@@ -119,3 +119,6 @@ Sample4_0005.txt
 
 
 **4. Comparing two files using **Notepad++ plugin feature**- **
+
+![compare](https://user-images.githubusercontent.com/19689717/224182465-4e18c9bb-5bc8-4011-85ce-060ae30c378f.png)
+
