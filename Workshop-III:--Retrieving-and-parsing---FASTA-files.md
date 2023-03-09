@@ -42,7 +42,8 @@ Paste these two lines in Notepad++ -
 
 (b). Extracting only transcript IDs -
 * Solution: 
-[>]ENSP.*[|](ENST\d*[.]\d*).*  replace by \1
+`>ENSP.*[|](ENST\d*[.]\d*).*`
+  replace by \1
 
 
 **Exercise 3: Retrieving protein ID length and then calculating length of longest and shortest transcript**
