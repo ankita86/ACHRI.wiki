@@ -31,13 +31,13 @@ Paste these two lines in Notepad++ -
 
 ``Jill has $200 in his college bagpack``
 
-* Solution: Find regular expression - `has\s([$]\d*).*` and replace by \1
+* Solution: Find regular expression - `has\s([$]\d*).*` and replace by \1 as shown in two snapshots -
 
-Find
+**Find**
 
 ![backreference_1](https://user-images.githubusercontent.com/19689717/224183507-343b11fb-ac51-4109-ac0d-fdc33c043fd0.PNG)
 
-Replace
+**Replace**
 
 ![backreference_2](https://user-images.githubusercontent.com/19689717/224183333-db57b3e0-3aa3-44ff-9603-fa5344541d84.PNG)
 
