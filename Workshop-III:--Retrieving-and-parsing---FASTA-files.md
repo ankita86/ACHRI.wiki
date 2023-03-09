@@ -27,7 +27,7 @@ Example - Extract only student's name and amount, exclude any other information:
 
 Paste these two lines in Notepad++ -
 
-``Jack has $100 in her school bag``
+``Jack has $100 in his school bag``
 
 ``Jill has $200 in his school bag``
 
@@ -37,9 +37,20 @@ Paste these two lines in Notepad++ -
 
 **Exercise 2: Simplify headers - for example, keep only Ensembl protein ID and gene name**
 
+(a). Extracting only protein IDs -
+* Solution: 
+
+(b). Extracting only transcript IDs -
+* Solution: 
 
 
-**Exercise 3: Compute average transcript length, length of longest and shortest transcript**
+**Exercise 3: Retrieving protein ID length and then calculating length of longest and shortest transcript**
+
+(a). Extracting protein IDs and length -
+* Solution:
+
+(b). Extracting protein IDs, gene name and length
+* Solution:
 
 
 **Understanding limitations of notepad++ if we want to perform complex operations -**
@@ -96,4 +107,4 @@ Sample4_0005.txt
 Sample4_0005.txt
 
 
-**4. Comparing two files using Notepad++ plugin feature- **
+**4. Comparing two files using **Notepad++ plugin feature**- **
