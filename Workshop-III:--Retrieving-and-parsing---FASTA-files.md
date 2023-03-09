@@ -19,6 +19,10 @@ Download fasta identifiers if your notepad++ puts you on hold for long -
 
 [Fasta identifiers](https://github.com/ankita86/ACHRI/blob/main/fasta_identifiers.txt)
 
+
+### **Learning capture groups and backreferences functionality of Notepad++ by doing exercise 2 and 3**
+
+
 **Exercise 2: Simplify headers - keep Ensembl gene id, transcript and protein ID**
 
 **Exercise 3: Compute average transcript length, length of longest and shortest transcript**
