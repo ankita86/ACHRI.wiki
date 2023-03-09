@@ -29,7 +29,7 @@ Paste these two lines in Notepad++ -
 
 ``Jack has $100 in his school bag``
 
-``Jill has $200 in his school bag``
+``Jill has $200 in his college bagpack``
 
 * Solution: Find regular expression - has\s([$]\d*).* and replace by \1
 
