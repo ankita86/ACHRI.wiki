@@ -51,13 +51,13 @@ Paste these two lines in Notepad++ -
 (a). Extracting protein IDs and length -
 * Solution: 
 
-[|]ENST.*([|]\d*)
+`[|]ENST.*([|]\d*)`
 replace by \1
 
 (b). Extracting protein IDs, gene name and length
 * Solution:
 
-[|]ENST.*([|].*[|]\d*)
+`[|]ENST.*([|].*[|]\d*)`
 replace by
 \1
 
