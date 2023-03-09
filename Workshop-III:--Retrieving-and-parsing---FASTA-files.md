@@ -107,7 +107,7 @@ Sample4_0005.txt
 
 Sample4_0005.txt
 
-* Solution: Find **Sample\d+_\d*[A-Za-z].txt** and replace by nothing.
+* Solution: Find `**Sample\d+_\d*[A-Za-z].txt`** and replace by nothing.
 
 **3. Remove duplicate identifiers-**
 
