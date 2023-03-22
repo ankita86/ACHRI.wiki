@@ -1,9 +1,8 @@
-Single cell expression atlas (21 species, 355 studies)
+**Single cell expression atlas (21 species, 355 studies)**
 
 Zebrafish: 14 experiments
 
- https://www.ebi.ac.uk/gxa/sc/experiments?species=%22danio%20rerio%22
-
+**[Zebrafish scRNA experiments](https://www.ebi.ac.uk/gxa/sc/experiments?species=%22danio%20rerio%22)**
 
 How to use - 
 For example, Every study is hyperlinked to data via study. 
