@@ -3,6 +3,7 @@ Public Datasets for Zebrafish :
 
 ![zebrafish](https://user-images.githubusercontent.com/19689717/227002544-30279b39-0b1b-45a3-80b1-4e17c45cb11a.PNG)
 
+Image credits: https://news.mit.edu/2022/smarter-zebrafish-study-1118
 
 
 [Zebrahub](https://zebrahub.ds.czbiohub.org/)
