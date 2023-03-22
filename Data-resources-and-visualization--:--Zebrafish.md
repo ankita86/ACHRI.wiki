@@ -1,5 +1,29 @@
-**Single cell expression atlas (21 species, 355 studies)**
-(As on March 22, 2023)
+
+Public Datasets for Zebrafish :
+
+![zebrafish](https://user-images.githubusercontent.com/19689717/227002544-30279b39-0b1b-45a3-80b1-4e17c45cb11a.PNG)
+
+
+
+[Zebrahub](https://zebrahub.ds.czbiohub.org/)
+
+Full dataset has 10 stages, 40 embryos - (As on March 22, 2023)
+
+"This comprehensive dataset encompasses 10 developmental stages, ranging from end-of-gastrulation embryos to 10-day-old larvae (including bud-stage, 5-, 10-, 15-, 20-, 30-somite stages, as well as 2-, 3-, 5-, and 10-days post-fertilization), with four embryos sequenced per time point and a total of around 120,440 cells analyzed."
+
+
+[Access to data on Zebrahub](https://zebrahub.ds.czbiohub.org/data) - ScRNA and Imaging Data
+
+
+Google drive link provides access to transcriptomics (processed) and Imaging data.
+
+
+[Raw sequencing reads](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA940501)
+
+**Single cell expression atlas** 
+
+(21 species, 355 studies) -  (As on March 22, 2023)
+
 
 Zebrafish: 14 experiments 
 
@@ -16,7 +40,7 @@ Visualization (Cell plots and marker genes): https://www.ebi.ac.uk/gxa/sc/experi
 Download: https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/downloads
 
 **Expression Atlas -**
-(65 species, 4,315 studies, 153,212 assays)
+(65 species, 4,315 studies, 153,212 assays) -  (As on March 22, 2023)
 
 [Example study](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results)
 
