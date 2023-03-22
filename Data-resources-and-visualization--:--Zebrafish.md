@@ -13,12 +13,14 @@ Full dataset has 10 stages, 40 embryos - (As on March 22, 2023)
 "This comprehensive dataset encompasses 10 developmental stages, ranging from end-of-gastrulation embryos to 10-day-old larvae (including bud-stage, 5-, 10-, 15-, 20-, 30-somite stages, as well as 2-, 3-, 5-, and 10-days post-fertilization), with four embryos sequenced per time point and a total of around 120,440 cells analyzed."
 
 
-[Access to data on Zebrahub](https://zebrahub.ds.czbiohub.org/data) - scRNA and Imaging Data
+[Access to data on Zebrahub](https://zebrahub.ds.czbiohub.org/data): scRNA and Imaging Data
 
 
 Google drive link provides access to transcriptomics (processed) and Imaging data.
 
 ![Download_Zebrahub_gdrive](https://user-images.githubusercontent.com/19689717/227005418-47223b4c-206e-4fdd-8268-19258b5ccba0.PNG)
+
+**Access to raw data -**
 
 [Raw sequencing reads](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA940501)
 
@@ -42,10 +44,13 @@ Example:
 
 * There is an option to visualize as well as download data -
 
-Visualization (Cell plots and marker genes): 
+* Visualization (Cell plots and marker genes): 
+
 https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne
 
-Download: https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/downloads
+* Download:
+
+ https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/downloads
 
 ![Download_ensembl_Zebrafish_scRNA](https://user-images.githubusercontent.com/19689717/227005615-8a563661-81c9-42b9-8576-f223f540e736.PNG)
 
