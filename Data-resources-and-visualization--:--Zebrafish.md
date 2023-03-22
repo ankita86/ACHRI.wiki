@@ -22,7 +22,7 @@ Google drive link provides access to transcriptomics (processed) and Imaging dat
 [Raw sequencing reads](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA940501)
 
 
-## **Single cell expression atlas** 
+## [Single Cell Expression Atlas](https://www.ebi.ac.uk/gxa/sc/home)
 
 (21 species, 355 studies) -  (As on March 22, 2023)
 
@@ -31,13 +31,15 @@ Google drive link provides access to transcriptomics (processed) and Imaging dat
 
 **[Zebrafish scRNA experiments](https://www.ebi.ac.uk/gxa/sc/experiments?species=%22danio%20rerio%22)**
 
-How to use - 
+**How to use -** 
 
-Example: Every study is hyperlinked to data. 
+Example: 
 
-On clicking this hyperlink - [Zebrafish example study](https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne)
+* Every study is hyperlinked to data. 
 
-There is an option to visualize as well as download data -
+* On clicking this hyperlink - [Zebrafish example study](https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne)
+
+* There is an option to visualize as well as download data -
 
 Visualization (Cell plots and marker genes): 
 https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne
@@ -45,12 +47,15 @@ https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne
 Download: https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/downloads
 
 
-## **Expression Atlas -**
+## [Expression Atlas](https://www.ebi.ac.uk/gxa/home)
+
+
 (65 species, 4,315 studies, 153,212 assays) -  (As on March 22, 2023)
 
 [Example study](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results)
 
 Visualization (using TPM/FPKM values for different developmental stages): https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results
+
 Download - https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Downloads
 
 
