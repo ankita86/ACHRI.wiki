@@ -63,9 +63,13 @@ https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne
 
 [Example study](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results)
 
-Visualization (using TPM/FPKM values for different developmental stages): https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results
+* Visualization (using TPM/FPKM values for different developmental stages):
+ 
+https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results
 
-Download - https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Downloads
+* Download:
+
+ https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Downloads
 
 ![Download_ensembl_Zebrafish_RNA](https://user-images.githubusercontent.com/19689717/227005655-213ef9c0-374d-4ef1-a7ad-2a560fe596cb.PNG)
 
