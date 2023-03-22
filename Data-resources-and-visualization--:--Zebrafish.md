@@ -42,7 +42,7 @@ Example:
 
 * On clicking this hyperlink - [Zebrafish example study](https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne)
 
-* There is an option to visualize as well as download data -
+There is an option to visualize as well as download data -
 
 * Visualization (Cell plots and marker genes): 
 
