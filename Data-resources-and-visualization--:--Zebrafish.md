@@ -6,7 +6,7 @@ Public Datasets for Zebrafish :
 Image credits: https://news.mit.edu/2022/smarter-zebrafish-study-1118
 
 
-[Zebrahub](https://zebrahub.ds.czbiohub.org/)
+## [Zebrahub](https://zebrahub.ds.czbiohub.org/)
 
 Full dataset has 10 stages, 40 embryos - (As on March 22, 2023)
 
@@ -21,26 +21,31 @@ Google drive link provides access to transcriptomics (processed) and Imaging dat
 
 [Raw sequencing reads](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA940501)
 
-**Single cell expression atlas** 
+
+## **Single cell expression atlas** 
 
 (21 species, 355 studies) -  (As on March 22, 2023)
 
 
-Zebrafish: 14 experiments 
+**Zebrafish: 14 experiments **
 
 **[Zebrafish scRNA experiments](https://www.ebi.ac.uk/gxa/sc/experiments?species=%22danio%20rerio%22)**
 
 How to use - 
-For example, Every study is hyperlinked to data via study. 
 
-On clicking the hyperlink - [Zebrafish example study](https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne)
+Example: Every study is hyperlinked to data. 
+
+On clicking this hyperlink - [Zebrafish example study](https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne)
 
 There is an option to visualize as well as download data -
 
-Visualization (Cell plots and marker genes): https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne
+Visualization (Cell plots and marker genes): 
+https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne
+
 Download: https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/downloads
 
-**Expression Atlas -**
+
+## **Expression Atlas -**
 (65 species, 4,315 studies, 153,212 assays) -  (As on March 22, 2023)
 
 [Example study](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results)
