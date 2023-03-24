@@ -86,4 +86,4 @@ Select your species of interest using Search by filters option -
 
 ![Download_scrna_portal](https://user-images.githubusercontent.com/19689717/227428071-09481584-fe1c-4c32-8ac3-e7c9e7805ff2.PNG)
 
-**Sign in requires to Download data**
+**Sign in is required to Download data**
