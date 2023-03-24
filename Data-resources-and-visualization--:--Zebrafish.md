@@ -38,7 +38,7 @@ Google drive link provides access to transcriptomics (processed) and Imaging dat
 
 Example: 
 
-* Every study is hyperlinked to data. 
+* Every study is hyperlinked to the data. 
 
 * On clicking this hyperlink - [Zebrafish example study](https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9193/results/tsne)
 
@@ -78,7 +78,8 @@ https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results
 
 527 studies, 31,869,678 cells (As on March 22, 2022)
 
-Select your species of interest by filtering species (Search by filters)
+Select your species of interest using Search by filters option -
+
 ![Download_scrna_portal_1](https://user-images.githubusercontent.com/19689717/227428013-7da3bfbb-9e3f-47b3-befb-8003f2a2a99c.PNG)
 
 **Visualization-**
