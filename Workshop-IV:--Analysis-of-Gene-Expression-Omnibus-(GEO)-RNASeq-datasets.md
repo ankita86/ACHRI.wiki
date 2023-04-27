@@ -8,7 +8,7 @@
 **Brief overview:** Genes that are either human-specific or have a human-enriched expression pattern are essential to understand the evolution and development of the human cortex. The authors of this study focused on establishing the role of the gene LGALS3BP (a well-known cancer biomarker) in understanding human corticogenesis. The aim of this study is – “To decipher the molecular mechanisms through which LGALS3BP modulates human neurogenesis, human neural progenitors (NPC) distribution, and gyrification”. 
 
 
-**Bulk RNASeq dataset: **Stage-specific bulk RNASeq of cerebral organoids (in addition to other datasets like scRNA, proteome). This study analysed RNASeq longitudinal expression of LGALS3BP. 
+**Bulk RNASeq dataset:** Stage-specific bulk RNASeq of cerebral organoids (in addition to other datasets like scRNA, proteome). This study analysed RNASeq longitudinal expression of LGALS3BP. 
 
 **Link to the GEO dataset:** [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181405)
 
