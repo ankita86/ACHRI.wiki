@@ -4,13 +4,13 @@
 [Tutorial - NCBI-generated RNA-seq count data](https://www.ncbi.nlm.nih.gov/geo/info/rnaseqcounts.html?utm_source=ncbi_insights&utm_medium=referral&utm_campaign=geo-human-rna-seq-20230419)
 
 
-**Dataset 1**: Kyrousi C, O'Neill AC, Brazovskaja A, He Z et al. Extracellular LGALS3BP regulates neural progenitor position and relates to human cortical complexity. Nat Commun 2021 Nov 2;12(1):6298. PMID: [34728600](https://www.ncbi.nlm.nih.gov/pubmed/34728600)
+**Dataset 1**: Kyrousi C, O'Neill AC, Brazovskaja A, He Z et al. Extracellular _LGALS3BP_ regulates neural progenitor position and relates to human cortical complexity. Nat Commun 2021 Nov 2;12(1):6298. PMID: [34728600](https://www.ncbi.nlm.nih.gov/pubmed/34728600)
 
 
-**Brief overview:** Genes that are either human-specific or have a human-enriched expression pattern are essential to understand the evolution and development of the human cortex. The authors of this study focused on establishing the role of the gene LGALS3BP (a well-known cancer biomarker) in understanding human corticogenesis. The aim of this study is – “To decipher the molecular mechanisms through which LGALS3BP modulates human neurogenesis, human neural progenitors (NPC) distribution, and gyrification”. 
+**Brief overview:** Genes that are either human-specific or have a human-enriched expression pattern are essential to understand the evolution and development of the human cortex. The authors of this study focused on establishing the role of the gene _LGALS3BP_ (a well-known cancer biomarker) in understanding human corticogenesis. The aim of this study is – “To decipher the molecular mechanisms through which LGALS3BP modulates human neurogenesis, human neural progenitors (NPC) distribution, and gyrification”. 
 
 
-**Bulk RNASeq dataset:** Stage-specific bulk RNASeq of cerebral organoids (in addition to other datasets like scRNA, proteome). This study analysed RNASeq longitudinal expression of LGALS3BP. 
+**Bulk RNASeq dataset:** Stage-specific bulk RNASeq of cerebral organoids (in addition to other datasets like scRNA, proteome). This study analysed RNASeq longitudinal expression of _LGALS3BP_. 
 
 **Link to the GEO dataset:** [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181405)
 
