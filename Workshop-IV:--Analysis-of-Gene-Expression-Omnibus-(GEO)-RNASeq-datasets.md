@@ -21,4 +21,4 @@ Resource to analyze: GEO's GEO2R utility.
 
 ![image](https://user-images.githubusercontent.com/19689717/234934248-75f294bd-b3d8-4176-83e9-26dbee8d04dc.png)
 
-[ **Download Excel datasheet for Objective 1** ](https://github.com/ankita86/ACHRI/blob/main/Sample_TPM_genes_workshopIV.xlsx)
+[ **Download Excel sheet for Objective 1** ](https://github.com/ankita86/ACHRI/blob/main/Sample_TPM_genes_workshopIV.xlsx)
