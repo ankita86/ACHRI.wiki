@@ -1,6 +1,8 @@
 
 ### **GEO Dataset and questions for Workshop IV**
 
+[Tutorial - NCBI-generated RNA-seq count data](https://www.ncbi.nlm.nih.gov/geo/info/rnaseqcounts.html?utm_source=ncbi_insights&utm_medium=referral&utm_campaign=geo-human-rna-seq-20230419)
+
 
 **Dataset 1**: Kyrousi C, O'Neill AC, Brazovskaja A, He Z et al. Extracellular LGALS3BP regulates neural progenitor position and relates to human cortical complexity. Nat Commun 2021 Nov 2;12(1):6298. PMID: [34728600](https://www.ncbi.nlm.nih.gov/pubmed/34728600)
 
