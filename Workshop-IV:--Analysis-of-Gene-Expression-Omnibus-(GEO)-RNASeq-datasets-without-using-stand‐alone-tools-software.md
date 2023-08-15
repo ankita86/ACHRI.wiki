@@ -27,7 +27,7 @@ As on Aug 15, 2023 -
 
 **Link to the GEO dataset (GSE181405):** [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181405)
 
-**Objectives of workshop IV:**
+**Objectives of this workshop:**
 
 1.	Find differentially expressed genes between different stages of wild-type cerebral organoids (7 stages: 17, 23, 40, 70, 120, 140 and 158 days).
 2.	To examine the longitudinal expression of other human-specific or differentially expressed genes implicated in the cortical development.
