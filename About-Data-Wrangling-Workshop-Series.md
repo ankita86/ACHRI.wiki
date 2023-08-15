@@ -1,4 +1,4 @@
-> > # ** About Data Wrangling Workshops [Three workshops - Workshop 1-3 in wiki]**
+> > # **About Data Wrangling Workshops [Three workshops - Workshop 1-3 in wiki]**
 
 
 #bioinformatics
