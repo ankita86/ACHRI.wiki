@@ -15,9 +15,6 @@ As on Aug 15, 2023 -
 **Dataset 1**: Kyrousi C, O'Neill AC, Brazovskaja A, He Z et al. Extracellular _LGALS3BP_ regulates neural progenitor position and relates to human cortical complexity. Nat Commun 2021 Nov 2;12(1):6298. PMID: [34728600](https://www.ncbi.nlm.nih.gov/pubmed/34728600)
 
 
-**Link to the GEO dataset:** [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181405)
-
-
 **Brief overview:** Genes that are either human-specific or have a human-enriched expression pattern are essential to understand the evolution and development of the human cortex. The authors of this study focused on establishing the role of the gene _LGALS3BP_ (a well-known cancer biomarker) in understanding human corticogenesis. The aim of this study is – “To decipher the molecular mechanisms through which _LGALS3BP_ modulates human neurogenesis, human neural progenitors (NPC) distribution, and gyrification”. 
 
 
@@ -32,8 +29,9 @@ As on Aug 15, 2023 -
 
 **Objectives of workshop IV:**
 
-1.	To examine the longitudinal expression of other human-specific or differentially expressed genes implicated in the cortical development.
-2.	Find differentially expressed genes between different stages of wild-type cerebral organoids (7 stages: 17, 23, 40, 70, 120, 140 and 158 days).
+1.	Find differentially expressed genes between different stages of wild-type cerebral organoids (7 stages: 17, 23, 40, 70, 120, 140 and 158 days).
+2.	To examine the longitudinal expression of other human-specific or differentially expressed genes implicated in the cortical development.
+
 
 Resource to analyze: GEO's GEO2R utility. 
 
