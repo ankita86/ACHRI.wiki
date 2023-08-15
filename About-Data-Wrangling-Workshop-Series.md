@@ -1,8 +1,9 @@
-> > # **Data Wrangling Workshop Series**
+> > # ** About Data Wrangling Workshops [Three workshops - Workshop 1-3 in wiki]**
+
 
 #bioinformatics
 
-This workshop aims to make researchers bioinformatics-ready by introducing some examples and hands-on exercises that help them understand the basics and challenges of data retrieval and manipulation.
+This workshop aims to make researchers bioinformatics-ready by introducing some examples and hands-on exercises that help them understand the basics and challenges of data retrieval and manipulation. These three workshops were conducted using Notepad++ without using any command-line.
 
 
 **How to start this workshop series was biggest ❓  for me.** 
