@@ -10,6 +10,7 @@ As on Aug 15, 2023 -
 **"Why NCBI generates RNA-seq count data**
 **A major barrier to fully exploiting and reanalyzing the massive volumes of public RNA-seq data archived by SRA is the cost and effort required to consistently process raw RNA-seq reads into concise formats that summarize the expression results. To help address this need, the NCBI SRA and GEO teams have built a pipeline that precomputes RNA-seq gene expression counts and delivers them as count matrices that may be incorporated into commonly used differential expression analysis and visualization software."**
 
+## **Dataset and questions**
 
 **Dataset 1**: Kyrousi C, O'Neill AC, Brazovskaja A, He Z et al. Extracellular _LGALS3BP_ regulates neural progenitor position and relates to human cortical complexity. Nat Commun 2021 Nov 2;12(1):6298. PMID: [34728600](https://www.ncbi.nlm.nih.gov/pubmed/34728600)
 
@@ -22,7 +23,12 @@ As on Aug 15, 2023 -
 
 **Bulk RNASeq dataset:** Stage-specific bulk RNASeq of cerebral organoids (in addition to other datasets like scRNA, proteome). This study analysed RNASeq longitudinal expression of _LGALS3BP_. 
 
-**Link to the GEO dataset:** [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181405)
+
+![image](https://github.com/ankita86/ACHRI/assets/19689717/0c2fd8df-bcda-4a5a-9889-4c4dba823cbc)
+
+
+
+**Link to the GEO dataset (GSE181405):** [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181405)
 
 **Objectives of workshop IV:**
 
