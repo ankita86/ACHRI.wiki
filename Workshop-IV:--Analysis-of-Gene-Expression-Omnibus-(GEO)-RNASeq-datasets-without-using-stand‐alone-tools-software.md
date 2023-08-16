@@ -33,7 +33,11 @@ As on Aug 15, 2023 -
 2.	To examine the longitudinal expression of other human-specific or differentially expressed genes implicated in the cortical development.
 
 
-Resource to analyze: GEO's GEO2R utility. 
+Analysis methods - 
+
+NCBI's GEO2R utility - It is a web-based tool to perform differential expression analysis of RNASeq and microarray datasets. 
+
+Usage and limitations - [GEO2R](https://www.ncbi.nlm.nih.gov/geo/info/geo2r.html#vooma)
 
 ![image](https://user-images.githubusercontent.com/19689717/234934248-75f294bd-b3d8-4176-83e9-26dbee8d04dc.png)
 
