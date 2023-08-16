@@ -24,7 +24,12 @@
 
 1.	Find differentially expressed genes between different stages of wild-type cerebral organoids (7 stages: 17, 23, 40, 70, 120, 140 and 158 days).
 2.	To examine the longitudinal expression of other human-specific or differentially expressed genes implicated in the cortical development.
-        Download Excel sheet for Objective 2
+
+### **Premise of objective 2:**
+
+"These data suggest that LGALS3BP may be one of the earliest genes regulating apical to basal NPC specification, placing it as a key player in the evolution of the human cerebral cortex. A few other genes have recently been described as key players: the primate-specific isoform of PLEKHG6, which regulates the number of apical versus basal NPCs, the NOTCH2NL paralogues which are a newly identified hominid-specific group of duplicated genes shown to promote the expansion of cortical progenitors in humans19, ARHGAP11B, a human-specific duplicated gene, HOPX a bRG-specific gene promoting NPCs amplification and bRG generation in mice, TMEM14B a primate-specific gene promoting cortical expansion and folding by marking bRGs, and Trnp1 a gene highly expressed in mice and which must be downregulated to regulate cerebral cortex expansion in gyrencephalic species. Our work, together with previous studies, suggests that genes which are either humans pecific or have a human-enriched expression pattern are essential for the evolution of gyrified species and the human cortex during development."
+
+
 
    [Download excel for objective 2](https://github.com/ankita86/ACHRI/blob/main/Sample_TPM_genes_workshopIV.xlsx)
 
