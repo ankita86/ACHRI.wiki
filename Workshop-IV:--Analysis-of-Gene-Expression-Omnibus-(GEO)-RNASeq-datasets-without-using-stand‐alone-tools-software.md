@@ -1,14 +1,8 @@
 
-### **GEO Dataset and questions for Workshop IV**
+### **GEO : Dataset, questions and analysis**
 
-[Tutorial - NCBI-generated RNA-seq count data](https://www.ncbi.nlm.nih.gov/geo/info/rnaseqcounts.html?utm_source=ncbi_insights&utm_medium=referral&utm_campaign=geo-human-rna-seq-20230419)
+# **[GEO](https://www.ncbi.nlm.nih.gov/geo/)**
 
-This tutorial has details about processing pipeline used by NCBI to generate RNA-Seq count data. 
-
-As on Aug 15, 2023 - 
-
-**"Why NCBI generates RNA-seq count data**
-**A major barrier to fully exploiting and reanalyzing the massive volumes of public RNA-seq data archived by SRA is the cost and effort required to consistently process raw RNA-seq reads into concise formats that summarize the expression results. To help address this need, the NCBI SRA and GEO teams have built a pipeline that precomputes RNA-seq gene expression counts and delivers them as count matrices that may be incorporated into commonly used differential expression analysis and visualization software."**
 
 ## **Dataset and questions**
 
@@ -39,13 +33,23 @@ As on Aug 15, 2023 -
 
 ### **Analysis methods:**
 
+## **NCBI's GEO2R utility**
 
-NCBI's GEO2R utility - It is a web-based tool to perform differential expression analysis of RNASeq and microarray datasets. 
- 
-Manual: Usage and limitations - [GEO2R](https://www.ncbi.nlm.nih.gov/geo/info/geo2r.html#vooma)
+* It is a web-based tool to perform differential expression analysis of RNASeq and microarray datasets. 
+  
+* Manual: Usage and limitations - [GEO2R](https://www.ncbi.nlm.nih.gov/geo/info/geo2r.html#vooma)
 
-Video: [Tutorial video](https://www.youtube.com/watch?v=9RyWjzSnaE0&t=2s)
+* Video: [Tutorial video](https://www.youtube.com/watch?v=9RyWjzSnaE0&t=2s)
+
+* [Tutorial - NCBI-generated RNA-seq count data](https://www.ncbi.nlm.nih.gov/geo/info/rnaseqcounts.html?utm_source=ncbi_insights&utm_medium=referral&utm_campaign=geo-human-rna-seq-20230419) (This tutorial has details about processing pipeline used by NCBI to generate RNA-Seq count data). 
+
+As on Aug 15, 2023 - 
+
+**"Why NCBI generates RNA-seq count data**
+
+**A major barrier to fully exploiting and reanalyzing the massive volumes of public RNA-seq data archived by SRA is the cost and effort required to consistently process raw RNA-seq reads into concise formats that summarize the expression results. To help address this need, the NCBI SRA and GEO teams have built a pipeline that precomputes RNA-seq gene expression counts and delivers them as count matrices that may be incorporated into commonly used differential expression analysis and visualization software."**
 
 
 ![image](https://user-images.githubusercontent.com/19689717/234934248-75f294bd-b3d8-4176-83e9-26dbee8d04dc.png)
 
+****
