@@ -42,9 +42,9 @@ As on Aug 15, 2023 -
 
 NCBI's GEO2R utility - It is a web-based tool to perform differential expression analysis of RNASeq and microarray datasets. 
  
-Usage and limitations - [GEO2R](https://www.ncbi.nlm.nih.gov/geo/info/geo2r.html#vooma)
+Manual: Usage and limitations - [GEO2R](https://www.ncbi.nlm.nih.gov/geo/info/geo2r.html#vooma)
 
-[Tutorial video](https://www.youtube.com/watch?v=9RyWjzSnaE0&t=2s)
+Video: [Tutorial video](https://www.youtube.com/watch?v=9RyWjzSnaE0&t=2s)
 
 
 ![image](https://user-images.githubusercontent.com/19689717/234934248-75f294bd-b3d8-4176-83e9-26dbee8d04dc.png)
