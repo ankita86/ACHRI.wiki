@@ -30,7 +30,7 @@ As on Aug 15, 2023 -
 
 1.	Find differentially expressed genes between different stages of wild-type cerebral organoids (7 stages: 17, 23, 40, 70, 120, 140 and 158 days).
 2.	To examine the longitudinal expression of other human-specific or differentially expressed genes implicated in the cortical development.
-
+        ([ **Download Excel sheet for Objective 2** ](https://github.com/ankita86/ACHRI/blob/main/Sample_TPM_genes_workshopIV.xlsx)
 
 ### **Data - (GSE181405):** [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181405)
 
@@ -44,4 +44,3 @@ Usage and limitations - [GEO2R](https://www.ncbi.nlm.nih.gov/geo/info/geo2r.html
 
 ![image](https://user-images.githubusercontent.com/19689717/234934248-75f294bd-b3d8-4176-83e9-26dbee8d04dc.png)
 
-[ **Download Excel sheet for Objective 1** ](https://github.com/ankita86/ACHRI/blob/main/Sample_TPM_genes_workshopIV.xlsx)
