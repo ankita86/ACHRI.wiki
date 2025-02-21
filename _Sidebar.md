@@ -5,7 +5,7 @@ This practice lesson is a part of e-book Hands-On Programming with R by Garrett 
 **[R-learning](https://rstudio-education.github.io/hopr/basics.html#functions)**
 
 
-# Data structure - vector
+# FUNCTIONS
 ##create an object and check panel on the right-hand side once you create an object
 
  Part 1:
