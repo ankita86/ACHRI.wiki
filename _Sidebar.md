@@ -70,7 +70,15 @@ roll2()
 Error in sample(bones, size = 2, replace = TRUE) : 
 object 'bones' not found
 
-# You can supply bones when you call roll2 if you make bones an argument of the function. To do this, put the name bones in the parentheses that follow function when you define roll2:
+
+
+## FLEXIBILITY - USER CAN SUPPLY VALUES TO VARIABLES IN A FUNCTION
+
+***
+
+
+You can supply bones when you call roll2 if you make bones an argument of the function. To do this, put the name bones in the parentheses that follow function when you define roll2:
+
 
 WAY 1 : 
 
@@ -104,3 +112,10 @@ Calling function:
 ```
 roll2()
 ```
+
+# Understanding components of a function
+
+***
+
+![image](https://github.com/user-attachments/assets/eacc3cd4-4e73-49fe-b7eb-facef6d113e1)
+
