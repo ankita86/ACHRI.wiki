@@ -6,9 +6,9 @@ This practice lesson is a part of e-book Hands-On Programming with R by Garrett 
 
 
 # USER-DEFINED FUNCTIONS
-##create an object and check panel on the right-hand side once you create an object
+# create an object and check panel on the right-hand side once you create an object
 
- Part 1:
+
 ```
 1:6
 
