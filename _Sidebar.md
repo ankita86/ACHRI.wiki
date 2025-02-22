@@ -7,14 +7,17 @@
 * [[Workshop I: Power of Text Editors]]  
 * [[Workshop II: Parsing GENCODE gene annotation file using a text editor]]  
 * [[Workshop III:  Retrieving and parsing FASTA files]]  
+
+
+# GEO RNASeq analysis  
 * [[Workshop IV:  Analysis of Gene Expression Omnibus (GEO) RNASeq datasets without using stand‐alone software]]  
 
-
-# General Tutorials 
-
-* [[Data resources and visualization  :  Zebrafish]] 
 
 # R Bridging Workshop
  
 [[USER‐DEFINED FUNCTIONS]]
 
+
+# General Tutorials 
+
+* [[Data resources and visualization  :  Zebrafish]] 
