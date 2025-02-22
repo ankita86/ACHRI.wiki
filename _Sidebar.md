@@ -13,11 +13,11 @@
 * [[Analysis of Gene Expression Omnibus (GEO) RNASeq datasets without using stand‐alone software]]  
 
 
-# R Bridging Workshop
+# R essentials for Biologists
  
-[[USER‐DEFINED FUNCTIONS]]
-
+* [[USER‐DEFINED FUNCTIONS]]
+* [[R packages ‐ collection of built‐in functions]]
 
 # General Tutorials 
 
-* [[Data resources and visualization  :  Zebrafish]] 
+*  [[Data resources and visualization  :  Zebrafish]]
