@@ -1,14 +1,18 @@
 # Home  
 [[Home]]
 
-# General Tutorials  
+# Data Wrangling on Notepad++  
 
-* [[About Data Wrangling Workshop Series]]  
-* [[Data resources and visualization  :  Zebrafish]]  
+* [[About Data Wrangling Workshop Series]]
 * [[Workshop I: Power of Text Editors]]  
 * [[Workshop II: Parsing GENCODE gene annotation file using a text editor]]  
 * [[Workshop III:  Retrieving and parsing FASTA files]]  
 * [[Workshop IV:  Analysis of Gene Expression Omnibus (GEO) RNASeq datasets without using stand‐alone software]]  
+
+
+# General Tutorials 
+
+* [[Data resources and visualization  :  Zebrafish]] 
 
 # R Bridging Workshop
  
