@@ -13,5 +13,4 @@
 # R Tutorials 
  
 [[R Bridging Workshop : USER‐DEFINED FUNCTIONS]]
-[[Other R Tutorial 1]]  
-[[Other R Tutorial 2]]
+
