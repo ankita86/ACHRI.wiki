@@ -6,9 +6,9 @@
 [[About Data Wrangling Workshop Series]]  
 [[Data resources and visualization  :  Zebrafish]]  
 [[Workshop I: Power of Text Editors]]  
-[[Workshop II: Parsing GENCODE Gene Annotations]]  
-[[Workshop III: Retrieving and Parsing Data]]  
-[[Workshop IV: Analysis of Gene Expression]]  
+[[Workshop II: Parsing GENCODE gene annotation file using a text editor]]  
+[[Workshop III:  Retrieving and parsing FASTA files]]  
+[[Workshop IV:  Analysis of Gene Expression Omnibus (GEO) RNASeq datasets without using stand‐alone software]]  
 
 # R Tutorials 
  
