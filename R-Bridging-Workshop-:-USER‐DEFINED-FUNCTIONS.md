@@ -42,9 +42,9 @@ roll <- function() {
 ```
 
 
-**# Calling a function  When you’re finished writing a function,**
+**-> Call a function  When you’re finished writing a function**
 
-**# the function will work like this: each time you call roll(), R will return the sum of rolling two dice:**
+**-> the function will work like this: each time you call roll(), R will return the sum of rolling two dice:**
 
 ```
 roll()
