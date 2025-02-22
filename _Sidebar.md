@@ -10,7 +10,7 @@
 * [[Workshop III:  Retrieving and parsing FASTA files]]  
 * [[Workshop IV:  Analysis of Gene Expression Omnibus (GEO) RNASeq datasets without using stand‐alone software]]  
 
-# R Tutorials 
+# R Bridging Workshop
  
 [[R Bridging Workshop : USER‐DEFINED FUNCTIONS]]
 
