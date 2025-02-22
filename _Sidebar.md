@@ -3,7 +3,7 @@
 
 # General Tutorials  
 [[About Data Wrangling Workshop Series]]  
-[[Data Resources and Visualization]]  
+[[Data resources and visualization : Zebrafish]]  
 [[Workshop I: Power of Text Editors]]  
 [[Workshop II: Parsing GENCODE Gene Annotations]]  
 [[Workshop III: Retrieving and Parsing Data]]  
