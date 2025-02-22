@@ -9,8 +9,8 @@
 * [[Workshop III:  Retrieving and parsing FASTA files]]  
 
 
-# GEO RNASeq analysis  
-* [[Workshop IV:  Analysis of Gene Expression Omnibus (GEO) RNASeq datasets without using stand‐alone software]]  
+# RNASeq analysis using NCBI's built-in software GEO2R  
+* [[Analysis of Gene Expression Omnibus (GEO) RNASeq datasets without using stand‐alone software]]  
 
 
 # R Bridging Workshop
