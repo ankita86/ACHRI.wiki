@@ -12,5 +12,5 @@
 
 # R Bridging Workshop
  
-[[R Bridging Workshop : USER‐DEFINED FUNCTIONS]]
+[[USER‐DEFINED FUNCTIONS]]
 
