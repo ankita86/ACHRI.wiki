@@ -44,13 +44,15 @@ roll <- function() {
 
 **-> Call a function  When you’re finished writing a function**
 
-**-> the function will work like this: each time you call roll(), R will return the sum of rolling two dice:**
+**-> function will work like this: each time you call roll(), R will return the sum of rolling two dice:**
 
 ```
 roll()
 ```
 
-**# Ways to pass arguments or inputs to a function**
+# Ways to pass arguments or inputs to a function
+
+***
 
 **# What if we removed one line of code from our function and changed the name die to bones, like this?**
 
@@ -64,10 +66,13 @@ roll2 <- function() {
 ```
 roll2()
 ```
+
 **Now I’ll get an error when I run the function. The function needs the object bones to do its job, but there is no object named bones to be found:**
 
 **ERROR MESSAGE -**
+
 Error in sample(bones, size = 2, replace = TRUE) : 
+
 object 'bones' not found
 
 
