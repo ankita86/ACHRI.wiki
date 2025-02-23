@@ -4,7 +4,7 @@
 This practice lesson is a part of e-book Hands-On Programming with R by Garrett Grolemund
 **[R-learning](https://rstudio-education.github.io/hopr/basics.html#functions)**
 
-Base R -
+**Base R -**
 
 Collection of R functions that gets loaded every time you start R. These functions provide the basics of the language, and you don’t have to load a package before you can use them.
 
@@ -17,11 +17,11 @@ Collection of R functions that gets loaded every time you start R. These functio
 * How to find functions contained in the package?
 
 
-Many of R’s most useful functions do not come preloaded when you start R, but reside in packages that can be installed on top of R.
+**Many of R’s most useful functions do not come preloaded when you start R, but reside in packages that can be installed on top of R.**
 
 An R package bundles together useful functions, help files, and data sets. You can use these functions within your own R code once you load the package they live in.
 
-Collection of packages hosted on the CRAN site
+Collection of packages hosted on the CRAN site.
 
 Installing a package doesn’t place its functions at your fingertips just yet: it simply places them in your hard drive. To use an R package, you next have to load it in your R session with the command library("ggplot2").
 
