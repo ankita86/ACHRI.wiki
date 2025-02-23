@@ -65,5 +65,8 @@ Luckily, each R function comes with its own help page, which you can access by t
 Updating packages -
 Package authors occasionally release new versions of their packages to add functions, fix bugs, or improve performance.
 
-`update.packages(c("ggplot2", "reshape2", "dplyr"))`
+```
+update.packages(c("ggplot2", "reshape2", "dplyr"))
+```
 
+[Learn about installing packages from anywhere](https://rstudio-education.github.io/hopr/packages2.html)
