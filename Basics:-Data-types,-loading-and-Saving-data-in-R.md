@@ -15,8 +15,14 @@ _"this exercise will teach you how R stores data, and how you can assemble—or 
 
 Each atomic vector stores its values as a one-dimensional vector, and each atomic vector can only store one type of data. You can save different types of data in R by using different types of atomic vectors.
 
+```
+test_1 <- c(1, 2, 3, 4, 5, 6)
+```
+
 You can also make an atomic vector with just one value
 
+
+```
 five <- 5
 
 five 
@@ -25,10 +31,12 @@ is.vector(five)
 
 length(five)
 
+```
+
 Altogether, R recognizes six basic types of atomic vectors: doubles, integers, characters, logicals, complex, and raw.
 
 
-test_1 <- c(1, 2, 3, 4, 5, 6)
+```
 
 test_2 <- c("1", "2", "3", "4", "5", "6")
 
@@ -36,8 +44,13 @@ test_2 <- c("1", "2", "3", "4", "5", "6")
 typeof(test_1) # R what type of object an object is with typeof
 typeof(test_2)
 
+```
+```
 sum(test_1)
+```
+```
 sum(test_2)
+```
 
 Doubles and Integers:
 
