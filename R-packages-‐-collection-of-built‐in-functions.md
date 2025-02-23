@@ -8,11 +8,13 @@ Base R -
 
 Collection of R functions that gets loaded every time you start R. These functions provide the basics of the language, and you don’t have to load a package before you can use them.
 
-About installing R packages -
+**Learn about -**
 
-Why they need to be installed?
+* About installing R packages
 
-How to get and learn about packages and its functions?
+* Why they need to be installed?
+
+* How to find functions contained in the package?
 
 
 Many of R’s most useful functions do not come preloaded when you start R, but reside in packages that can be installed on top of R.
@@ -31,12 +33,13 @@ qplot
 
 ## Error: object 'qplot' not found
 
-Now, load ggplot2,
+Now, install and load ggplot2,
 
 
 ```
-library(ggplot2)
-qplot
+install.packages("ggplot2") #installing package
+library(ggplot2) #loading package
+qplot #using ggplot2's function
 
 ```
 
@@ -58,4 +61,9 @@ Luckily, each R function comes with its own help page, which you can access by t
 ```
 
 **If a function comes in an R package, R won’t be able to find its help page unless the package is loaded.**
+
+Updating packages -
+Package authors occasionally release new versions of their packages to add functions, fix bugs, or improve performance.
+
+`update.packages(c("ggplot2", "reshape2", "dplyr"))`
 
