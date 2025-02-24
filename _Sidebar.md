@@ -19,7 +19,7 @@
 * [[Base R and collection of R packages]]
 * [[Basics: Data types, loading and Saving data in R]]
 * [[USER‐DEFINED FUNCTIONS]]
-* [[Part 1: Download RNASeq raw counts in R (GSE181405)]]
+* [[Part 1: Download RNASeq raw counts and read in R (GSE181405)]]
 * [[Part 2:  Processing and saving files ‐ RNASeq raw counts in R (GSE181405)]]
 
 # General Tutorials 
