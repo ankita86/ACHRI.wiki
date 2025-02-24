@@ -119,13 +119,13 @@ df
 
 ```
 
-Other important concepts - The attribute system lets R represent more types of data than just doubles, integers, characters, logicals, complexes, and raws.
+# Other important concepts - The attribute system lets R represent more types of data than just doubles, integers, characters, logicals, complexes, and raws.
 
-[Dates and Times](https://rstudio-education.github.io/hopr/r-objects.html)
+**[Dates and Times](https://rstudio-education.github.io/hopr/r-objects.html)**
 
-Factors -
+**Factors -**
 
-Factors are R’s way of storing categorical information, like ethnicity or eye color. Think of a factor as something like a gender; it can only have certain values (male or female), and these values may have their own idiosyncratic order (ladies first).
+Factors are R’s way of storing categorical information, like ethnicity or eye color. Think of a factor as something like a gender; it can only have certain values (male or female).
 
 To make a factor, pass an atomic vector into the factor function. R will recode the data in the vector as integers and store the results in an integer vector. 
 
