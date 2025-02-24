@@ -73,16 +73,15 @@ write.csv(filtered_genes, "filtered_genes.csv", row.names = FALSE)
 #Just filter gene names
 genes_of_interest<-rownames(filtered_genes)
 
-```
 
+```
 x = raw$Organoid_day_17_rep1
 y = raw$Organoid_day_17_rep2
 
 save(x,y, file="plot.RData")
 
-
 # check saveRDS
 
-[Saving and Loading Data in R](https://rstudio-education.github.io/hopr/dataio.html#dataio)
+#[Saving and Loading Data in R](https://rstudio-education.github.io/hopr/dataio.html#dataio)
 
 ```
