@@ -36,6 +36,9 @@ rownames(raw)
 colnames(raw)
 class(raw)
 
+## processing data frame with multiple data types
+data(iris)
+
 ```
 
 ![image](https://github.com/user-attachments/assets/b03b1e4d-6dbe-49c8-a0c8-c1136bce975c)
