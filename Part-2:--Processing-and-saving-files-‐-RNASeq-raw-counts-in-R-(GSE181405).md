@@ -85,6 +85,6 @@ save(x,y, file="plot.RData")
 # check saveRDS
 ```
 
-#[Saving and Loading Data in R](https://rstudio-education.github.io/hopr/dataio.html#dataio)
+Read more: [Saving and Loading Data in R](https://rstudio-education.github.io/hopr/dataio.html#dataio)
 
 
