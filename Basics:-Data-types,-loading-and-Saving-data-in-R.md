@@ -52,26 +52,37 @@ sum(test_1)
 sum(test_2)
 ```
 
-Doubles and Integers:
+# Doubles and Integers:
 
-typeof(test_1) # R what type of object an object is with typeof
 
-In general, R will save any number that you type in R as a double.
+**In general, R will save any number that you type in R as a double.**
 
 You can specifically create an integer in R by typing a number followed by an uppercase L. For example:
 
+```
 int <- c(-1L, 2L, 4L)
-
+```
 Matrices -
+
 Matrices store values in a two-dimensional array, just like a matrix from linear algebra.
 
+```
 m <- matrix(test_1, nrow = 2) # matrix will fill up the matrix column by column by default
 
 ## but you can change the behaviour
 m <- matrix(die, nrow = 2, byrow = TRUE)
+```
+
+**Notice that changing the dimensions of your object will not change the type of the object, but it will change the object’s class attribute:**
 
 
+```
+dim(test_1) <- c(2, 3)
 
+test_1
 
-Notice that changing the dimensions of your object will not change the type of the object, but it will change the object’s class attribute:
+typeof(test_1)
+
+class(test_1)
+```
 
