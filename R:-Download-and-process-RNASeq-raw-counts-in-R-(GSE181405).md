@@ -16,6 +16,7 @@ Suggested reading : [Loading and Saving Data in R](https://rstudio-education.git
 
 Download and read the file in R -
 
+```
 getwd()
 
 setwd("C:/Users/ankita/OneDrive - University of Calgary/Desktop/Raw_counts")
@@ -33,6 +34,7 @@ rownames(raw)
 colnames(raw)
 class(raw)
 
+```
 
 ![image](https://github.com/user-attachments/assets/b03b1e4d-6dbe-49c8-a0c8-c1136bce975c)
 
