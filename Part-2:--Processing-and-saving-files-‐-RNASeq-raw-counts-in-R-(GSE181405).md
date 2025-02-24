@@ -1,8 +1,10 @@
-## Note: Process Part 1: Download RNASeq raw counts in R (GSE181405) to continue the part 2. These tutorials are made in different parts for the ease of understanding 
+### Note: Process Part 1: Download RNASeq raw counts in R (GSE181405) to continue the part 2. These tutorials are made in different parts for the ease of understanding
 
 
 ```
-##Data processing -> double brackets and dollar sign
+# Data processing -> double brackets and dollar sign
+
+```
 
 ## operating on rows and columns
 
@@ -26,12 +28,12 @@ raw_new <- subset(raw, select = -GSM5501788)
 dim(raw)
 dim(raw_new)
 
-Ordering columns
+#Ordering columns
 #iris[order(iris$Sepal.Length), ]
 
 
 
-```
+``````
 
 
 #  subset and modify data frame data based on conditions
