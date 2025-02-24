@@ -1,12 +1,10 @@
 ### Note: Process Part 1: Download RNASeq raw counts in R (GSE181405) to continue the part 2. These tutorials are made in different parts for the ease of understanding
 
 
+# Operating on rows and columns
+
 ```
 # Data processing -> double brackets and dollar sign
-
-```
-
-## operating on rows and columns
 
 raw$GSM5501779 ## extract column with dollar sign
 
@@ -30,7 +28,6 @@ dim(raw_new)
 
 #Ordering columns
 #iris[order(iris$Sepal.Length), ]
-
 
 
 ``````
