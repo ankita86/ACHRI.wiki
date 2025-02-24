@@ -71,8 +71,8 @@ genes_of_interest<-rownames(filtered_genes)
 # Save variables to be used later
 
 ```
-x = raw$Organoid_day_17_rep1
-y = raw$Organoid_day_17_rep2
+Rep1 = raw$Organoid_day_17_rep1
+Rep2 = raw$Organoid_day_17_rep2
 
 save(x,y, file="plot.RData")
 
