@@ -16,7 +16,7 @@
 # R essentials for Biologists
  
  
-* [[R packages - Base R and other packages]]
+* [[Base R and collection of R packages]]
 * [[Basics: Data types, loading and Saving data in R]]
 * [[USER‐DEFINED FUNCTIONS]]
 * [[Part 1: Download RNASeq raw counts in R (GSE181405)]]
