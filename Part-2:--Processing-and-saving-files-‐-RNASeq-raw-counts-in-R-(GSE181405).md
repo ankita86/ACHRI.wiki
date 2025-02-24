@@ -1,14 +1,28 @@
 ## Note: Process Part 1: Download RNASeq raw counts in R (GSE181405) to continue the part 2. These tutorials are made in different parts for the ease of understanding 
 
+
+```
 ##Data processing -> double brackets and dollar sign
 
 ## operating on rows and columns
 
 raw$GSM5501779 ## extract column with dollar sign
+
+### extracting rows and columns using double brackets
+## raw[row,column] ## structure
+
 raw[, 'GSM5501779'] ## case sensitive
 raw[, 1]
+
+## deleting a column
 raw[,-1]
+
+## deleting multiple columns
+ raw<-raw[,-c(1,2)]
+
+## deleting based on the column name
 raw_new <- subset(raw, select = -GSM5501788)
+
 dim(raw)
 dim(raw_new)
 
@@ -16,41 +30,59 @@ Ordering columns
 #iris[order(iris$Sepal.Length), ]
 
 
-x = iris$Sepal.Length
-y = iris$Sepal.Width
+
+```
 
 
+#  subset and modify data frame data based on conditions
 
-## subset data based on conditions
+```
 
 ##filter genes for a sample with thresholds
 raw[raw$GSM5501779==0,  ]
 raw[raw$GSM5501779>10,  ]
 
 
-
-# In base iris dataset, extract sepal width of virginica species
-#iris$Sepal.Width[iris$Species =="virginica"]
+## add maximum value of a gene in a new column named new or in other words find max of a row/gene.
 
 
-## adding a  column and populating it based on a condition
-iris$new <- NA
-iris$new[iris$Species=="virginica"] <- "interested"
+# apply() is an R function that applies a function to rows or columns of a matrix or data frame.
+# The second argument (1) tells R to operate row-wise (use 2 for column-wise).
+# max is the function being applied, meaning the maximum value of each row is calculated.
 
-### complex exercise using logical operators
+raw$new <-apply(raw, 1, max)
+head(new)
 
-## find species - setosa and sepal width is greater than 5 -
-## difference between = and ==
-iris$Species == "setosa"  & iris$Sepal.Width >0.5
-my_value <-iris$Species == "setosa"  & iris$Sepal.Width >0.5
-iris[my_value, ]
-iris$Sepal.Width[my_value]
-iris$Sepal.Width[my_value] <- 0
+##change column name
+colnames(raw)[colnames(raw) == "GSM5501779"] <- "Organoid_day_17_rep1"
 
+##change the name of multiple columns at once
+colnames(raw)[c(2, 3)] <- c("Organoid_day_17_rep2", "Organoid_day_17_rep3")
 
 
-##%in% is the only operator that does not do normal element-wise execution. if it finds element in returns, %in% tests whether the value(s) on the left side are in the vector on the right side.
-"setosa" %in% iris$Species
- c("setosa", "metosa") %in% iris$Species
+## filter dataset based on a condition and write output in a file
+
+filtered_genes <- raw[raw$Organoid_day_17_rep1 == 0 | raw$Organoid_day_17_rep1 > 10, ]
+
+# dim(raw[raw$Organoid_day_17_rep1 == 0 | raw$Organoid_day_17_rep1 > 10, ])
+#[1] 33936    20
+
+### Writing an output 
+write.csv(filtered_genes, "filtered_genes.csv", row.names = FALSE)
+
+#Just filter gene names
+genes_of_interest<-rownames(filtered_genes)
+
+```
+
+x = raw$Organoid_day_17_rep1
+y = raw$Organoid_day_17_rep2
+
+save(x,y, file="plot.RData")
 
 
+# check saveRDS
+
+[Saving and Loading Data in R](https://rstudio-education.github.io/hopr/dataio.html#dataio)
+
+```
