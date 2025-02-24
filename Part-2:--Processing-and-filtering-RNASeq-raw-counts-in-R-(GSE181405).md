@@ -75,10 +75,11 @@ genes_of_interest<-rownames(filtered_genes)
 ```
 #extract data for first three samples
 data_plot <- raw[, c(1,2,3)]
+colnames(data_plot)[c(1,2, 3)] <- c("Rep1", "Rep2", "Rep3")
 data_plot$expression_status<- ifelse(rowMeans(data_plot) >= 10, 
                                       "Expressed", 
                                       "Not selected")
-
+data_plot<-data_plot[1:200, ]
 save(data_plot, file="plot.RData")
 
 # check saveRDS
