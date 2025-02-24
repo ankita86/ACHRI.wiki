@@ -34,8 +34,7 @@ ggplot(data=data_plot, mapping=aes(x = Rep1,
                               y = Rep2)) +
   geom_point(mapping=aes(col=expression_status))
 
-## if you get ahead, try tinkering around
-## come back together as a class and share what we found
+
 ## google around ggplot2 cheat sheets
 colnames(iris)
 ggplot(data=iris, mapping=aes(x = Sepal.Width,
