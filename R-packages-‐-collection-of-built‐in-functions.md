@@ -21,6 +21,20 @@ Collection of R functions that gets loaded every time you start R. These functio
 
 An R package bundles together useful functions, help files, and data sets. You can use these functions within your own R code once you load the package they live in.
 
+```
+## base functions
+?sqrt
+?mean
+## base datasets to practice
+## list datasets available in R
+data()
+
+data(iris) #using R datasets
+OR
+iris
+
+```
+
 Collection of packages hosted on the CRAN site.
 
 Installing a package doesn’t place its functions at your fingertips just yet: it simply places them in your hard drive. To use an R package, you next have to load it in your R session with the command library("ggplot2").
