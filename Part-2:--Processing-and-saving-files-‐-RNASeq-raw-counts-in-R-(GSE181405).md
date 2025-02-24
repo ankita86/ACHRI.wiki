@@ -33,7 +33,7 @@ dim(raw_new)
 ``````
 
 
-#  subset and modify data frame data based on conditions
+#  Subset and modify data frame data based on conditions
 
 ```
 
