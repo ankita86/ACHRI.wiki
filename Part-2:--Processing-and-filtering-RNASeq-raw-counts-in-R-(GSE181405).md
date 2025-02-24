@@ -37,11 +37,6 @@ dim(raw_new)
 
 ```
 
-##filter genes for a sample with thresholds
-raw[raw$GSM5501779==0,  ]
-raw[raw$GSM5501779>10,  ]
-
-
 ## add maximum value of a gene in a new column named new or in other words find max of a row/gene.
 
 
