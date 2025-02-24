@@ -85,4 +85,21 @@ typeof(test_1)
 
 class(test_1)
 ```
+# Data Frames - 
+They are far and away the most useful storage structure for data analysis. 
+You can think of a data frame as R’s equivalent to the Excel spreadsheet because it stores data in a similar format.
 
+Data frames group vectors together into a two-dimensional table. Each vector becomes a column in the table. As a result, each column of a data frame can contain a different type of data; but within a column, every cell must be the same type of data, as in Figure below -
+
+
+![image](https://github.com/user-attachments/assets/540ee9ca-af12-4b02-a8ec-0ec537eaa94f)
+
+Give data.frame any number of vectors, each separated with a comma. Each vector should be set equal to a name that describes the vector. You’ll need to make sure that each vector is the same length 
+
+
+```
+df <- data.frame(face = c("ace", "two", "six"),  
+  suit = c("clubs", "clubs", "clubs"), value = c(1, 2, 3))
+df
+
+```
