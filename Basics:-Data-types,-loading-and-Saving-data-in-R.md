@@ -62,6 +62,20 @@ You can specifically create an integer in R by typing a number followed by an up
 ```
 int <- c(-1L, 2L, 4L)
 ```
+
+# Logicals
+Logical vectors store TRUEs and FALSEs, R’s form of Boolean data. Logicals are very helpful for doing things like comparisons:
+
+```
+3 > 4
+
+logic <- c(TRUE, FALSE, TRUE)
+
+logic
+```
+
+
+
 Matrices -
 
 Matrices store values in a two-dimensional array, just like a matrix from linear algebra.
@@ -85,9 +99,10 @@ typeof(test_1)
 
 class(test_1)
 ```
+
 # Data Frames - 
-They are far and away the most useful storage structure for data analysis. 
-You can think of a data frame as R’s equivalent to the Excel spreadsheet because it stores data in a similar format.
+**They are far and away the most useful storage structure for data analysis. **
+**You can think of a data frame as R’s equivalent to the Excel spreadsheet because it stores data in a similar format.**
 
 Data frames group vectors together into a two-dimensional table. Each vector becomes a column in the table. As a result, each column of a data frame can contain a different type of data; but within a column, every cell must be the same type of data, as in Figure below -
 
@@ -101,5 +116,27 @@ Give data.frame any number of vectors, each separated with a comma. Each vector 
 df <- data.frame(face = c("ace", "two", "six"),  
   suit = c("clubs", "clubs", "clubs"), value = c(1, 2, 3))
 df
+
+```
+
+Other important concepts - The attribute system lets R represent more types of data than just doubles, integers, characters, logicals, complexes, and raws.
+
+[Dates and Times](https://rstudio-education.github.io/hopr/r-objects.html)
+
+Factors -
+
+Factors are R’s way of storing categorical information, like ethnicity or eye color. Think of a factor as something like a gender; it can only have certain values (male or female), and these values may have their own idiosyncratic order (ladies first).
+
+To make a factor, pass an atomic vector into the factor function. R will recode the data in the vector as integers and store the results in an integer vector. 
+
+
+```
+gender <- factor(c("male", "female", "female", "male"))
+
+typeof(gender)
+
+class(gender)
+
+attributes(gender)
 
 ```
