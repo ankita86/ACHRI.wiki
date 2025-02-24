@@ -17,9 +17,9 @@ Suggested reading : [Loading and Saving Data in R](https://rstudio-education.git
 Download and read the file in R -
 
 ```
-getwd()
+getwd() #working directory
 
-setwd("C:/Users/ankita/OneDrive - University of Calgary/Desktop/Raw_counts")
+setwd("C:/Users/ankita/OneDrive - University of Calgary/Desktop/Raw_counts") ## set directory path to the desired location
 
 
 #Import through RStudio web interface -
