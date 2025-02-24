@@ -123,7 +123,10 @@ df
 
 **[Dates and Times](https://rstudio-education.github.io/hopr/r-objects.html)**
 
+
 **Factors -**
+***
+
 
 Factors are R’s way of storing categorical information, like ethnicity or eye color. Think of a factor as something like a gender; it can only have certain values (male or female).
 
