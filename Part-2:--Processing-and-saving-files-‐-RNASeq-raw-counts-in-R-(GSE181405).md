@@ -74,6 +74,7 @@ write.csv(filtered_genes, "filtered_genes.csv", row.names = FALSE)
 genes_of_interest<-rownames(filtered_genes)
 
 ```
+# Save variables to be used later
 
 ```
 x = raw$Organoid_day_17_rep1
