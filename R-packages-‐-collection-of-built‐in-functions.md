@@ -23,8 +23,10 @@ An R package bundles together useful functions, help files, and data sets. You c
 
 ```
 ## base functions
+
 ?sqrt
 ?mean
+
 ## base datasets to practice
 ## list datasets available in R
 data()
