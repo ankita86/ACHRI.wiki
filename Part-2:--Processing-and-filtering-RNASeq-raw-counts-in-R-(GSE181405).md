@@ -44,8 +44,10 @@ dim(raw_new)
 # The second argument (1) tells R to operate row-wise (use 2 for column-wise).
 # max is the function being applied, meaning the maximum value of each row is calculated.
 
-raw$new <-apply(raw, 1, max)
+raw$max <-apply(raw, 1, max)
 head(new)
+
+
 
 ##change column name
 colnames(raw)[colnames(raw) == "GSM5501779"] <- "Organoid_day_17_rep1"
@@ -71,10 +73,11 @@ genes_of_interest<-rownames(filtered_genes)
 # Save variables to be used later
 
 ```
-Rep1 = raw$Organoid_day_17_rep1
-Rep2 = raw$Organoid_day_17_rep2
+#extract data for first three samples
+data_plot <- raw[, c(1,2,3)]
 
-save(x,y, file="plot.RData")
+
+save(data_plot, file="plot.RData")
 
 # check saveRDS
 ```
