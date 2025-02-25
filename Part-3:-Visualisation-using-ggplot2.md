@@ -25,6 +25,10 @@ library(ggplot2)
 ?ggplot2
 help(package = ggplot2)
 
+#aes() - short for aesthetics
+# which variables to map
+
+
 ggplot(data=data_plot, mapping=aes(x = Rep1,
                               y = Rep2)) +
   geom_point()
