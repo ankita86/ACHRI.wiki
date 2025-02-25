@@ -8,19 +8,6 @@ This practice lesson is a part of e-book Hands-On Programming with R by Garrett 
 
 Collection of R functions that gets loaded every time you start R. These functions provide the basics of the language, and you don’t have to load a package before you can use them.
 
-**Learn about -**
-
-* About installing R packages
-
-* Why they need to be installed?
-
-* How to find functions contained in the package?
-
-
-**Many of R’s most useful functions do not come preloaded when you start R, but reside in packages that can be installed on top of R.**
-
-An R package bundles together useful functions, help files, and data sets. You can use these functions within your own R code once you load the package they live in.
-
 ```
 ## base functions
 
@@ -36,6 +23,23 @@ OR
 iris
 
 ```
+
+**Many of R’s most useful functions do not come preloaded when you start R, but reside in packages that can be installed on top of R.**
+
+
+**Learn about -**
+
+* About installing R packages
+
+* Why they need to be installed?
+
+* How to find functions contained in the package?
+
+
+
+An R package bundles together useful functions, help files, and data sets. You can use these functions within your own R code once you load the package they live in.
+
+
 
 Collection of packages hosted on the CRAN site.
 
