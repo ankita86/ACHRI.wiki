@@ -1,3 +1,4 @@
+**Load data saved previously in Part 2 -**
 
 ```
 #load data
@@ -9,16 +10,17 @@ load("plot.Rdata")
 
 ?plot
 
-## plotting in "base R"
+## plotting in "base R"'
 plot(Rep1, Rep2)
 ```
 
-## use instead a package ggplot2
-## "aesthetic mappings" describe how data is mapped
-
 ```
-
+# use package ggplot2 for interactive options
 #install.packages('ggplot2')
+# "aesthetic mappings" describe how data is mapped
+# "+" sign -> to add functions over existing visualisation 
+
+
 library(ggplot2)
 ?ggplot2
 help(package = ggplot)
@@ -39,7 +41,8 @@ ggplot(data=data_plot, mapping=aes(x = Rep1,
 ```
 
 ```
-## geom_smooth function to add a trend line, 
+# Add 
+# geom_smooth function to add a trend line, 
 ggplot(data=data_plot, mapping=aes(x = Rep1,
                               y = Rep2)) +
   geom_point(mapping=aes(col=expression_status)) +
