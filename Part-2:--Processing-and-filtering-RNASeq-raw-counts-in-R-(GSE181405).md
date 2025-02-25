@@ -73,13 +73,19 @@ genes_of_interest<-rownames(filtered_genes)
 # Save variables to be used later
 
 ```
-#extract data for first three samples and get data ready for plotting as a test
+#extract data for first three samples and save it in a separate variable  and get data ready for plotting as a test
 data_plot <- raw[, c(1,2,3)]
+
+# rename column names
 colnames(data_plot)[c(1,2, 3)] <- c("Rep1", "Rep2", "Rep3")
+
+#add another column "expression_status" based on a condition
 data_plot$expression_status<- ifelse(rowMeans(data_plot) >= 20, 
-                                      "Expressed", 
-                                      "Not selected")
+                                      "Expressed", "Not selected")
+# subset data for ease of plotting
 data_plot<-data_plot[1:200, ]
+
+#save variable
 save(data_plot, file="plot.RData")
 
 # check saveRDS
