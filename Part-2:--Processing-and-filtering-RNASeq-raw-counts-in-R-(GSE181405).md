@@ -4,7 +4,7 @@
 # Operating on rows and columns
 
 ```
-# Data processing -> double brackets and dollar sign
+# Data processing essentials -> double brackets and dollar sign
 
 raw$GSM5501779 ## extract column with dollar sign
 
