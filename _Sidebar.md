@@ -13,7 +13,7 @@
 * [[Analysis of Gene Expression Omnibus (GEO) RNASeq datasets without using stand‐alone software]]  
 
 
-# R essentials for Biologists
+# R Essentials for Biologists
  
  
 *  [[Base R and collection of R packages]]
