@@ -89,7 +89,8 @@ Matrices store values in a two-dimensional array, just like a matrix from linear
 m <- matrix(test_1, nrow = 2) # matrix will fill up the matrix column by column by default
 
 ## but you can change the behaviour
-m <- matrix(die, nrow = 2, byrow = TRUE)
+m <- matrix(test_1, nrow = 2, byrow = TRUE)
+
 ```
 
 **Notice that changing the dimensions of your object will not change the type of the object, but it will change the object’s class attribute:**
@@ -103,6 +104,7 @@ test_1
 typeof(test_1)
 
 class(test_1)
+
 ```
 
 # Data Frames - 
