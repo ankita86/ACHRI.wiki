@@ -16,6 +16,8 @@ plot(Rep1, Rep2)
 ## use instead a package ggplot2
 ## "aesthetic mappings" describe how data is mapped
 
+
+
 #install.packages('ggplot2')
 library(ggplot2)
 ?ggplot2
