@@ -28,23 +28,32 @@ help(package = ggplot2)
 #aes() - short for aesthetics
 # which variables to map
 
+```
+
+```
 
 ggplot(data=data_plot, mapping=aes(x = Rep1,
                               y = Rep2)) +
   geom_point()
 
+```
+
+```
+
 ggplot(data=data_plot, mapping=aes(x = Rep1,
                               y = Rep2)) +
   geom_point(mapping=aes(shape=expression_status))
 
+```
 
+```
 ggplot(data=data_plot, mapping=aes(x = Rep1,
                               y = Rep2)) +
   geom_point(mapping=aes(col=expression_status))
 
 ```
 
-```
+
 
 # Add geom_smooth function to add a trend line -
 
