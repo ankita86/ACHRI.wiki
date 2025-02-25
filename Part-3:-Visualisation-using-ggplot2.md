@@ -54,6 +54,7 @@ ggplot(data=data_plot, mapping=aes(x = Rep1,
 ```
 
 
+```
 
 # Add geom_smooth function to add a trend line -
 
@@ -62,6 +63,7 @@ ggplot(data=data_plot, mapping=aes(x = Rep1,
   geom_point(mapping=aes(col=expression_status)) +
   facet_grid(. ~ expression_status) +
   geom_smooth(method='lm')
+
 
 ```
 
