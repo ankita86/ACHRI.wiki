@@ -21,7 +21,7 @@ Download and read the file in R -
 ```
 getwd() #working directory
 
-setwd("C:/Users/ankita/OneDrive - University of Calgary/Desktop/Raw_counts") ## set directory path to the desired location
+setwd("C:/Raw_counts") ## set directory path to the desired location
 
 
 #Import through RStudio web interface -
