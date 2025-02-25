@@ -10,7 +10,7 @@
 
 
 # RNASeq analysis using NCBI's built-in software GEO2R  
-* [[Analysis of Gene Expression Omnibus (GEO) RNASeq datasets without using stand‐alone software]]  
+* [[Analysis of Gene Expression Omnibus (GEO) RNASeq datasets without using stand‐alone software (GSE181405)]]  
 
 
 # R Essentials for Biologists
