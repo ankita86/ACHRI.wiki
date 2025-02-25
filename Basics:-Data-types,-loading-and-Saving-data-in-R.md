@@ -94,7 +94,7 @@ m <- matrix(test_1, nrow = 2, byrow = TRUE)
 ```
 
 **Notice that changing the dimensions of your object will not change the type of the object, but it will change the object’s class attribute:**
-
+typeof returns the low-level type of an object, describing how the data is stored internally. It returns the higher-level classification of an object, which determines how it behaves in R.
 
 ```
 dim(test_1) <- c(2, 3)
