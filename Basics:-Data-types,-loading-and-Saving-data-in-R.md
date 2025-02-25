@@ -135,13 +135,13 @@ df
 ## Factors -
 
 
-
 Factors are R’s way of storing categorical information, like ethnicity or eye color. Think of a factor as something like a gender; it can only have certain values (male or female).
 
 To make a factor, pass an atomic vector into the factor function. R will recode the data in the vector as integers and store the results in an integer vector. 
 
 
 ```
+
 gender <- factor(c("male", "female", "female", "male"))
 
 typeof(gender)
@@ -149,5 +149,6 @@ typeof(gender)
 class(gender)
 
 attributes(gender)
+
 
 ```
