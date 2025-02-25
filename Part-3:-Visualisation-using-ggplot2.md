@@ -11,7 +11,7 @@ load("plot.Rdata")
 ?plot
 
 ## plotting in "base R"'
-plot(Rep1, Rep2)
+plot(data_plot$Rep1, data_plot$Rep2)
 ```
 
 ```
