@@ -30,7 +30,7 @@ dim(raw_new)
 #iris[order(iris$Sepal.Length), ]
 
 
-``````
+```
 
 
 #  Subset and modify data frame data based on conditions
@@ -47,7 +47,9 @@ dim(raw_new)
 raw$max <-apply(raw, 1, max)
 head(new)
 
+```
 
+```
 
 ##change column name
 colnames(raw)[colnames(raw) == "GSM5501779"] <- "Organoid_day_17_rep1"
@@ -55,7 +57,9 @@ colnames(raw)[colnames(raw) == "GSM5501779"] <- "Organoid_day_17_rep1"
 ##change the name of multiple columns at once
 colnames(raw)[c(2, 3)] <- c("Organoid_day_17_rep2", "Organoid_day_17_rep3")
 
+```
 
+```
 ## filter dataset based on a condition and write output in a file
 
 filtered_genes <- raw[raw$Organoid_day_17_rep1 == 0 | raw$Organoid_day_17_rep1 > 10, ]
