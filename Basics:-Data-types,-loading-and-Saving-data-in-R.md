@@ -108,7 +108,8 @@ class(test_1)
 ```
 
 # Data Frames - 
-**They are far and away the most useful storage structure for data analysis. **
+**They are far and away the most useful storage structure for data analysis.**
+
 **You can think of a data frame as R’s equivalent to the Excel spreadsheet because it stores data in a similar format.**
 
 Data frames group vectors together into a two-dimensional table. Each vector becomes a column in the table. As a result, each column of a data frame can contain a different type of data; but within a column, every cell must be the same type of data, as in Figure below -
