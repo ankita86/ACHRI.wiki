@@ -35,12 +35,6 @@ ggplot(data=data_plot, mapping=aes(x = Rep1,
   geom_point(mapping=aes(col=expression_status))
 
 
-## google around ggplot2 cheat sheets
-colnames(iris)
-ggplot(data=iris, mapping=aes(x = Sepal.Width,
-                              y = Petal.Width)) +
-  geom_point(mapping=aes(col=Species)) +
-  facet_grid(. ~ Species) +
-  geom_smooth(method='lm')
+
 
 
