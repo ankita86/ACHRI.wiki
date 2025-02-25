@@ -16,14 +16,14 @@ plot(Rep1, Rep2)
 
 ```
 # use package ggplot2 for interactive options
-#install.packages('ggplot2')
+# install.packages('ggplot2')
 # "aesthetic mappings" describe how data is mapped
 # "+" sign -> to add functions over existing visualisation 
 
 
 library(ggplot2)
 ?ggplot2
-help(package = ggplot)
+help(package = ggplot2)
 
 ggplot(data=data_plot, mapping=aes(x = Rep1,
                               y = Rep2)) +
@@ -41,8 +41,9 @@ ggplot(data=data_plot, mapping=aes(x = Rep1,
 ```
 
 ```
-# Add 
-# geom_smooth function to add a trend line, 
+
+# Add geom_smooth function to add a trend line -
+
 ggplot(data=data_plot, mapping=aes(x = Rep1,
                               y = Rep2)) +
   geom_point(mapping=aes(col=expression_status)) +
