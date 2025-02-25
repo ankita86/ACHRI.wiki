@@ -81,7 +81,7 @@ logic
 
 
 
-Matrices -
+# Matrices -
 
 Matrices store values in a two-dimensional array, just like a matrix from linear algebra.
 
