@@ -3,7 +3,7 @@
 
 # Data Wrangling on Notepad++  
 
-* [[About Data Wrangling Workshop Series]]
+* [[About Data Wrangling Workshop Series on Notepad++]]
 * [[Workshop I: Power of Text Editors]]  
 * [[Workshop II: Parsing GENCODE gene annotation file using a text editor]]  
 * [[Workshop III:  Retrieving and parsing FASTA files]]  
