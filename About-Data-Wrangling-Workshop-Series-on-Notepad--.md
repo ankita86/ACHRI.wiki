@@ -1,4 +1,4 @@
-> > # **About Data Wrangling Workshops [Three workshops - Workshop I-III in wiki]**
+> > # **About Data Wrangling Workshop Series on Notepad++ **
 
 
 #bioinformatics
