@@ -46,9 +46,6 @@ ggplot(data=data_plot, mapping=aes(x = Rep1,
 
 ```
 
-```
-
-
 
 ```
 ggplot(data=data_plot, mapping=aes(x = Rep1,
