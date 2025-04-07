@@ -47,6 +47,16 @@ ggplot(data=data_plot, mapping=aes(x = Rep1,
 ```
 
 ```
+
+ggplot(data=data_plot, mapping=aes(x = Rep1,
+                              y = Rep2)) +
+  geom_point(mapping=aes(color=expression_status))
+
+```
+
+
+
+```
 ggplot(data=data_plot, mapping=aes(x = Rep1,
                               y = Rep2)) +
   geom_point(mapping=aes(col=expression_status))
