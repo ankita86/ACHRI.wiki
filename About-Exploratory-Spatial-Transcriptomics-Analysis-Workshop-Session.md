@@ -24,26 +24,31 @@ Unzip both zipped files (cells.csv.gz and transcripts.csv.gz)
 Objectives -
 
 
-•	Understand and navigate the output files.
+**•	Understand and navigate the output files.**
 
-•	Create a scatterplot of a tissue section using spatial coordinates in a cell file.
+**•	Create a scatterplot of a tissue section using spatial coordinates in a cell file.**
 
-![image](https://github.com/user-attachments/assets/eefe73cc-36d3-46bb-af7a-c271ef31999b)
+![image](https://github.com/user-attachments/assets/8ca1a5c1-7f79-42d7-a662-8124ff0f98dd)
+
+       
 
 
 
-•	Select a Field of View (FOV) of interest.
+
+**•	Select a Field of View (FOV) of interest.**
+
  
-![image](https://github.com/user-attachments/assets/195fc9e5-15f0-45aa-80da-a076d04aecea)
+![image](https://github.com/user-attachments/assets/c73bc0ef-c4f5-4703-8a19-ac36954e5402)
 
 
-•	Highlight cells expressing specific genes.
+
+**•	Highlight cells expressing transcripts of a gene of interest.**
 
 ![image](https://github.com/user-attachments/assets/ea694a6c-e309-4e4a-8d03-7be3cde02468)
 
 
 
-•	Single cell gene expression data + spatial info - Visualize gene expression across different regions.
+**•	Single cell gene expression data + spatial info - Visualize gene expression across different regions.**
 
 ![image](https://github.com/user-attachments/assets/facc34aa-e2c1-47d1-9866-924da649c883)
 
