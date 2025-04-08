@@ -23,6 +23,11 @@
 *  [[Part 2:  Processing and filtering RNASeq raw counts in R (GSE181405)]]
 *  [[Part 3: Visualisation using ggplot2]]
 
+*  # Exploratory Spatial Transcriptomics Analysis
+
+
+[[About Exploratory Spatial Transcriptomics Analysis Workshop Session]]
+
 # General Tutorials 
 
 *  [[Data resources and visualization  :  Zebrafish]]
