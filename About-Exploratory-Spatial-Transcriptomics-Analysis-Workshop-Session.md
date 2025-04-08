@@ -26,7 +26,7 @@ Objectives -
 
 **•	Understand and navigate the output files.**
 
-**•	Create a scatterplot of a tissue section using spatial coordinates in a cell file.**
+**•	Create a scatterplot of a tissue section using spatial coordinates in a cell file - **
 
 ![image](https://github.com/user-attachments/assets/8ca1a5c1-7f79-42d7-a662-8124ff0f98dd)
 
@@ -35,20 +35,20 @@ Objectives -
 
 
 
-**•	Select a Field of View (FOV) of interest.**
+**•	Select a Field of View (FOV) of interest -**
 
  
 ![image](https://github.com/user-attachments/assets/c73bc0ef-c4f5-4703-8a19-ac36954e5402)
 
 
 
-**•	Highlight cells expressing transcripts of a gene of interest.**
+**•	Highlight cells expressing transcripts of a gene of interest -**
 
 ![image](https://github.com/user-attachments/assets/ebe8b61d-67e3-49fb-b1ea-899a71c5ca10)
 
 
 
-**•	Single cell gene expression data + spatial info - Visualize gene expression across different regions.**
+**•	Single cell gene expression data + spatial info - Visualize gene expression across different regions -**
 
 ![image](https://github.com/user-attachments/assets/facc34aa-e2c1-47d1-9866-924da649c883)
 
