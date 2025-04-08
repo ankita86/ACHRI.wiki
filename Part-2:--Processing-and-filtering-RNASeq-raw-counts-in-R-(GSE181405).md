@@ -62,7 +62,11 @@ colnames(raw)[c(2, 3)] <- c("Organoid_day_17_rep2", "Organoid_day_17_rep3")
 ```
 ## filter dataset based on a condition and write output in a file
 
-filtered_genes <- raw[raw$Organoid_day_17_rep1 == 0 | raw$Organoid_day_17_rep1 > 10, ]
+filtered_genes <- raw[raw$Organoid_day_17_rep1 > 10, ]
+dim(filtered_genes)
+
+# Multiple conditions 
+#filtered_genes <- raw[raw$Organoid_day_17_rep1 == 0 | raw$Organoid_day_17_rep1 > 10, ]
 
 # dim(raw[raw$Organoid_day_17_rep1 == 0 | raw$Organoid_day_17_rep1 > 10, ])
 #[1] 33936    20
