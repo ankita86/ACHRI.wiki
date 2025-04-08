@@ -1,4 +1,4 @@
-Dataset: “Xenium In Situ Analysis of Alzheimer's Disease Mouse Model Brain Coronal Sections from One Hemisphere Over a Time Course.”
+### Dataset: “Xenium In Situ Analysis of Alzheimer's Disease Mouse Model Brain Coronal Sections from One Hemisphere Over a Time Course.”
 
 [Link](https://www.10xgenomics.com/datasets/xenium-in-situ-analysis-of-alzheimers-disease-mouse-model-brain-coronal-sections-from-one-hemisphere-over-a-time-course-1-standard)
 
@@ -8,6 +8,7 @@ Dataset: “Xenium In Situ Analysis of Alzheimer's Disease Mouse Model Brain Cor
 
 
 Data after unzipping the folder looks like this - 
+
 
 
 ![image](https://github.com/user-attachments/assets/3ce462da-8bfa-4ca5-8fd5-36146aae39ae)
@@ -21,12 +22,12 @@ Put these files/folders in one directory for analysis - cells.csv.gz, transcript
 Unzip both zipped files (cells.csv.gz and transcripts.csv.gz)
 
 
-Objectives -
+# Objectives -
 
 
-**•	Understand and navigate the output files.**
+**•	Understand and navigate the output files**
 
-**•	Create a scatterplot of a tissue section using spatial coordinates in a cell file - **
+**•	Create a scatterplot of a tissue section using spatial coordinates in a cell file -**
 
 ![image](https://github.com/user-attachments/assets/8ca1a5c1-7f79-42d7-a662-8124ff0f98dd)
 
@@ -48,7 +49,7 @@ Objectives -
 
 
 
-**•	Single cell gene expression data + spatial info - Visualize gene expression across different regions -**
+**•	Visualize gene expression - Single cell gene expression data + spatial info**
 
 ![image](https://github.com/user-attachments/assets/facc34aa-e2c1-47d1-9866-924da649c883)
 
