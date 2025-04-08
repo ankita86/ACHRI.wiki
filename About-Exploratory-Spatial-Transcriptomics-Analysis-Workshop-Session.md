@@ -5,9 +5,16 @@ Dataset: “Xenium In Situ Analysis of Alzheimer's Disease Mouse Model Brain Cor
 ![image](https://github.com/user-attachments/assets/1e820a4b-9d8b-4f76-8426-85f9a740a1ad)
 
 
+
+
 Data after unzipping the folder looks like this - 
+
+
 ![image](https://github.com/user-attachments/assets/3ce462da-8bfa-4ca5-8fd5-36146aae39ae)
 
+
+
+### Instructions -
 
 Put these files/folders in one directory for analysis - cells.csv.gz, transcripts.csv.gz and folder named - cell_feature_matrix
 
