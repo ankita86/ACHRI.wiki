@@ -45,7 +45,7 @@ dim(raw_new)
 # max is the function being applied, meaning the maximum value of each row is calculated.
 
 raw$max <-apply(raw, 1, max)
-head(new)
+head(raw)
 
 ```
 
