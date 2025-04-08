@@ -44,7 +44,7 @@ Objectives -
 
 **•	Highlight cells expressing transcripts of a gene of interest.**
 
-![image](https://github.com/user-attachments/assets/ea694a6c-e309-4e4a-8d03-7be3cde02468)
+![image](https://github.com/user-attachments/assets/ebe8b61d-67e3-49fb-b1ea-899a71c5ca10)
 
 
 
