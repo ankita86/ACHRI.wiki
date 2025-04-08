@@ -15,7 +15,6 @@
 
 # R Essentials for Biologists
  
- 
 *  [[Base R and collection of R packages]]
 *  [[Basics: Data types, loading and Saving data in R]]
 *  [[USER‐DEFINED FUNCTIONS]]
@@ -23,8 +22,7 @@
 *  [[Part 2:  Processing and filtering RNASeq raw counts in R (GSE181405)]]
 *  [[Part 3: Visualisation using ggplot2]]
 
-*  # Exploratory Spatial Transcriptomics Analysis
-
+# Exploratory Spatial Transcriptomics Analysis
 
 [[About Exploratory Spatial Transcriptomics Analysis Workshop Session]]
 
