@@ -5,11 +5,10 @@
 
 
 
-[Link](https://www.10xgenomics.com/datasets/xenium-in-situ-analysis-of-alzheimers-disease-mouse-model-brain-coronal-sections-from-one-hemisphere-over-a-time-course-1-standard)
-
 ![image](https://github.com/user-attachments/assets/1e820a4b-9d8b-4f76-8426-85f9a740a1ad)
 
 
+[Data Download Link](https://www.10xgenomics.com/datasets/xenium-in-situ-analysis-of-alzheimers-disease-mouse-model-brain-coronal-sections-from-one-hemisphere-over-a-time-course-1-standard)
 
 
 Data after unzipping the folder looks like this - 
