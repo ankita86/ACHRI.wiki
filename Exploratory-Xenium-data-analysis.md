@@ -100,4 +100,9 @@ dim(filtered_cells)
 # SCATTER PLOT - TISSUE 
 
 
-Extract cell positions and save it as a column
+Extract cell positions and save it in a dataframe named pos and assign rownames to pos dataframe
+
+```
+pos <- filtered_cells[, c('x_centroid', 'y_centroid')]
+rownames(pos) <- filtered_cells$cell_id
+```
