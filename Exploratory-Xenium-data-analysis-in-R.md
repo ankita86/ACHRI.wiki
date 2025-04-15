@@ -97,7 +97,7 @@ dim(filtered_cells)
 ```
 
 
-# SCATTER PLOT - TISSUE 
+# SCATTER PLOT OF TISSUE
 
 
 Extract cell positions and save it in a dataframe named pos and assign rownames to pos dataframe
@@ -106,3 +106,28 @@ Extract cell positions and save it in a dataframe named pos and assign rownames 
 pos <- filtered_cells[, c('x_centroid', 'y_centroid')]
 rownames(pos) <- filtered_cells$cell_id
 ```
+
+
+```
+# Flip Y-axis (180° flip along X-axis)
+flipped_pos <- data.frame(
+  x = pos$x_centroid,
+  y = max(pos$y_centroid) - pos$y_centroid
+)
+
+
+# Plot
+plot(flipped_pos, pch = ".", asp = 1, main = "Tissue (Flipped)", xlab = "X", ylab = "Y")
+
+```
+### Logic of flipping axis -
+
+* In R plotting and ggplot2 by default: The Y-axis starts at the bottom (low Y at bottom, high Y at top).
+
+* In image coordinates (like Xenium or microscope images): The Y-axis starts at the top (Y = 0 at the top of the image and increases going down).
+
+* pos$y_centroid is the original Y position (in R, lower = lower on screen).
+
+* max(pos$y_centroid) finds the maximum Y value, i.e., the bottom edge of your tissue.
+
+* Subtracting pos$y_centroid from that max: Makes low Y values become high, Makes high Y values become low, thus flipping the tissue vertically.
