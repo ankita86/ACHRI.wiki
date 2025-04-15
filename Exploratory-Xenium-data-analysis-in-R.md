@@ -18,10 +18,23 @@ library(readr)
 
 * Sometimes there are a few lines of metadata at the top of the file. You can use skip = n to skip the first n lines; or use comment = "#" to drop all lines that start with
 
+
 ```
 cells <- read_csv("cells.csv")
+
+```
+
+![image](https://github.com/user-attachments/assets/8e36a0a2-3bd7-4411-ad11-12ee4f845e59)
+
+
+```
 transcripts <- read_csv("transcripts.csv")
 ```
+
+
+![image](https://github.com/user-attachments/assets/d160bed3-03be-4490-9b9e-2861fd4f8cb4)
+
+
 
 Details about column names of cells and transcripts file -> https://www.10xgenomics.com/support/software/xenium-onboard-analysis/1.9/analysis/xoa-output-understanding-outputs
 
@@ -102,7 +115,9 @@ dim(filtered_cells)
 # SCATTER PLOT OF TISSUE
 
 
-Extract cell positions and save it in a dataframe named pos and assign rownames to pos dataframe
+Extract cell positions and save it as a dataframe named pos and assign rownames to pos dataframe
+
+
 
 ```
 pos <- filtered_cells[, c('x_centroid', 'y_centroid')]
