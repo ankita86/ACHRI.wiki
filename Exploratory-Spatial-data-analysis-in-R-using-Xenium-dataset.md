@@ -295,7 +295,7 @@ library(ggplot2)
 gene_name <- "Gfap"
 
 # Step 2: Extract expression values and coordinates
-gene_expression <- gex_matrix[gene_name, ]  # from normalized matrix
+gene_expression <- exp_norm[gene_name, ]  # from normalized matrix
 
 # Step 3: Combine expression and coordinates
 filtered_cells$expression <- gene_expression[match(filtered_cells$cell_id, colnames(expr_norm))]
