@@ -224,6 +224,71 @@ plot(flipped_pos, pch = ".", asp = 1, main = "Tissue (Flipped)", xlab = "X", yla
 
 ```
 
+## Spatial gene expression - connecting cells and GEX
+
+```
+
+library(Matrix)
+
+# Load sparse matrix (GEX counts)
+gex_matrix <- readMM("cell_feature_matrix/matrix.mtx.gz")
+
+# Load gene names
+features <- read.delim("cell_feature_matrix/features.tsv.gz", header=FALSE)
+rownames(gex_matrix) <- features$V2  # Assign gene names as row names
+
+# Load cell metadata
+barcodes <- read.delim("cell_feature_matrix/barcodes.tsv.gz", header=FALSE)
+colnames(gex_matrix) <- barcodes$V1  # Assign cell IDs as column names
+
+# Check data
+dim(gex_matrix)  # Genes x Cells
+head(gex_matrix[,1:5])  # First few columns (cell-wise gene counts)
 
 
+
+# Normalize per cell (library size normalization)
+library_size <- Matrix::colSums(gex_matrix)
+expr_norm <- t(t(gex_matrix) / library_size) * 1e4  # CPM scaling
+
+# Optionally log-transform
+expr_log <- log1p(expr_norm)  # log(1 + CPM)
+
+
+selected_cells <-filtered_cells[filtered_cells$cell_id %in% colnames(gex_matrix), ]
+selected_cells <- selected_cells[match(colnames(gex_matrix), selected_cells$cell_id), ]
+
+
+
+# Plot Gene expression
+
+# Load ggplot2
+library(ggplot2)
+
+# Step 1: Choose your gene
+gene_name <- "Gfap"
+
+# Step 2: Extract expression values and coordinates
+gene_expression <- gex_matrix[gene_name, ]  # from normalized matrix
+
+# Step 3: Combine expression and coordinates
+filtered_cells$expression <- gene_expression[match(filtered_cells$cell_id, colnames(expr_norm))]
+
+# Step 4: Flip y-coordinates for image-style plotting
+filtered_cells$y_flipped <- max(filtered_cells$y_centroid) - filtered_cells$y_centroid
+
+# Step 5: Plot using ggplot2
+ggplot(filtered_cells, aes(x = x_centroid, y = y_flipped, color = expression)) +
+  geom_point(size = 0.75) +
+  scale_color_gradient(low = "white", high = "red") +
+  coord_fixed() +
+  theme_minimal() +
+  labs(
+    title = paste("Spatial expression of", gene_name),
+    x = "X", y = "Y", color = "Expression"
+  )
+
+```
+
+_Resegment a cell - Masks files are in Xenium_
 
