@@ -141,7 +141,13 @@ plot(flipped_pos, pch = ".", asp = 1, main = "Tissue (Flipped)", xlab = "X", yla
 
 * In R plotting and ggplot2 by default: The Y-axis starts at the bottom (low Y at bottom, high Y at top).
 
+![image](https://github.com/user-attachments/assets/2df3505f-ee4e-489e-b8ff-d894b58562c3)
+
+
 * In image coordinates (like Xenium or microscope images): The Y-axis starts at the top (Y = 0 at the top of the image and increases going down).
+
+![image](https://github.com/user-attachments/assets/a402b604-e799-492f-8b10-e618d54ce512)
+
 
 * pos$y_centroid is the original Y position (in R, lower = lower on screen).
 
