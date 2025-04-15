@@ -24,7 +24,8 @@
 
 # Exploratory Spatial Transcriptomics Analysis
 
-[[About Exploratory Spatial Transcriptomics Analysis Workshop Session]]
+* [[About Exploratory Spatial Transcriptomics Analysis Workshop Session]]
+* [[Exploratory Xenium data analysis in R]]
 
 # General Tutorials 
 
