@@ -1,6 +1,8 @@
 **# Load required libraries**
 
 ```
+install.packages(c("dplyr", "readr"))
+
 library(dplyr)
 library(readr)
 ```
