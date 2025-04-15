@@ -316,5 +316,5 @@ ggplot(filtered_cells, aes(x = x_centroid, y = y_flipped, color = expression)) +
 
 ```
 
-_Resegment a cell - Masks files are in Xenium_
+_Considering resegmenting a cell - Check masks files in Xenium_
 
