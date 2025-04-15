@@ -131,3 +131,99 @@ plot(flipped_pos, pch = ".", asp = 1, main = "Tissue (Flipped)", xlab = "X", yla
 * max(pos$y_centroid) finds the maximum Y value, i.e., the bottom edge of your tissue.
 
 * Subtracting pos$y_centroid from that max: Makes low Y values become high, Makes high Y values become low, thus flipping the tissue vertically.
+
+
+## OVERLAY TRANSCRIPTS OVER CELLS
+
+**Think of it like this:**
+
+* Transcripts are little dots scattered across the tissue — each transcript has its own (x, y) coordinate (from x_location, y_location).
+
+* Cells are larger objects (polygons or blobs), and their centroid helps in visualisation
+
+* Nucleus boundaries are determined by a nucleus segmentation algorithm that runs on the nuclei-stained (DAPI) morphology image. Cell boundaries are either determined by 1) expanding the nucleus boundaries 5 µm or until the expanded boundary hits another cell, or 2) using boundary and interior cell stains.
+
+* Each transcript is assigned to a cell ID if its (x, y) location falls within that cell's segmentation mask.
+
+* If a transcript does not fall within any cell mask, it is considered unassigned or background.
+
+
+
+```
+
+##Set gene of interest
+gene_of_interest <- "Gad1"
+
+# Filter transcripts for that gene
+gene_expr <- transcripts %>%
+  filter(feature_name == gene_of_interest)
+
+# Flip Y-axis to match cell plot (if needed)
+gene_expr$y_flipped <- max(transcripts$y_location) - gene_expr$y_location
+
+# Flip cell Y-coordinates to match same orientation
+cells_flipped <- data.frame(
+  x = filtered_cells$x_centroid,
+  y = max(filtered_cells$y_centroid) - filtered_cells$y_centroid
+)
+
+
+# Plot all cells as background (gray)
+plot(cells_flipped$x, cells_flipped$y, pch=".", col="gray80", asp=1,
+     main=paste("Cells expressing transcripts of", gene_of_interest), xlab="X", ylab="Y")
+
+# Add transcripts as colored dots
+points(gene_expr$x_location, gene_expr$y_flipped, col="yellow", pch=20, cex=0.5)
+
+
+```
+
+## Create a Field of View (FOV)
+
+
+```
+
+# Define Custom FOV Boundaries (X and Y range)
+X_MIN <- 3618.6296107675
+X_MAX <- 4922.86310124214
+
+Y_MIN <- 1481.47819198366
+Y_MAX <- 2830.68454119001
+
+
+
+### Create a new column "FOV_ID" based on the custom region (a bounding box)
+filtered_cells <- filtered_cells %>%
+  mutate(FOV_ID = (x_centroid >= X_MIN & x_centroid <= X_MAX & 
+                   y_centroid >= Y_MIN & y_centroid <= Y_MAX))
+
+
+transcripts <- transcripts %>%
+  mutate(FOV_ID = (x_location >= X_MIN & x_location <= X_MAX & 
+                   y_location >= Y_MIN & y_location <= Y_MAX))
+
+# Filter cells and transcripts within this FOV region			   
+### cells[which(cells$FOV_ID ==TRUE), ]
+cells_FOV <- filter(filtered_cells , FOV_ID == TRUE)
+
+
+pos <- cells_FOV[, c('x_centroid', 'y_centroid')]
+rownames(pos) <- cells_FOV$cell_id
+
+
+# Flip Y-axis (180° flip along X-axis)
+flipped_pos <- data.frame(
+  x = pos$x_centroid,
+  y = max(pos$y_centroid) - pos$y_centroid
+)
+
+
+# Plot
+plot(flipped_pos, pch = ".", asp = 1, main = "Tissue (Flipped)", xlab = "X", ylab = "Y")
+
+
+```
+
+
+
+
