@@ -26,6 +26,7 @@
 
 * [[About Exploratory Spatial Transcriptomics Analysis Workshop Session]]
 * [[Exploratory Spatial data analysis in R using Xenium dataset]]
+* [[Exploratory Spatial Transcriptomics Workshop Series ‐ Lectures]]
 
 # General Tutorials 
 
