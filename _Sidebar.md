@@ -22,6 +22,9 @@
 *  [[Part 2:  Processing and filtering RNASeq raw counts in R (GSE181405)]]
 *  [[Part 3: Visualisation using ggplot2]]
 
+# RNA-Seq Foundation Course
+* [[Outline of RNA‐Seq Foundational Course]]
+
 # Exploratory Spatial Transcriptomics Analysis
 
 * [[About Exploratory Spatial Transcriptomics Analysis Workshop Session]]
