@@ -38,7 +38,7 @@
 ### Interpreting Results
 
 * Understanding volcano plots, p-values, and adjusted p-values (FDR)
-* Multiple testing correction and its implications
+* Why use multiple testing correction (FDR) instead of just p-values?
 
 ### Variance and Shrinkage
 
