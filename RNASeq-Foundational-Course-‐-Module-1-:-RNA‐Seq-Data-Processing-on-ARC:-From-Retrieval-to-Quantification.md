@@ -42,3 +42,17 @@ wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_G
 gunzip *.gz`
 ```
 
+### 4. Create directories for storing raw and mapped files, intermediate and required counts file -
+
+```
+cd ..
+```
+```
+mkdir raw_fastq_files
+```
+```
+mkdir mapping 
+```
+```
+mkdir counts
+```
