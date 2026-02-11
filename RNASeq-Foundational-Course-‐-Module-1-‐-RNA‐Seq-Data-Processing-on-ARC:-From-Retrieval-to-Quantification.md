@@ -10,26 +10,32 @@ Preparation for Module 1 -
 
 3. Run following commands in your home directory in the same order - 
 
-`mkdir RNASeqWorkshop2026_Bundle`
+```
+mkdir RNASeqWorkshop2026_Bundle
+```
 
-`cd ~/RNASeqWorkshop2026_Bundle/`
+```
+cd ~/RNASeqWorkshop2026_Bundle/`
+```
+mkdir genome
+```
 
-
-`mkdir genome`
-
-`cd genome`
+```
+cd genome
+```
 
 4. Download following in the genome directory - 
 
 [Link to download genome files](url)
 
 
-`wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.fna.gz`
-
-
-`wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.gtf.gz`
-
-
-`gunzip *.gz`
-
+```
+wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.fna.gz
+```
+```
+wget https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/405/GCF_000001405.40_GRCh38.p14/GCF_000001405.40_GRCh38.p14_genomic.gtf.gz
+```
+```
+gunzip *.gz`
+```
 
