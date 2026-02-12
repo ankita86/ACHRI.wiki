@@ -24,7 +24,8 @@
 
 # RNA-Seq Foundation Course
 * [[Outline of RNA‐Seq Foundational Course]]
-*[[Module 1 ‐ RNA‐Seq Data Processing on ARC: From Retrieval to Quantification]]
+* [[Module 1 ‐ RNA‐Seq Data Processing on ARC: From Retrieval to Quantification]]
+* [[Module 1 Preparation : RNA‐Seq Data Processing on ARC: From Retrieval to Quantification]]
 
 
 # Exploratory Spatial Transcriptomics Analysis
