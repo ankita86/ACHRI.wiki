@@ -57,11 +57,6 @@ mkdir mapping
 mkdir counts
 ```
 
-```
-mkdir downloaded
-
-cd downloaded
-```
 
 
 ### To transfer folder/files to ARC folder, use - Globus Web Application
