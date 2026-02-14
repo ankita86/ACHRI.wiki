@@ -54,7 +54,7 @@ mkdir raw_fastq_files
 mkdir mapping 
 ```
 
-### Download in the main RNASeqWorkshop2026_Bundle folder 
+### 5. Download in the main RNASeqWorkshop2026_Bundle folder 
 wget https://github.com/ankita86/ACHRI/blob/main/Excercise_RNAWorkshop_Bundle/02_index_genome.slurm
 
 
