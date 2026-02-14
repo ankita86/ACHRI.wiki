@@ -54,19 +54,9 @@ mkdir raw_fastq_files
 mkdir mapping 
 ```
 
+### Download in the main RNASeqWorkshop2026_Bundle folder 
+wget https://github.com/ankita86/ACHRI/blob/main/Excercise_RNAWorkshop_Bundle/02_index_genome.slurm
 
-
-
-### To transfer folder/files to ARC folder, use - Globus Web Application
-
-To initiate data transfers using the Globus Web Application
-
-Navigate to https://app.globus.org/ and log into with your UCalgary account.
-
-
-Transfer all folders (use "select all" option) to the directory named "downloaded" inside RNASeqWorkshop2026_Bundle directory
-
-<img width="982" height="803" alt="image" src="https://github.com/user-attachments/assets/9fac9690-44fa-490e-8c3c-03360d3cb3b0" />
 
 
 
