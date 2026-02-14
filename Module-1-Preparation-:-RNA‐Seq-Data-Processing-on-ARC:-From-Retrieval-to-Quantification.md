@@ -53,9 +53,7 @@ mkdir raw_fastq_files
 ```
 mkdir mapping 
 ```
-```
-mkdir counts
-```
+
 
 
 
