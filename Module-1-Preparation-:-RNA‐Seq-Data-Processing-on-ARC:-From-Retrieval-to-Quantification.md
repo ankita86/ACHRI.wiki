@@ -48,15 +48,14 @@ gunzip *.gz`
 cd ..
 ```
 ```
-mkdir raw_fastq_files
+mkdir raw_fastq_files_sample
 ```
 ```
-mkdir mapping 
+mkdir mapping_sample
 ```
 
-### 5. Download in the main RNASeqWorkshop2026_Bundle folder 
-wget https://github.com/ankita86/ACHRI/blob/main/Excercise_RNAWorkshop_Bundle/02_index_genome.slurm
-
-
+```
+mkdir counts_sample
+```
 
 
