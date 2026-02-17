@@ -47,9 +47,7 @@ gunzip *.gz`
 ```
 cd ..
 ```
-```
-mkdir raw_fastq_files_sample
-```
+
 ```
 mkdir mapping_sample
 ```
