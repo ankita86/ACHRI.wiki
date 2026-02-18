@@ -1,5 +1,10 @@
 
-## check quota/space 
+## cluster Guide
+
+https://rcs.ucalgary.ca/ARC_Cluster_Guide
+
+
+## command to check quota/space 
 arc.quota
 
 
