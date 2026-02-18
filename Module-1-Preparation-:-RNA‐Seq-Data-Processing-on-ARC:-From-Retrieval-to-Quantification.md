@@ -2,7 +2,6 @@
 
 ### 1. Manage some space in you ARC home directory for the Workshop (~100 Gb)
 
-#### Data : https://github.com/ankita86/ACHRI/wiki/Analysis-of-Gene-Expression-Omnibus-%28GEO%29-RNASeq-datasets-without-using-stand%E2%80%90alone-software-%28GSE181405%29
 
 
 
@@ -76,5 +75,7 @@ Transfer all folders (use "select all" option) to the directory named "downloade
 
 
 
+### Data 
+ https://github.com/ankita86/ACHRI/wiki/Analysis-of-Gene-Expression-Omnibus-%28GEO%29-RNASeq-datasets-without-using-stand%E2%80%90alone-software-%28GSE181405%29
 
 
