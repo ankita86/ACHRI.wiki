@@ -57,3 +57,17 @@ mkdir counts_sample
 ```
 
 
+ARC to  ARC data transfer - 
+
+### To transfer folder/files to ARC folder, use - Globus Web Application
+
+To initiate data transfers using the Globus Web Application
+
+Navigate to https://app.globus.org/ and log into with your UCalgary account.
+Download link will be emailed 
+
+Transfer all folders (use "select all" option) to the directory named "downloaded" inside RNASeqWorkshop2026_Bundle directory
+
+<img width="998" height="845" alt="image" src="https://github.com/user-attachments/assets/5d50c4f5-bc9a-4285-b68f-c6aff9257bcf" />
+
+
