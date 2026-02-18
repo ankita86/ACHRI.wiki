@@ -68,6 +68,9 @@ Download link will be emailed
 
 Transfer all folders (use "select all" option) to the directory named "downloaded" inside RNASeqWorkshop2026_Bundle directory
 
-<img width="998" height="845" alt="image" src="https://github.com/user-attachments/assets/5d50c4f5-bc9a-4285-b68f-c6aff9257bcf" />
+<img width="997" height="837" alt="image" src="https://github.com/user-attachments/assets/edc5efa4-3613-415b-b66f-b889dd48fe73" />
+
+
+
 
 
