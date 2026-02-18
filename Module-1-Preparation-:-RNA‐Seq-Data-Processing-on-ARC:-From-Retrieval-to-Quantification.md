@@ -57,7 +57,7 @@ mkdir counts_sample
 ```
 
 
-ARC to  ARC data transfer - 
+ 
 
 ### To transfer folder/files to ARC folder, use - Globus Web Application
 
