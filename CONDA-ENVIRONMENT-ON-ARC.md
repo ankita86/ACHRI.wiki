@@ -1,7 +1,7 @@
 
 ## How to Install Conda
 
-https://rcs.ucalgary.ca/Conda_on_ARC
+Follow this tutorial - https://rcs.ucalgary.ca/Conda_on_ARC
 
 change path of install directory to -> /home/username/software/miniforge3, in this way there is not an issue with the following commands/steps mentioned  in the ARC tutorial - 
 
@@ -10,17 +10,27 @@ change path of install directory to -> /home/username/software/miniforge3, in th
 
 
 ## after installing conda - create environment, activate and install software - 
-
+```
 conda create --name rnaseq_workshop
 
+```
+
+```
 conda activate rnaseq_workshop
 
+```
+
+```
 conda install -c conda-forge -c bioconda fastqc sra-tools=3.1 fastp star
+```
 
 
 ## Activating conda on starting ARC - 
 
+```
 source ~/software/init-conda
+
+```
 
 You should see base like this -
 
