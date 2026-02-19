@@ -1,5 +1,7 @@
 conda create --name rnaseq_workshop
 
+conda activate rnaseq_workshop
+
 conda install  -c conda-forge -c bioconda fastqc sra-tools=3.1 fastp star
 
 
