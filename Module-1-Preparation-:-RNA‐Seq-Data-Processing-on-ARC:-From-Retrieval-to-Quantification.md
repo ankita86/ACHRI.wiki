@@ -5,7 +5,6 @@ conda activate rnaseq_workshop
 conda install  -c conda-forge -c bioconda fastqc sra-tools=3.1 fastp star
 
 
-STAR --runThreadN 10 --runMode genomeGenerate --genomeDir star-index --genomeFastaFiles ~/RNASeqWorkshop2026_Bundle/genome/GCF_000001405.40_GRCh38.p14_genomic.fna
 
 
 # Preparation for Module 1 - 
@@ -89,3 +88,4 @@ Transfer all folders (use "select all" option) to the directory named "downloade
  https://github.com/ankita86/ACHRI/wiki/Analysis-of-Gene-Expression-Omnibus-%28GEO%29-RNASeq-datasets-without-using-stand%E2%80%90alone-software-%28GSE181405%29
 
 
+STAR --runThreadN 10 --runMode genomeGenerate --genomeDir star-index --genomeFastaFiles ~/RNASeqWorkshop2026_Bundle/genome/GCF_000001405.40_GRCh38.p14_genomic.fna
