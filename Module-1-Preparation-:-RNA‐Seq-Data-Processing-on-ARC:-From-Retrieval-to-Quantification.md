@@ -1,3 +1,8 @@
+
+
+STAR --runThreadN 10 --runMode genomeGenerate --genomeDir star-index --genomeFastaFiles ~/RNASeqWorkshop2026_Bundle/genome/GCF_000001405.40_GRCh38.p14_genomic.fna
+
+
 # Preparation for Module 1 - 
 
 ### 1. Manage some space in you ARC home directory for the Workshop (~100 Gb)
