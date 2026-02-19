@@ -27,6 +27,7 @@
 * [[Advanced Research Computing resources ‐ University of Calgary]]
 * [[Module 1 ‐ RNA‐Seq Data Processing on ARC: From Retrieval to Quantification]]
 * [[Module 1 Preparation : RNA‐Seq Data Processing on ARC: From Retrieval to Quantification]]
+* [[CONDA ENVIRONMENT ON ARC]]
 
 
 # Exploratory Spatial Transcriptomics Analysis
