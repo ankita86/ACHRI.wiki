@@ -9,7 +9,7 @@ During miniforge3 installation, change the path of the installation directory to
  
 
 
-## after installing conda - create environment, activate and install software - 
+## After installing conda - create environment, activate and install software - 
 ```
 conda create --name rnaseq_workshop
 
