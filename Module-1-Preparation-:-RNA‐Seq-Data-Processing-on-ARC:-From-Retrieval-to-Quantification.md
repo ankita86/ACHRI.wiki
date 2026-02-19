@@ -1,3 +1,5 @@
+conda create --name rnaseq_workshop
+conda install  -c conda-forge -c bioconda fastqc sra-tools=3.1 fastp star
 
 
 STAR --runThreadN 10 --runMode genomeGenerate --genomeDir star-index --genomeFastaFiles ~/RNASeqWorkshop2026_Bundle/genome/GCF_000001405.40_GRCh38.p14_genomic.fna
