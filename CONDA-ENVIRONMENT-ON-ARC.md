@@ -3,7 +3,7 @@
 
 https://rcs.ucalgary.ca/Conda_on_ARC
 
-change path of install directory to -> /home/username/software/miniforge3, in this way it is not an issue with the following commands on ARC tutorial - 
+change path of install directory to -> /home/username/software/miniforge3, in this way there is not an issue with the following commands/steps mentioned  in the ARC tutorial - 
 
 <img width="1304" height="259" alt="image" src="https://github.com/user-attachments/assets/3690a69d-062d-4019-a6bb-2d0cc98fb924" />
  
