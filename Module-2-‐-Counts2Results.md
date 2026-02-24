@@ -1,16 +1,13 @@
-Now, we are ready for RNA-Seq Foundational Course Module 2- Counts2Results
+# # Now, we are ready for RNA-Seq Foundational Course Module 2- Counts2Results
 
 From Module 1, your practice or homework is to finish downloading, mapping and structure the gene count data (input for input for differential expression analysis) of all 6 samples from the study. 
 
-**Dataset**: Kyrousi C, O'Neill AC, Brazovskaja A, He Z et al. Extracellular _LGALS3BP_ regulates neural progenitor position and relates to human cortical complexity. Nat Commun 2021 Nov 2;12(1):6298. PMID: [34728600](https://www.ncbi.nlm.nih.gov/pubmed/34728600)
+**Publication**: Kyrousi C, O'Neill AC, Brazovskaja A, He Z et al. Extracellular _LGALS3BP_ regulates neural progenitor position and relates to human cortical complexity. Nat Commun 2021 Nov 2;12(1):6298. PMID: [34728600](https://www.ncbi.nlm.nih.gov/pubmed/34728600)
 
 
 ### **GEO - (GSE181405):** [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181405)
 
-
-
-
-We did some test runs of downloading, mapping and creating input for differential expression analysis in the class. If you are not able to finish creating the input for Module 2 i.e. counts folder, you can download counts folder from ARC using Globus. 
+**We did some test runs of downloading, mapping and creating input for differential expression analysis in the class. If you are not able to finish creating the input for Module 2 i.e. counts folder, you can download counts folder from ARC using Globus. **
 
 ### Data required - 
 
