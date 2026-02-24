@@ -23,7 +23,7 @@
 *  [[Part 2:  Processing and filtering RNASeq raw counts in R (GSE181405)]]
 *  [[Part 3: Visualisation using ggplot2]]
 
-# RNA-Seq Foundation Course
+# RNA-Seq Foundational Course
 * [[Outline of RNA‐Seq Foundational Course]]
 * [[Advanced Research Computing resources ‐ University of Calgary]]
 * [[Module 1 ‐ RNA‐Seq Data Processing on ARC: From Retrieval to Quantification]]
