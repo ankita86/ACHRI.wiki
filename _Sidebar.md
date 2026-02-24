@@ -7,7 +7,7 @@
 * [[Workshop I: Power of Text Editors]]  
 * [[Workshop II: Parsing GENCODE gene annotation file using a text editor]]  
 * [[Workshop III:  Retrieving and parsing FASTA files]]
-* [[Module 2 ‐ Counts2Results]]
+
 
 
 # RNASeq analysis using NCBI's built-in software GEO2R  
@@ -29,7 +29,7 @@
 * [[Module 1 ‐ RNA‐Seq Data Processing on ARC: From Retrieval to Quantification]]
 * [[Module 1 Preparation : RNA‐Seq Data Processing on ARC: From Retrieval to Quantification]]
 * [[CONDA ENVIRONMENT ON ARC]]
-
+* [[Module 2 ‐ Counts2Results]]
 
 # Exploratory Spatial Transcriptomics Analysis
 
