@@ -1,24 +1,24 @@
-In this module, we’ll take an analytical approach to work through the key considerations outlined in this article – “Ten essential tips for robust statistics in cell biology”
+### In this module, we’ll take an analytical approach to work through the key considerations outlined in this article – “Ten essential tips for robust statistics in cell biology”
 
-“Statistical thinking is a core part of solid, trustworthy biology. However, many studies still include insufficient sample sizes, have poor experimental design or select an incorrect statistical method for the hypothesis being tested. Here we present ten statistical tips for cell biology.”
+**“Statistical thinking is a core part of solid, trustworthy biology. However, many studies still include insufficient sample sizes, have poor experimental design or select an incorrect statistical method for the hypothesis being tested. Here we present ten statistical tips for cell biology.”**
 
 Link: https://www.nature.com/articles/s41556-025-01801-y
 
 The concepts we’ll discuss are not limited to a single type of analysis; rather, they are intended to strengthen rigorous thinking around experimental design and its impact on downstream analysis. 
 
-We'll go through following concepts and/or hands-on in this module -  
+# We'll go through following concepts and/or hands-on in this module -  
 
-1. Experimental planning
-2. Sources of Variation 
-3. Mean and Variance in the context of RNA-Seq data
-4. Distribution of RNA-Seq counts
-5. Relationship between replicates - scatter plot and MA plot
-6. Sample-level QC - PCA/Clustering
-7. Different methods/idea of Normalization of Data
-8. Hands-on exercise - Create Deseq2 object from counts and do normalization and sample-level QC
-9. Design formulas - to accommodate sources of variations
-10. Understanding Dispersion
-11. Differential Expression - Generalized Linear Model
-12. Multiple testing correction 
-13. Hands-on - Differential Expression analysis and visualization plots
+* Experimental planning
+* Sources of Variation 
+* Mean and Variance in the context of RNA-Seq data
+* Distribution of RNA-Seq counts
+* Relationship between replicates - scatter plot and MA plot
+* Sample-level QC - PCA/Clustering
+* Different methods/idea of Normalization of Data
+* Hands-on exercise - Create Deseq2 object from counts and do normalization and sample-level QC
+* Design formulas - to accommodate sources of variations
+* Understanding Dispersion
+* Differential Expression - Generalized Linear Model
+* Multiple testing correction 
+* Hands-on - Differential Expression analysis and visualization plots
 
