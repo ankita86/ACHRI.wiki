@@ -29,7 +29,7 @@
 * [[Module 1 ‐ RNA‐Seq Data Processing on ARC: From Retrieval to Quantification]]
 * [[Module 1 Preparation : RNA‐Seq Data Processing on ARC: From Retrieval to Quantification]]
 * [[CONDA ENVIRONMENT ON ARC]]
-* [[Module 2 ‐ Counts2Results]]
+* [[Module 2 Preparation ‐ Counts2Results]]
 
 # Exploratory Spatial Transcriptomics Analysis
 
