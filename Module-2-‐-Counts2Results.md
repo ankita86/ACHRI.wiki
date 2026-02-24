@@ -7,7 +7,9 @@ From Module 1, your practice or homework is to finish downloading, mapping and s
 
 ### **GEO - (GSE181405):** [GEO](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181405)
 
-**We did some test runs of downloading, mapping and creating input for differential expression analysis in the class. **If you are not able to finish creating the input for Module 2 i.e. counts folder, you can download counts folder from ARC using Globus. ****
+We did some test runs of downloading, mapping and creating input for differential expression analysis in the class. 
+
+### If you are not able to finish creating the input for Module 2 i.e. counts folder, you can download counts folder from ARC using Globus.
 
 ### Data required - 
 
