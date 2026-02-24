@@ -6,24 +6,31 @@
 
 ggplot2 is from CRAN.
 
+```
 install.packages("ggplot2")
 
+```
 
 Then load it:
 
+```
 library(ggplot2)
+```
 
-DESeq2 is from Bioconductor, not CRAN.
+### ### DESeq2 is from Bioconductor, not CRAN.
 
 First install BiocManager (only once):
+```
 install.packages("BiocManager")
+```
 
-
+```
 BiocManager::install("DESeq2")
-
+```
 Load it:
 
+```
 library(DESeq2)
-
+```
 
 
