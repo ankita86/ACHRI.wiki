@@ -3,7 +3,6 @@
 <img width="905" height="392" alt="image" src="https://github.com/user-attachments/assets/88dd488a-507d-46ef-8219-10abaa7e7dfe" />
 
 
-
 ggplot2 is from CRAN.
 
 ```
