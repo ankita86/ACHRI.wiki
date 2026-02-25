@@ -30,9 +30,9 @@ If numbers are far apart → large variance
 
 
 
-* # WHICH MODEL IS A GOOD APPROXIMATION FOR YOUR DATASET:
+* # WHICH MODEL IS A GOOD APPROXIMATION FOR YOUR DATASET? 
 
-
+### First analyze the distribution of RNA-Seq Counts - 
 
 ```
 
@@ -47,14 +47,9 @@ df <- read.table("SRR15338530.input",
 
 ```
 # Recommended (log scale)
+# Without log:High-expression genes dominate plots, Low-expression genes get squished near zero. You can’t visually interpret structure
+# With log: Differences become proportional, Low counts become visible, Scale becomes interpretable.
 
-# Without log:
-
-# High-expression genes dominate plots, Low-expression genes get squished near zero. You can’t visually interpret structure
-
-# With log:
-
-# Differences become proportional, Low counts become visible, Scale becomes interpretable.
 hist(log10(df$Count + 1),
      breaks = 50,
      main = "Histogram of log10(Count + 1)",
