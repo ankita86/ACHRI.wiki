@@ -20,7 +20,7 @@ abline(0,1,col="red",lwd=2)
 ### why scatterplot is not a good solution, it shows trend, doesn't ensure reproducibility. Low expressed genes shows more variance
 
 
-#MA plots -
+# MA plot -
 
 M = log fold change
 
