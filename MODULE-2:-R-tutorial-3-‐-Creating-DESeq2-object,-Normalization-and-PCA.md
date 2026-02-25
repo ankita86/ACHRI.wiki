@@ -32,8 +32,12 @@ dds <-DESeq(ddsHTSeq)
 ```
 
 # filtering might need to change depending on sample number
-keep <- rowSums(counts(dds) == 0) < 2
+#This keeps genes that have: At least 10 reads in at least 2 samples
+#Condition-specific genes are preserved, Very low-count noisy genes are removed
+
+keep <- rowSums(counts(dds) >=10) > 3
 dds <- dds[keep,]
+
 ```
 
 
