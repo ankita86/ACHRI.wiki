@@ -6,6 +6,8 @@
 ### Inputs required : Counts directory and Metadata
 
 ```
+library("DESeq2")
+
 sampleTable <- read.csv("samples.csv")
 
 treatments=c("D17", "D158")
