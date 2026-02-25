@@ -30,7 +30,7 @@ If numbers are far apart → large variance
 
 
 
-* # WHICH MODEL IS A GOOD APPROXIMATION FOR YOUR DATASET? 
+* # WHICH MODEL IS A GOOD APPROXIMATION FOR YOUR RNA-SEQ DATASET? 
 
 ### First analyze the distribution of RNA-Seq Counts - 
 
