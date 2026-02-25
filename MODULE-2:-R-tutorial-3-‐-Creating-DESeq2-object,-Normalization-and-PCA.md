@@ -51,6 +51,7 @@ _"The transformations implemented in DESeq2, vst and rlog, compute a variance st
 ```
 #blind=FALSE: Uses the design formula; blind=TRUE:Treats all samples as if no groups exist
 #"So setting blind to FALSE is still for the most part not using the information about which samples were in which experimental group in applying the transformation."
+
 rld<-rlog(dds, blind=TRUE)
 plotPCA(rld,"condition")
 ```
