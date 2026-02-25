@@ -55,3 +55,35 @@ hist(log10(df$Count + 1),
      main = "Histogram of log10(Count + 1)",
      xlab = "log10(Count + 1)")
 ```
+
+
+### EXPLORE THE RELATIONSHIP BETWEEN MEAN AND VARIANCE ACROSS REPLICATES - 
+
+```
+## use base R to merge files - 
+
+df2 <- read.table("SRR15338531.input", header=FALSE, sep="\t",
+                  col.names=c("Gene","Count2"))
+df3 <- read.table("SRR15338532.input", header=FALSE, sep="\t",
+                  col.names=c("Gene","Count3"))
+
+
+
+# Merge by gene
+df_temp <- merge(df1, df2, by="Gene")
+df <- merge(df_temp, df3, by="Gene")
+
+
+# Log transform 
+x <- log10(df$Count1 + 1)
+y <- log10(df$Count2 + 1)
+
+plot(x, y,
+     pch=16, cex=0.4,
+     xlab="SRR15338530 (log10 counts)",
+     ylab="SRR15338531 (log10 counts)",
+     main="Replicate Scatter Plot")
+
+abline(0,1,col="red",lwd=2)
+
+```
