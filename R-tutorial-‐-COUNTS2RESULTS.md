@@ -1,9 +1,10 @@
 
-Relation between mean and variance, 
+### Relation between mean and variance: 
 
-Expression of Gene x and Gene y across three replicates -
 
 ```
+### Expression of Gene x and Gene y across three replicates -
+
 x <- c(100,102,98)
 y <- c(20,100,180)
 													
