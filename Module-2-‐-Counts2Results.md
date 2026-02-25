@@ -4,7 +4,7 @@
 
 Link: https://www.nature.com/articles/s41556-025-01801-y
 
-The concepts we’ll discuss are not limited to a single type of analysis; rather, they are intended to strengthen rigorous thinking around experimental design and its impact on downstream analysis. 
+The concepts we’ll discuss are not limited to a single type of analysis or a specific biology group; rather, they are intended to strengthen rigorous thinking around experimental design and its impact on downstream analysis. 
 
 # We'll go through following concepts and/or hands-on exercises in this module -  
 
