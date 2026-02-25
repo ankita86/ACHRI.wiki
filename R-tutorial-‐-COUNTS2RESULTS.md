@@ -24,13 +24,15 @@ If numbers are tightly clustered → small variance
 
 If numbers are far apart → large variance
 
-`**Mean tells you where the center is.**`
+**Mean tells you where the center is.**
 
-`**Variance tells you how spread out the data are around that center.**`
+**Variance tells you how spread out the data are around that center.**
 
 
 
-WHICH MODEL IS A GOOD APPROXIMATION FOR YOUR DATASET:
+* # WHICH MODEL IS A GOOD APPROXIMATION FOR YOUR DATASET:
+
+
 
 ```
 
