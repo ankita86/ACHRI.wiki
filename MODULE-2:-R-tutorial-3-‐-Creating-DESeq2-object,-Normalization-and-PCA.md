@@ -3,6 +3,7 @@
 [DESeq2 Tutorial](https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
 
 
+
 ### Inputs required : Counts directory and Metadata
 
 ```
@@ -42,7 +43,14 @@ dds <- dds[keep,]
 
 
 ### PCA
+
+_"The transformations implemented in DESeq2, vst and rlog, compute a variance stabilizing transformation which is roughly similar to putting the data on the log2 scale, while also dealing with the sampling variability of low counts. It uses the design formula to calculate the within-group variability (if blind=FALSE) or the across-all-samples variability (if blind=TRUE). It does not use the design to remove variation in the data. It therefore does not remove variation that can be associated with batch or other covariates (nor does DESeq2 have a way to specify which covariates are nuisance and which are of interest)."_
+
+
+
 ```
-rld<-rlog(dds, blind=FALSE)
+#blind=FALSE: Uses the design formula; blind=TRUE:Treats all samples as if no groups exist
+#"So setting blind to FALSE is still for the most part not using the information about which samples were in which experimental group in applying the transformation."
+rld<-rlog(dds, blind=TRUE)
 plotPCA(rld,"condition")
 ```
