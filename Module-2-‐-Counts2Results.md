@@ -14,7 +14,7 @@ The concepts we’ll discuss are not limited to a single type of analysis; rathe
 * Distribution of RNA-Seq counts
 * Relationship between replicates - scatter plot and MA plot
 * Sample-level QC - PCA/Clustering
-* Different methods/idea of Normalization of Data
+* Different methods/ideas of Normalization of Data
 * Hands-on exercise - Create Deseq2 object from counts and do normalization and sample-level QC
 * Design formulas - to accommodate sources of variations
 * Understanding Dispersion
