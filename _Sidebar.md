@@ -31,6 +31,9 @@
 * [[CONDA ENVIRONMENT ON ARC]]
 * [[Module 2 ‐ Counts2Results]]
 * [[Module 2 Preparation ‐ Counts2Results]]
+* [[Module 2: R Tutorial 1 ‐ Modelling RNA‐Seq Counts]]
+* [[Module 2: R Tutorial 2 ‐ Correlation  between replicates]]
+* [[Module 2: R Tutorial 3 ‐ Creating DESeq2 object, Normalization and PCA]]
 
 # Exploratory Spatial Transcriptomics Analysis
 
