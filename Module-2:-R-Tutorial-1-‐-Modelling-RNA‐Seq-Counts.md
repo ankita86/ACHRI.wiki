@@ -92,7 +92,7 @@ plot(log10(df$mean + 1),
      ylab="log10(Variance + 1)",
      main="Mean–Variance Relationship (log scale)")
 
-abline(h=0, col="red", lwd=2)
+abline(a = 0, b = 1, col = "red", lwd = 2)
 
 
 ```
