@@ -67,9 +67,9 @@ hist(log10(df$Count + 1),
 ```
 ## use base R to merge files - 
 
-df2 <- read.table("SRR15338531.input", header=FALSE, sep="\t",
+df2 <- read.table("counts/SRR15338531.input", header=FALSE, sep="\t",
                   col.names=c("Gene","Count2"))
-df3 <- read.table("SRR15338532.input", header=FALSE, sep="\t",
+df3 <- read.table("counts/SRR15338532.input", header=FALSE, sep="\t",
                   col.names=c("Gene","Count3"))
 
 
