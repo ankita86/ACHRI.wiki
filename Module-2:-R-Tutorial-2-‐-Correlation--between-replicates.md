@@ -32,7 +32,13 @@ M <- log2((df$Count1 + 1)/(df$Count2 + 1))
 A <- 0.5 * log2((df$Count1 + 1) * (df$Count2 + 1))
 
 
+plot(A, M,
+     pch=16, cex=0.4,
+     xlab="A (Average log2 expression)",
+     ylab="M (log2 fold change)",
+     main="MA Plot")
 
+abline(h=0, col="red", lwd=2)
 
 
 
