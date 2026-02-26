@@ -65,7 +65,7 @@ df <- merge(df_temp, df3, by="Gene")
 # Without log:High-expression genes dominate plots, Low-expression genes get squished near zero. You can’t visually interpret structure
 # With log: Differences become proportional, Low counts become visible, Scale becomes interpretable.
 
-hist(log10(df$Count + 1),
+hist(log10(df$Count1 + 1),
      breaks = 50,
      main = "Histogram of log10(Count + 1)",
      xlab = "log10(Count + 1)")
