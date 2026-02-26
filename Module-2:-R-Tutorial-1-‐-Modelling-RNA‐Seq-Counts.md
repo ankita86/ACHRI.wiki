@@ -42,7 +42,7 @@ If numbers are far apart → large variance
 ```
 
 # Read count file (2 columns: Gene  Count)
-df <- read.table("counts/SRR15338530.input", 
+df1 <- read.table("counts/SRR15338530.input", 
                  header = FALSE, 
                  sep = "\t", 
                  col.names = c("Gene", "Count"))
