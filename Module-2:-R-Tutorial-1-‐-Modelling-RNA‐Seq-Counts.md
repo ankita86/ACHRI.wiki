@@ -1,6 +1,11 @@
 
 ### Relation between mean and variance: 
 
+_**Set your directory path to the folder : RNASeqWorkshop2026_Bundle**_
+
+_**Your directory should have: counts folder as well as samples.csv files for further analysis**_
+
+
 
 ```
 ### Expression of Gene x and Gene y across three replicates -
@@ -37,7 +42,7 @@ If numbers are far apart → large variance
 ```
 
 # Read count file (2 columns: Gene  Count)
-df <- read.table("SRR15338530.input", 
+df <- read.table("counts/SRR15338530.input", 
                  header = FALSE, 
                  sep = "\t", 
                  col.names = c("Gene", "Count"))
