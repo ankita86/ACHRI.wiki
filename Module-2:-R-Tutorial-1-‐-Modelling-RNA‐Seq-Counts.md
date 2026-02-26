@@ -41,13 +41,25 @@ If numbers are far apart → large variance
 
 ```
 
-# Read count file (2 columns: Gene  Count)
+# Read count files of all three replicates of one sample group (2 columns: Gene  Count)
 df1 <- read.table("counts/SRR15338530.input", 
                  header = FALSE, 
                  sep = "\t", 
-                 col.names = c("Gene", "Count1"))
 
-```
+
+df2 <- read.table("counts/SRR15338531.input", header=FALSE, sep="\t",
+                  col.names=c("Gene","Count2"))
+df3 <- read.table("counts/SRR15338532.input", header=FALSE, sep="\t",
+                  col.names=c("Gene","Count3"))
+
+
+# ## use base R to merge files , Merge by gene
+df_temp <- merge(df1, df2, by="Gene")
+df <- merge(df_temp, df3, by="Gene")
+
+```               col.names = c("Gene", "Count1"))
+
+
 
 
 ```
@@ -64,20 +76,6 @@ hist(log10(df$Count + 1),
 
 ### EXPLORE THE RELATIONSHIP BETWEEN MEAN AND VARIANCE ACROSS THREE REPLICATES - 
 
-```
-## use base R to merge files - 
-
-df2 <- read.table("counts/SRR15338531.input", header=FALSE, sep="\t",
-                  col.names=c("Gene","Count2"))
-df3 <- read.table("counts/SRR15338532.input", header=FALSE, sep="\t",
-                  col.names=c("Gene","Count3"))
-
-
-# Merge by gene
-df_temp <- merge(df1, df2, by="Gene")
-df <- merge(df_temp, df3, by="Gene")
-
-```
 
 ```
 # calculate mean and variance across replicates - use counts column
