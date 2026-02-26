@@ -45,7 +45,7 @@ If numbers are far apart → large variance
 df1 <- read.table("counts/SRR15338530.input", 
                  header = FALSE, 
                  sep = "\t", 
-                 col.names = c("Gene", "Count"))
+                 col.names = c("Gene", "Count1"))
 
 ```
 
