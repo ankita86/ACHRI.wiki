@@ -44,7 +44,7 @@ If numbers are far apart → large variance
 # Read count files of all three replicates of one sample group (2 columns: Gene  Count)
 df1 <- read.table("counts/SRR15338530.input", 
                  header = FALSE, 
-                 sep = "\t", 
+                 sep = "\t",  col.names = c("Gene", "Count1"))
 
 
 df2 <- read.table("counts/SRR15338531.input", header=FALSE, sep="\t",
@@ -57,9 +57,7 @@ df3 <- read.table("counts/SRR15338532.input", header=FALSE, sep="\t",
 df_temp <- merge(df1, df2, by="Gene")
 df <- merge(df_temp, df3, by="Gene")
 
-```               col.names = c("Gene", "Count1"))
-
-
+```              
 
 
 ```
