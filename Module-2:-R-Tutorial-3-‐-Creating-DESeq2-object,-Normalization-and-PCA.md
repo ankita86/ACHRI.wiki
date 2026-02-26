@@ -24,7 +24,9 @@ _**A DESeqDataSet object must have an associated design formula. The design form
 
 ddsHTSeq <-DESeqDataSetFromHTSeqCount(sampleTable=sampleTable,directory="counts/",
                                        design=~condition)
-#It redefines the condition column in your DESeq2 object as a factor and explicitly sets the order of its levels using the vector treatments									   
+#It redefines the condition column in your DESeq2 object as a factor and 
+#explicitly sets the order of its levels using the vector treatments	
+								   
 colData(ddsHTSeq)$condition <- factor(colData(ddsHTSeq)$condition,levels=treatments)
 
 dds <-DESeq(ddsHTSeq)
