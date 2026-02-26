@@ -20,6 +20,7 @@ _**A DESeqDataSet object must have an associated design formula. The design form
 
 
 ```
+## there are many ways of creating dds object
 
 ddsHTSeq <-DESeqDataSetFromHTSeqCount(sampleTable=sampleTable,directory="counts/",
                                        design=~condition)
