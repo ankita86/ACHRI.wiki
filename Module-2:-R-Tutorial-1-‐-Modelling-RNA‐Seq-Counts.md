@@ -73,13 +73,14 @@ df3 <- read.table("counts/SRR15338532.input", header=FALSE, sep="\t",
                   col.names=c("Gene","Count3"))
 
 
-
 # Merge by gene
 df_temp <- merge(df1, df2, by="Gene")
 df <- merge(df_temp, df3, by="Gene")
 
+```
 
-
+```
+# calculate mean and variance across replicates - use counts column
 df$mean <- rowMeans(df[,2:4])
 df$variance <- apply(df[,2:4], 1, var)
 
