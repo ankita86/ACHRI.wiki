@@ -58,3 +58,10 @@ _"The transformations implemented in DESeq2, vst and rlog, compute a variance st
 rld<-rlog(dds, blind=TRUE)
 plotPCA(rld,"condition")
 ```
+
+
+## Recommendation : Save this dds object in a file using saveRDS or as a R data to use for the Tutorial 4
+```
+#saveRDS(dds, file="dds_deseq2.RDS")
+
+```
