@@ -23,7 +23,7 @@ res<-results(dds,contrast=c("condition","D158","D17"))
 summary(res)
 summary(res$log2FoldChange)
 
-
+#sum(resLFC$padj < 0.01 & abs(resLFC$log2FoldChange) > 2.5, na.rm=TRUE)
 ```
 
 
@@ -57,6 +57,7 @@ hist(res$pvalue)
 
 
 ## Visualization
+
 
 ```
 library("ggplot2")
@@ -116,10 +117,17 @@ library(EnhancedVolcano)
 #For the most basic volcano plot, only a single data-frame, data-matrix, or tibble of test results is required, containing point labels, log2FC, and adjusted or unadjusted P values. The default cut-off for log2FC is >|2|; the default cut-off for P value is 10e-6.
 
 EnhancedVolcano(resLFC,
-    lab = rownames(res),
+    lab = rownames(resLFC),
     x = 'log2FoldChange',
-    y = 'padj',          # <-- use adjusted p-value, change this attribute if you want to use p-value
-    pCutoff = 0.01,      # FDR cutoff
-    FCcutoff = 2)
+    y = 'padj', # <-- use adjusted p-value, change this attribute if you want to use p-value
+    pCutoff = 0.01, # FDR cutoff
+    FCcutoff = 2.5,
+    #xlim = c(-6, 6),
+    #ylim = c(0, 100),
+    pointSize = 1.5,
+    labSize = 3
+)
+
+## note: this plot is very wide because of the nature of the dataset - large fold changes and significance. 
 
 ```
