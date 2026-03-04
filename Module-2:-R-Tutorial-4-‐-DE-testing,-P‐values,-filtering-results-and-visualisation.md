@@ -63,6 +63,7 @@ hist(res$pvalue)
 ## Filtering results - based on P-values and log fold changes 
 
 ```
+
 resOrdered <- res[order(res$pvalue),]
 resSig <- subset(resOrdered, padj < 0.05) 
 ## ignoring NA's while counting
@@ -70,6 +71,7 @@ sum(res$padj < 0.1, na.rm=TRUE)
 resSig_up<-subset(resSig,log2FoldChange>1)
 resSig_down<-subset(resSig,log2FoldChange<1
 
+```
 ## results function contains a number of arguments to customize the results table
 
 ```
