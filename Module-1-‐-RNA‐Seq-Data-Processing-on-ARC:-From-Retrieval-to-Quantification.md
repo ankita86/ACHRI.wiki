@@ -1,6 +1,6 @@
 # RNA-Seq Data Processing on ARC: From Retrieval to Quantification
   
-###  Part 1 – Feb 19, 2026 ( Thursday, 2 hrs, 9:00–11:00 AM)
+###  Part 1 – Feb 19, 2026 ( Thursday, 2 hrs, 9:00–11:30 AM)
 1.	Overview of the RNA-Seq experiment
 2.	Why the command line interface is required for RNA-Seq data processing
 3.	Understanding the Advanced Research Computing (ARC) environment at the University of Calgary
