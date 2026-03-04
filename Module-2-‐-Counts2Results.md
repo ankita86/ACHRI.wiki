@@ -10,7 +10,7 @@ The concepts we’ll discuss are not limited to a single type of analysis or a s
 
 **Day 3 - Feb 26, 2026 [2:00 - 4:00 PM]**
 
-* Experimental planning
+* Experimental planning - sequencing depths vs replicates, confounded designs, batch effect 
 * Sources of Variation 
 * Mean and Variance in the context of RNA-Seq data
 * Distribution of RNA-Seq counts
