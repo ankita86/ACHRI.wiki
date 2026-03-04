@@ -25,6 +25,7 @@ The concepts we’ll discuss are not limited to a single type of analysis or a s
 * Design formulas - to accommodate sources of variations
 * Understanding Dispersion
 * Differential Expression - Generalized Linear Model [estimating dispersion, hypothesis testing and shrinkage]
+* P-values distribution
 * Multiple testing correction 
 * Hands-on - Differential Expression analysis and visualization plots
 
