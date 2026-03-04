@@ -8,6 +8,8 @@ The concepts we’ll discuss are not limited to a single type of analysis or a s
 
 # We'll go through following concepts and/or hands-on exercises in this module -  
 
+Day 3 - Feb 26, 2026 [2:00 - 4:00 PM]
+
 * Experimental planning
 * Sources of Variation 
 * Mean and Variance in the context of RNA-Seq data
@@ -16,9 +18,13 @@ The concepts we’ll discuss are not limited to a single type of analysis or a s
 * Sample-level QC - PCA/Clustering
 * Different methods/ideas of Normalization of Data
 * Hands-on exercise - Create Deseq2 object from counts and do normalization and sample-level QC
+
+Day 4 - March 5, 2026 [2:30 PM to 5 PM]
+
+* Understanding DESeqDataSet (dds) object
 * Design formulas - to accommodate sources of variations
 * Understanding Dispersion
-* Differential Expression - Generalized Linear Model
+* Differential Expression - Generalized Linear Model [estimating dispersion, hypothesis testing and shrinkage]
 * Multiple testing correction 
 * Hands-on - Differential Expression analysis and visualization plots
 
