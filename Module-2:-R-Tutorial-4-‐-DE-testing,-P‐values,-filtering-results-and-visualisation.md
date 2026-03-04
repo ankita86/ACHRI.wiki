@@ -63,9 +63,9 @@ library("ggplot2")
 
 ```
 
-
-
 ### plot gene counts
+
+```
 
 #selecting gene by significance
 plotCounts(dds, gene=which.min(res$padj), intgroup="condition", 
@@ -86,7 +86,7 @@ ggplot(e, aes(x=condition, y=count)) +
 
 ```
 
-## Log fold change shrinkage for visualization
+### Log fold change shrinkage for visualization
 
 ```
 ## get rid of fold changes of genes with low counts , it is advisable to use lfcShrink both for visualization and ranking 
