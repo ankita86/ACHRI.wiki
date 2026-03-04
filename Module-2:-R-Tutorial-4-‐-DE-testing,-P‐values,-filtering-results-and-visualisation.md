@@ -128,6 +128,6 @@ EnhancedVolcano(resLFC,
     labSize = 3
 )
 
-## note: this plot is very wide because of the nature of the dataset - large fold changes and significance. 
+## note: this plot is very wide because of the nature of the dataset - large fold change values spanning x-axis and significance on y-axis. 
 
 ```
