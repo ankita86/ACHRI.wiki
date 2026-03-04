@@ -54,11 +54,7 @@ summary(res)
 
 ```
 
-## Histogram of P-values 
-```
-hist(res$pvalue)
 
-```
 
 ## Filtering results - based on P-values and log fold changes 
 
@@ -79,3 +75,15 @@ resSig_down<-subset(resSig,log2FoldChange<1
 res05 <- results(dds, alpha=0.05)
 ```
 
+## Histogram of P-values 
+```
+hist(res$pvalue)
+
+## switch to the concept of multiple testing correction and try to relate to P-values distribution tutorial
+```
+
+
+
+## Visualization
+
+plotMA(resLFC, ylim=c(-2,2))
