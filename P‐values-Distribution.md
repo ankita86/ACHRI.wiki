@@ -1,4 +1,4 @@
-## Learning Objective: False positives,  How P-values are distributed when they come from two different distributions
+## Learning Objective: False positives in a random or data with same distribution,  How P-values are distributed when they come from two different distributions
 
 
 ### CREATE A RANDOM DATASET OF GENE EXPRESSION VALUES FOR 10K GENES FOR TWO GROUPS (EACH 3 REPLICATES) AND FIND PROPORTION OF SIGNIFICANT P-values (>0.05) i.e False Positives and draw a histogram.
