@@ -3,11 +3,11 @@
 
 ### CREATE A RANDOM DATASET OF GENE EXPRESSION VALUES FOR 10K GENES FOR TWO GROUPS (EACH 3 REPLICATES) AND FIND PROPORTION OF SIGNIFICANT P-values (>0.05) i.e False Positives and draw a histogram.
 
-### 1st case: Imagine These represent two WT mice drawn from the same underlying distribution, and we measured expression of 10,000 genes in each.
+### 1st case: Both groups has random expression data for 10K genes. Assume: 1st case: two WT mice groups - Data assumption: same underlying distribution /no difference / no biological difference.
 
 ### So statistically: H0: is TRUE for all 10,000 genes. There is no real biological difference. So any significant gene you detect is a false positive. 
 
-### 2nd case: Samples from two distributions - say two kinds of mice here - WT and Drug treated / Treated. 
+### 2nd case: Samples from two distributions - say two kinds of mice here - WT and Drug treated. 
 
 
 
