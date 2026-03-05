@@ -34,6 +34,7 @@
 * [[Module 2: R Tutorial 1 ‐ Modelling RNA‐Seq Counts]]
 * [[Module 2: R Tutorial 2 ‐ Correlation  between replicates]]
 * [[Module 2: R Tutorial 3 ‐ Creating DESeq2 object, Normalization and PCA]]
+* [[Module 2: R Tutorial 4 ‐ DE testing, P‐values, filtering results and visualization]]
 
 # Exploratory Spatial Transcriptomics Analysis
 
