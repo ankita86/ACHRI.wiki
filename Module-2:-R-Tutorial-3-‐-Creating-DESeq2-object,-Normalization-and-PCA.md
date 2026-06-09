@@ -59,6 +59,27 @@ rld<-rlog(dds, blind=TRUE)
 plotPCA(rld,"condition")
 ```
 
+```
+## if you have gene IDs instead of gene symbols, this for human gene IDs and symbols - 
+# Map ENSEMBL → SYMBOL (gene-level)
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install("org.Hs.eg.db")
+
+
+library(org.Hs.eg.db)
+library(AnnotationDbi)
+
+rowData(dds)$symbol <- mapIds(
+  org.Hs.eg.db,
+  keys = rownames(dds),
+  column = "SYMBOL",
+  keytype = "ENSEMBL",
+  multiVals = "first"
+)
+```
+
 
 ## Recommendation : Save this dds object in a file using saveRDS or as a R data to use for the Tutorial 4
 ```
